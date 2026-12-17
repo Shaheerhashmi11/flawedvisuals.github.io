@@ -1,0 +1,142 @@
+---
+import mapData from "../data/map-reels.json";
+interface Props { id?: string; tall?: boolean }
+const { id = "full-map", tall = false } = Astro.props;
+const cities = [
+  { name: "Riyadh", arabic: "الرياض", lat: 24.7136, lng: 46.6753, zoom: 11 },
+  { name: "Jeddah", arabic: "جدة", lat: 21.4858, lng: 39.1925, zoom: 11 },
+  { name: "Dammam / Khobar", arabic: "الدمام / الخبر", lat: 26.38, lng: 50.15, zoom: 10 },
+  { name: "Makkah", arabic: "مكة", lat: 21.4225, lng: 39.8262, zoom: 11 },
+  { name: "Madinah", arabic: "المدينة", lat: 24.4672, lng: 39.6111, zoom: 11 },
+].map((c) => ({ ...c, count: mapData.reels.filter((r: any) => r.city === c.name).length }));
+const themes = ["All", ...Object.keys(mapData.byTheme).sort()];
+---
+<div class="full-map" data-full-map data-map-data={JSON.stringify({ reels: mapData.reels, cities })}>
+  <div class="flex flex-wrap gap-2" role="group" aria-label="Jump to city">
+    <button type="button" data-city="All" class="fm-city rounded-full border border-deep-green/40 bg-deep-green px-4 py-2 text-sm font-semibold text-paper">All Saudi · {mapData.total}</button>
+    {cities.map((c) => (
+      <button type="button" data-city={c.name} class="fm-city rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
+        {c.name} <span lang="ar">{c.arabic}</span> · {c.count}
+      </button>
+    ))}
+    <button type="button" data-city="Everywhere" class="fm-city rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
+      Everywhere / not pinned yet · {mapData.unpinned}
+    </button>
+  </div>
+  <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center">
+    <label class="sr-only" for={`${id}-search`}>Search memories by title or area</label>
+    <input id={`${id}-search`} type="search" placeholder="Search a place, school, market… (e.g. Malaz)"
+      class="fm-search w-full rounded-full border border-deep-green/40 bg-paper px-5 py-3 text-ink placeholder:text-ink/50 sm:max-w-sm" />
+    <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter by theme">
+      {themes.map((t) => (
+        <button type="button" data-theme={t} class:list={["fm-theme stamp rounded-full border border-riyal/50 px-3 py-1.5", t === "All" ? "bg-riyal text-paper" : "bg-paper text-riyal hover:bg-paper-deep"]}>{t}</button>
+      ))}
+    </div>
+  </div>
+  <div id={id} class:list={["fm-map mt-5 w-full overflow-hidden rounded-2xl border border-deep-green/25 shadow", tall ? "h-[560px] sm:h-[640px]" : "h-[440px] sm:h-[540px]"]}
+    aria-label={`Zoomable map of Saudi Arabia with ${mapData.pinned} pinned flawed.visuals memories`}></div>
+  <p class="fm-status stamp mt-4 text-ink/60" aria-live="polite"></p>
+  <ul class="fm-list mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></ul>
+  <p class="fm-more mt-4 text-center"></p>
+</div>
+
+<script>
+  import L from "leaflet";
+  import "leaflet/dist/leaflet.css";
+  import "leaflet.markercluster";
+  import "leaflet.markercluster/dist/MarkerCluster.css";
+
+  const esc = (s: any) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c] as string));
+  document.querySelectorAll<HTMLElement>("[data-full-map]").forEach((root) => {
+    const data = JSON.parse(root.dataset.mapData || "{}");
+    const reels: any[] = data.reels || [];
+    const el = root.querySelector<HTMLElement>(".fm-map");
+    const list = root.querySelector<HTMLElement>(".fm-list");
+    const status = root.querySelector<HTMLElement>(".fm-status");
+    const more = root.querySelector<HTMLElement>(".fm-more");
+    const search = root.querySelector<HTMLInputElement>(".fm-search");
+    if (!el || !list) return;
+    const map = L.map(el, { scrollWheelZoom: false }).setView([24.2, 44.5], 5);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 17,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    }).addTo(map);
+    map.on("focus", () => map.scrollWheelZoom.enable());
+    map.on("blur", () => map.scrollWheelZoom.disable());
+
+    const cluster = (L as any).markerClusterGroup({
+      maxClusterRadius: 55,
+      iconCreateFunction: (c: any) => L.divIcon({
+        className: "", html: `<div class="cluster-pin">${c.getChildCount()}</div>`,
+        iconSize: [40, 40], iconAnchor: [20, 20],
+      }),
+    });
+    map.addLayer(cluster);
+    const markers = new Map<string, any>();
+    for (const r of reels) {
+      if (!r.lat || !r.lng) continue;
+      const icon = L.divIcon({ className: "", html: `<div class="memory-pin"></div>`, iconSize: [16, 16], iconAnchor: [8, 8] });
+      const cover = r.cover
+        ? `<img src="${esc(r.cover)}" alt="" loading="lazy" style="width:100%;border-radius:8px;margin-bottom:6px" />`
+        : `<div style="background:#40513b;color:#f3e9d2;border-radius:8px;padding:14px 10px;margin-bottom:6px;font-family:Georgia,serif">${esc(r.title)}</div>`;
+      const marker = L.marker([r.lat, r.lng], { icon, title: r.title }).bindPopup(
+        `<div style="min-width:190px">${cover}<strong>${esc(r.title)}</strong><br>` +
+        `${esc(r.city)}${r.area ? " · " + esc(r.area) : ""} · ${esc(r.theme)}<br>` +
+        `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Watch the reel →</a>` +
+        (r.slug ? `<br><a href="/memories/${esc(r.slug)}/">Open this memory →</a>` : "") + `</div>`,
+      );
+      markers.set(r.id, marker);
+    }
+
+    let city = "All", theme = "All", query = "", shown = 60;
+    const filtered = () => reels.filter((r) =>
+      (city === "All" || (city === "Everywhere" ? !r.lat : r.city === city)) &&
+      (theme === "All" || r.theme === theme) &&
+      (!query || `${r.title} ${r.area ?? ""} ${r.city} ${r.theme}`.toLowerCase().includes(query)));
+    const render = () => {
+      const items = filtered();
+      cluster.clearLayers();
+      for (const r of items) { const m = markers.get(r.id); if (m) cluster.addLayer(m); }
+      const pinned = items.filter((r) => r.lat).length;
+      if (status) status.textContent = `${items.length} memories · ${pinned} pinned on the map${items.length - pinned ? ` · ${items.length - pinned} everywhere / not pinned yet` : ""}`;
+      list.innerHTML = items.slice(0, shown).map((r) =>
+        `<li><button type="button" data-reel="${esc(r.id)}" class="fm-item flex w-full items-center gap-3 rounded-xl border border-deep-green/20 bg-paper p-3 text-left shadow-sm hover:bg-paper-deep">` +
+        (r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy" class="h-14 w-14 shrink-0 rounded-lg object-cover sepia-[0.2]" />`
+                 : `<span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg bg-deep-green font-display text-lg text-paper">${esc((r.title || "?").slice(0, 1))}</span>`) +
+        `<span class="min-w-0"><span class="stamp block text-riyal">${esc(r.city === "unknown" ? "Not pinned yet" : r.city)}${r.area ? " · " + esc(r.area) : ""} · ${esc(r.theme)}</span>` +
+        `<span class="block truncate font-display font-bold">${esc(r.title)}</span></span></button></li>`).join("");
+      if (more) more.innerHTML = items.length > shown
+        ? `<button type="button" class="fm-show-more rounded-full border-2 border-deep-green px-5 py-2 font-semibold text-deep-green hover:bg-paper-deep">Show more (${items.length - shown} remaining)</button>` : "";
+      list.querySelectorAll<HTMLButtonElement>(".fm-item").forEach((btn) => btn.addEventListener("click", () => {
+        const r = reels.find((x) => x.id === btn.dataset.reel);
+        if (!r) return;
+        if (r.lat) {
+          el.scrollIntoView({ behavior: "smooth", block: "center" });
+          map.flyTo([r.lat, r.lng], 13);
+          setTimeout(() => markers.get(r.id)?.openPopup(), 900);
+        } else window.open(r.url, "_blank", "noopener");
+      }));
+      more?.querySelector(".fm-show-more")?.addEventListener("click", () => { shown += 60; render(); });
+    };
+    const setActive = (sel: string, attr: string, val: string, on: string, off: string) =>
+      root.querySelectorAll<HTMLElement>(sel).forEach((b) => {
+        const active = b.dataset[attr] === val;
+        b.className = b.className.replace(on, "").replace(off, "").trim() + " " + (active ? on : off);
+      });
+    root.querySelectorAll<HTMLButtonElement>(".fm-city").forEach((btn) => btn.addEventListener("click", () => {
+      city = btn.dataset.city || "All"; shown = 60;
+      setActive(".fm-city", "city", city, "bg-deep-green text-paper", "bg-paper text-deep-green");
+      const c = (data.cities || []).find((x: any) => x.name === city);
+      if (c) map.flyTo([c.lat, c.lng], c.zoom);
+      else if (city === "All") map.flyTo([24.2, 44.5], 5);
+      render();
+    }));
+    root.querySelectorAll<HTMLButtonElement>(".fm-theme").forEach((btn) => btn.addEventListener("click", () => {
+      theme = btn.dataset.theme || "All"; shown = 60;
+      setActive(".fm-theme", "theme", theme, "bg-riyal text-paper", "bg-paper text-riyal");
+      render();
+    }));
+    search?.addEventListener("input", () => { query = search.value.trim().toLowerCase(); shown = 60; render(); });
+    render();
+  });
+</script>

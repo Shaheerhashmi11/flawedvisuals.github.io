@@ -6,6 +6,7 @@ export const GET: APIRoute = ({ site }) => {
   const base = site?.toString().replace(/\/$/, "") ?? "https://flawedvisuals.com";
   const paths = [
     "/",
+    "/map/",
     "/memories/",
     "/places/",
     ...cities.map((c) => `/places/${c.slug}/`),

@@ -8,7 +8,7 @@ export const site = {
   facebook: "https://www.facebook.com/people/FlawedVisuals/61577376651783/",
   youtube: "https://www.youtube.com/@FlawedVisuals",
   nav: [
-    { label: "Map", href: "/#map" },
+    { label: "Map", href: "/map/" },
     { label: "Memories", href: "/memories/" },
     { label: "Places", href: "/places/" },
     { label: "About", href: "/about/" },
