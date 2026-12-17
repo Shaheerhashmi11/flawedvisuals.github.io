@@ -25,10 +25,10 @@ const related = memories
     <h1 class="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">{m.title}</h1>
     <p class="stamp mt-3 text-ink/60">{m.stamp} · {m.era} · {m.theme}</p>
 
-    <!-- PLACEHOLDER thumbnail: real reel cover goes here -->
     <div class="relative mt-8 flex aspect-[16/10] items-end overflow-hidden rounded-2xl bg-gradient-to-br from-faded-green via-paper-deep to-riyal/70 p-5 shadow">
-      <span class="stamp absolute left-5 top-5 rounded bg-ink/70 px-2 py-1 text-paper">{m.stamp}</span>
-      <a href={m.reelUrl} target="_blank" rel="noopener" class="rounded-full bg-paper px-6 py-3 font-semibold text-deep-green shadow hover:bg-paper-deep">
+      {m.cover && <img src={m.cover} alt={`${m.title} — reel cover`} class="absolute inset-0 h-full w-full object-cover sepia-[0.15]" />}
+      <span class="stamp absolute left-5 top-5 z-10 rounded bg-ink/70 px-2 py-1 text-paper">{m.stamp}</span>
+      <a href={m.reelUrl} target="_blank" rel="noopener" class="relative z-10 rounded-full bg-paper px-6 py-3 font-semibold text-deep-green shadow hover:bg-paper-deep">
         ▶ Watch the reel on Instagram
       </a>
     </div>

@@ -20,18 +20,6 @@ import { site } from "../data/site";
       </div>
     </div>
 
-    <section class="mt-14">
-      <p class="stamp text-riyal">Milestones</p>
-      <h2 class="mt-1 font-display text-3xl font-bold">How the archive grew</h2>
-      <ol class="mt-6 space-y-4">
-        {site.about.milestones.map((ms) => (
-          <li class="flex gap-4 rounded-xl border border-deep-green/20 bg-paper p-5 shadow-sm">
-            <span class="stamp shrink-0 rounded bg-clay/15 px-2 py-1 text-clay">{ms.when}</span>
-            <span class="leading-relaxed text-ink/85">{ms.what}</span>
-          </li>
-        ))}
-      </ol>
-    </section>
 
     <section class="mt-14 rounded-2xl bg-deep-green p-8 text-paper">
       <p class="stamp text-paper/70">Collaborate</p>

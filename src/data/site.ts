@@ -27,11 +27,6 @@ export const site = {
       "Exploring Saudi through reels and hidden corners: nostalgia, stories and culture from Riyadh, Jeddah and beyond — for everyone who stayed, and everyone who left but never really did.",
       "PLACEHOLDER — Shaheer's own story goes here: where he grew up, why he started filming the everyday corners everyone else walked past, and what the comments have turned into.",
     ],
-    milestones: [
-      { when: "Aug 2025", what: "10K followers on Instagram" },
-      { when: "Dec 2026", what: "~43K on Instagram, ~26K on Facebook" },
-      { when: "Next", what: "The memory map — Riyadh, Jeddah, Dammam / Khobar, then neighbourhood by neighbourhood" },
-    ],
     collab: "Heritage, culture and local-brand collaborations welcome.",
   },
 };
