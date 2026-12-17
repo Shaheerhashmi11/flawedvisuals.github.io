@@ -33,7 +33,7 @@ Approve / pin / reject / delete. Submissions are always `pending` first —
 nothing is ever auto-public. Flagged letters (links/profanity) sort first.
 
 ## Local test
-`npm run build && npx wrangler pages dev dist --d1 DB --var ADMIN_TOKEN:dev-token`
+`npm run build && npx wrangler pages dev dist -b ADMIN_TOKEN=dev-token`
 then apply migration locally:
 `npx wrangler d1 execute flawedvisuals-letters --local --file=migrations/0001_letters.sql`
 (local DB name/binding may need the [[d1_databases]] block in wrangler.toml uncommented with a dummy id for local-only use.)
