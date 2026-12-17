@@ -1,7 +1,7 @@
 # Memory Box setup (one-time, ~10 minutes in Cloudflare dashboard)
 
 Code is in `functions/api/letters.ts` (public), `functions/api/admin/letters.ts`
-(moderation), schema + 9 seed letters in `migrations/0001_letters.sql`.
+(moderation), schema + 8 seed letters in `migrations/0001_letters.sql`.
 Until the steps below are done, /letters/ shows the seed letters read-only and
 submissions politely say the box is not open yet. Nothing breaks.
 
@@ -10,7 +10,7 @@ Cloudflare dashboard → Storage & databases → D1 → Create database →
 name: `flawedvisuals-letters` (free tier is plenty: millions of letters).
 Or with Wrangler after `wrangler login`: `wrangler d1 create flawedvisuals-letters`.
 
-## 2. Run the migration (creates table + seeds 9 letters)
+## 2. Run the migration (creates table + seeds 8 letters)
 Dashboard → D1 → flawedvisuals-letters → Console → paste the contents of
 `migrations/0001_letters.sql` → Execute.
 Or: `wrangler d1 execute flawedvisuals-letters --remote --file=migrations/0001_letters.sql`
