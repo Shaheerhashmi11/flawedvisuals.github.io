@@ -1,0 +1,20 @@
+---
+import Layout from "../layouts/Layout.astro";
+import FullMap from "../components/FullMap.astro";
+import mapData from "../data/map-reels.json";
+---
+<Layout
+  title="Memory map — 265 Saudi memories | flawed.visuals"
+  description="Explore 265 flawed.visuals reels on a zoomable map of Saudi Arabia: Riyadh, Jeddah, Dammam / Khobar, Makkah and Madinah — search your neighbourhood and watch the reel."
+>
+  <section class="mx-auto max-w-6xl px-4 pb-16 pt-10 sm:px-6">
+    <p class="stamp text-riyal">The memory map</p>
+    <h1 class="mt-1 font-display text-3xl font-bold sm:text-5xl">{mapData.total} memories, one map</h1>
+    <p class="mt-3 max-w-2xl text-ink/80">
+      Every corner we could place is pinned — {mapData.pinned} on the map, and the rest
+      under “Everywhere / not pinned yet”. Zoom in, search your area, tap a pin.
+      Flawed, faded, and unforgettable.
+    </p>
+    <div class="mt-7"><FullMap id="full-map-page" tall /></div>
+  </section>
+</Layout>

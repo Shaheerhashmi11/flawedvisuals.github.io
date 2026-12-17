@@ -1,0 +1,85 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import MemoryCard from "../../components/MemoryCard.astro";
+import { memories, cities, eras, themes } from "../../data/memories";
+const cityOptions = [...cities.map((c) => c.name), "Everywhere"];
+---
+<Layout
+  title="Memories — the flawed.visuals archive"
+  description="Search and filter the flawed.visuals archive of Saudi nostalgia by city, era and theme: Riyadh, Jeddah, Dammam / Khobar and the objects everyone remembers."
+>
+  <main class="mx-auto max-w-5xl px-4 pb-16 pt-4 sm:px-6">
+    <p class="stamp text-riyal">The archive</p>
+    <h1 class="mt-1 font-display text-4xl font-bold sm:text-5xl">Memories</h1>
+    <p class="mt-3 max-w-2xl text-ink/80">
+      Every reel, filed by place, era and theme — the way Instagram never lets you browse.
+    </p>
+
+    <form id="filters" class="mt-8 grid gap-3 rounded-2xl border border-deep-green/20 bg-paper-deep/50 p-4 sm:grid-cols-4">
+      <label class="block">
+        <span class="stamp text-riyal">Search</span>
+        <input id="f-search" type="search" placeholder="school, market, Malaz…" class="mt-1 w-full rounded-lg border border-deep-green/30 bg-paper px-3 py-2" />
+      </label>
+      <label class="block">
+        <span class="stamp text-riyal">City</span>
+        <select id="f-city" class="mt-1 w-full rounded-lg border border-deep-green/30 bg-paper px-3 py-2">
+          <option value="">All cities</option>
+          {cityOptions.map((c) => <option value={c}>{c}</option>)}
+        </select>
+      </label>
+      <label class="block">
+        <span class="stamp text-riyal">Era</span>
+        <select id="f-era" class="mt-1 w-full rounded-lg border border-deep-green/30 bg-paper px-3 py-2">
+          <option value="">All eras</option>
+          {eras.map((e) => <option value={e}>{e}</option>)}
+        </select>
+      </label>
+      <label class="block">
+        <span class="stamp text-riyal">Theme</span>
+        <select id="f-theme" class="mt-1 w-full rounded-lg border border-deep-green/30 bg-paper px-3 py-2">
+          <option value="">All themes</option>
+          {themes.map((t) => <option value={t}>{t}</option>)}
+        </select>
+      </label>
+    </form>
+    <p id="result-count" class="stamp mt-4 text-ink/60" aria-live="polite"></p>
+
+    <div id="memory-grid" class="mt-4 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
+      {memories.map((m) => <MemoryCard memory={m} />)}
+    </div>
+    <div id="no-results" class="mt-10 hidden rounded-2xl border border-dashed border-deep-green/40 p-8 text-center">
+      <p class="font-display text-2xl font-bold">Nothing filed under that — yet.</p>
+      <p class="mt-2 text-ink/80">That corner might be on the hunt list. <a class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4" href="/request/">Request it →</a></p>
+    </div>
+  </main>
+  <script>
+    const cards = [...document.querySelectorAll<HTMLElement>(".memory-card")];
+    const search = document.getElementById("f-search") as HTMLInputElement;
+    const city = document.getElementById("f-city") as HTMLSelectElement;
+    const era = document.getElementById("f-era") as HTMLSelectElement;
+    const theme = document.getElementById("f-theme") as HTMLSelectElement;
+    const count = document.getElementById("result-count")!;
+    const empty = document.getElementById("no-results")!;
+    const params = new URLSearchParams(location.search);
+    if (params.get("city")) city.value = params.get("city")!;
+    if (params.get("theme")) theme.value = params.get("theme")!;
+    function apply() {
+      const q = search.value.trim().toLowerCase();
+      let shown = 0;
+      for (const card of cards) {
+        const ok =
+          (!q || (card.dataset.search || "").includes(q)) &&
+          (!city.value || card.dataset.city === city.value) &&
+          (!era.value || card.dataset.era === era.value) &&
+          (!theme.value || card.dataset.theme === theme.value);
+        card.style.display = ok ? "" : "none";
+        if (ok) shown++;
+      }
+      count.textContent = `${shown} ${shown === 1 ? "memory" : "memories"}`;
+      empty.classList.toggle("hidden", shown > 0);
+    }
+    for (const el of [search, city, era, theme]) el.addEventListener("input", apply);
+    document.getElementById("filters")!.addEventListener("submit", (e) => e.preventDefault());
+    apply();
+  </script>
+</Layout>

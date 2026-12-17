@@ -1,0 +1,62 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import MemoryCard from "../../components/MemoryCard.astro";
+import { memories, cities } from "../../data/memories";
+
+export function getStaticPaths() {
+  return memories.map((m) => ({ params: { slug: m.slug }, props: { memory: m } }));
+}
+const { memory: m } = Astro.props;
+const city = cities.find((c) => c.name === m.city);
+const related = memories
+  .filter((r) => r.slug !== m.slug && (r.city === m.city || r.theme === m.theme))
+  .slice(0, 3);
+---
+<Layout
+  title={`${m.title} — ${m.city} memories | flawed.visuals`}
+  description={`${m.blurb} A ${m.era} ${m.theme.toLowerCase()} memory from ${m.city}${m.area ? `, ${m.area}` : ""}, from the flawed.visuals Saudi nostalgia archive.`}
+>
+  <main class="mx-auto max-w-3xl px-4 pb-16 pt-4 sm:px-6">
+    <p class="stamp text-riyal">
+      <a href="/memories/" class="hover:text-clay">Memories</a> ·
+      {city ? <a href={`/places/${city.slug}/`} class="hover:text-clay">{m.city} <span lang="ar">{city.arabic}</span></a> : m.city}
+      {m.area ? ` · ${m.area}` : ""}
+    </p>
+    <h1 class="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">{m.title}</h1>
+    <p class="stamp mt-3 text-ink/60">{m.stamp} · {m.era} · {m.theme}</p>
+
+    <div class="relative mt-8 flex aspect-[16/10] items-end overflow-hidden rounded-2xl bg-gradient-to-br from-faded-green via-paper-deep to-riyal/70 p-5 shadow">
+      {m.cover && <img src={m.cover} alt={`${m.title} — reel cover`} class="absolute inset-0 h-full w-full object-cover sepia-[0.15]" />}
+      <span class="stamp absolute left-5 top-5 z-10 rounded bg-ink/70 px-2 py-1 text-paper">{m.stamp}</span>
+      <a href={m.reelUrl} target="_blank" rel="noopener" class="relative z-10 rounded-full bg-paper px-6 py-3 font-semibold text-deep-green shadow hover:bg-paper-deep">
+        ▶ Watch the reel on Instagram
+      </a>
+    </div>
+
+    <p class="mt-8 font-display text-2xl leading-snug">{m.blurb}</p>
+    <div class="mt-5 space-y-4 leading-relaxed text-ink/85">
+      {m.story ? <p>{m.story}</p> : (
+        <p class="rounded-xl border border-dashed border-deep-green/40 p-5">
+          <span class="stamp text-clay">Remember this?</span><br />
+          If this place is part of your story too, tell us in the comments on
+          the reel — or <a href="/request/" class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay">request a memory</a> of your own.
+        </p>
+      )}
+    </div>
+
+    <div class="mt-10 flex flex-wrap gap-3">
+      <a href={m.reelUrl} target="_blank" rel="noopener" class="rounded-full bg-deep-green px-6 py-3 font-semibold text-paper shadow hover:bg-faded-green">Watch on Instagram</a>
+      <a href="/request/" class="rounded-full border-2 border-deep-green px-6 py-3 font-semibold text-deep-green hover:bg-paper-deep">Request a place like this</a>
+    </div>
+
+    {related.length > 0 && (
+      <section class="mt-16">
+        <p class="stamp text-riyal">Keep remembering</p>
+        <h2 class="mt-1 font-display text-3xl font-bold">Related memories</h2>
+        <div class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6">
+          {related.map((r) => <MemoryCard memory={r} />)}
+        </div>
+      </section>
+    )}
+  </main>
+</Layout>

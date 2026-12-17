@@ -1,54 +1,145 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import Header from "../components/Header.astro";
-import Link from "../components/Link.astro";
-import Footer from "../components/Footer.astro";
-import Contact from "../components/Contact.astro";
+import { memories, cities, voiceComments } from "../data/memories";
+import { site } from "../data/site";
+import MemoryCard from "../components/MemoryCard.astro";
+import FullMap from "../components/FullMap.astro";
+import mapData from "../data/map-reels.json";
 
-import { 
-    SUBTITLE, 
-    TITLE, 
-    TAGLINE,
-    contact,
-    phone,
-    email
-} from "../config";
-
-// fetch all Markdown files in the links directory
-const links = Object.values(import.meta.glob("./links/*.md", { eager: true })) as any[];
+const featured = memories.filter((m) => m.featured);
 ---
 
-<Layout title={TITLE + " - " + SUBTITLE}>
-	
-    <Header subtitle={SUBTITLE} title={TITLE} tagline={TAGLINE} />
+<Layout
+  title="flawed.visuals — Saudi nostalgia, everyday corners"
+  description="A community archive of Saudi nostalgia: explore memories by city on the map, watch the reels, and request the place you grew up in."
+>
 
-    <section>
-        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div class="mx-auto max-w-3xl">
-                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                    {
-                        links.map((link) => (
-                            <Link
-                                emoji={link.frontmatter.emoji}
-                                title={link.frontmatter.title}
-                                href={link.frontmatter.href}
-                            />
-                        ))
-                    }
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- Hero: text left, Shaheer's picture as a taped film print on the right (modest above on mobile) -->
+  <section class="mx-auto grid max-w-5xl items-center gap-10 px-4 pb-14 pt-8 text-center sm:px-6 sm:pt-14 lg:grid-cols-[1.25fr_0.75fr] lg:text-left">
+    <div class="order-2 lg:order-1">
+      <p class="stamp text-riyal">Memories · Culture · Stories</p>
+      <h1 class="mx-auto mt-4 max-w-2xl font-display text-4xl font-bold leading-tight sm:text-6xl lg:mx-0">
+        {site.hero.headline}
+      </h1>
+      <p class="mt-4 font-display text-xl italic text-deep-green">{site.hero.tagline}</p>
+      <p class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-ink/80 sm:text-lg lg:mx-0">
+        {site.hero.sub}
+      </p>
+      <div class="mt-7 flex flex-wrap justify-center gap-3 lg:justify-start">
+        <a href="#reels" class="rounded-full bg-deep-green px-6 py-3 font-semibold text-paper shadow hover:bg-faded-green">
+          Start with the reels
+        </a>
+        <a
+          href="#map"
+          class="rounded-full border-2 border-deep-green px-6 py-3 font-semibold text-deep-green hover:bg-paper-deep"
+        >
+          Explore the map
+        </a>
+      </div>
+      <p class="stamp mt-8 text-ink/50">Riyadh الرياض · Jeddah جدة · Dammam / Khobar الدمام / الخبر</p>
+    </div>
+    <figure class="relative order-1 mx-auto w-48 -rotate-2 rounded-md bg-white p-2.5 pb-3 shadow-xl ring-1 ring-ink/10 transition-transform duration-300 hover:rotate-0 sm:w-60 lg:order-2 lg:w-full lg:max-w-[17.5rem]">
+      <!-- Washi tape holding the print into the diary -->
+      <span aria-hidden="true" class="absolute -top-3 left-1/2 z-10 h-6 w-24 -translate-x-1/2 -rotate-3 rounded-[2px] bg-paper-deep/80 shadow-sm ring-1 ring-riyal/20 backdrop-blur-[1px]"></span>
+      <img src={site.avatar} alt="Shaheer Hashmi — flawed.visuals" width="1080" height="1080" class="aspect-square w-full rounded-sm object-cover sepia-[0.18]" />
+      <figcaption class="mt-2.5 text-center">
+        <span class="stamp block text-ink/60">Shaheer · flawed.visuals</span>
+        <span class="mt-1 block font-display text-sm italic text-riyal">that's me — out hunting memories</span>
+      </figcaption>
+      <span aria-hidden="true" class="stamp absolute -bottom-3 -right-2 rotate-[-4deg] rounded-sm bg-deep-green px-2 py-1 text-paper shadow">EST. RIYADH</span>
+    </figure>
+  </section>
 
-    <Contact
-        contact={contact}
-        phone={phone}
-        email={email}
-    />
+  <!-- Featured reels -->
+  <section id="reels" class="bg-paper-deep/60 py-14">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6">
+      <p class="stamp text-riyal">01 · Featured reels</p>
+      <h2 class="mt-1 font-display text-3xl font-bold sm:text-4xl">The ones everyone remembers</h2>
+      <div class="mt-8 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
+        {featured.map((m) => <MemoryCard memory={m} />)}
+      </div>
+      <p class="mt-6 text-center">
+        <a
+          href="/memories/"
+          class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay"
+        >
+          Browse the full archive →
+        </a>
+        <span class="mx-2 text-ink/40">·</span>
+        <a
+          href={site.instagram}
+          target="_blank"
+          rel="noopener"
+          class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay"
+        >
+          All reels on Instagram →
+        </a>
+      </p>
+    </div>
+  </section>
 
-	<Footer
-		title={TITLE}
-		tagline={TAGLINE}
-	/>
+  <!-- Map: full archive -->
+  <section id="map" class="mx-auto max-w-5xl px-4 pb-14 sm:px-6">
+    <p class="stamp text-riyal">02 · Explore by place</p>
+    <h2 class="mt-1 font-display text-3xl font-bold sm:text-4xl">The memory map</h2>
+    <p class="mt-3 max-w-2xl text-ink/80">
+      {mapData.total} memories mapped — zoom into Riyadh, Jeddah or Dammam / Khobar,
+      search your neighbourhood, and tap a pin to watch the reel. The ones that belong
+      everywhere are listed too, under “Everywhere / not pinned yet”.
+    </p>
+    <div class="mt-6"><FullMap /></div>
+    <p class="mt-6 text-center">
+      <a href="/map/" class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay">Open the full-screen map →</a>
+    </p>
+  </section>
+
+  <!-- Voices from the comments (real quotes; usernames pending screenshots — see src/data/memories.ts) -->
+  <section id="voices" class="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+    <p class="stamp text-riyal">03 · Voices from the comments</p>
+    <h2 class="mt-1 font-display text-3xl font-bold sm:text-4xl">You said it better than we could</h2>
+    <p class="mt-3 max-w-2xl text-ink/80">
+      The comments are half the archive — exact places, old prices, school friends
+      found again. These are the ones that stopped us mid-scroll.
+    </p>
+    <div class="mt-8 grid gap-4 sm:grid-cols-3 sm:gap-6">
+      {
+        voiceComments.map((c) => (
+          <figure class="flex flex-col rounded-xl border border-deep-green/20 bg-paper p-5 shadow-sm">
+            <blockquote class="font-display text-lg leading-snug">“{c.quote}”</blockquote>
+            {c.translation && <p class="mt-2 text-sm italic text-ink/65">“{c.translation}”</p>}
+            <figcaption class="mt-auto pt-4 text-sm text-ink/70">
+              <span class="font-semibold text-deep-green">from the comments</span>
+              <br />
+              on{" "}
+              <a href={c.reelUrl} target="_blank" rel="noopener noreferrer" class="underline decoration-clay/60 underline-offset-2 hover:text-deep-green">
+                {c.reelTitle}
+              </a>
+            </figcaption>
+          </figure>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Request a memory -->
+  <section id="request" class="bg-deep-green py-14 text-paper">
+    <div class="mx-auto max-w-5xl px-4 text-center sm:px-6">
+      <p class="stamp text-paper/70">04 · Request a memory</p>
+      <h2 class="mx-auto mt-2 max-w-2xl font-display text-3xl font-bold sm:text-4xl">
+        Which corner should we hunt next?
+      </h2>
+      <p class="mx-auto mt-4 max-w-xl text-paper/85">
+        A school, a market, a park, a street in Ghubaira or Malaz — tell us the
+        place and the years, and it joins the hunt list.
+      </p>
+      <a
+        href="/request/"
+        class="mt-7 inline-block rounded-full bg-paper px-7 py-3 font-semibold text-deep-green shadow hover:bg-paper-deep"
+      >
+        Request a place
+      </a>
+    </div>
+  </section>
+
 
 </Layout>

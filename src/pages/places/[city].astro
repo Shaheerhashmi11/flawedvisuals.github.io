@@ -1,0 +1,68 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import MemoryCard from "../../components/MemoryCard.astro";
+import { cities, byCity } from "../../data/memories";
+
+export function getStaticPaths() {
+  return cities.map((c) => ({ params: { city: c.slug }, props: { city: c } }));
+}
+const { city } = Astro.props;
+const items = byCity(city.name);
+const areas = [...new Set(items.map((m) => m.area).filter(Boolean))] as string[];
+const ungrouped = items.filter((m) => !m.area);
+---
+<Layout
+  title={`${city.name} memories — Hunt ${city.name} | flawed.visuals`}
+  description={`${city.tagline} Browse flawed.visuals reels and memories from ${city.name}, Saudi Arabia, by neighbourhood, era and theme.`}
+>
+  <main class="mx-auto max-w-5xl px-4 pb-16 pt-4 sm:px-6">
+    <p class="stamp text-riyal"><a href="/places/" class="hover:text-clay">Places</a> · Hunt {city.name}</p>
+    <h1 class="mt-1 font-display text-4xl font-bold sm:text-5xl">
+      {city.name} <span lang="ar" class="text-3xl text-faded-green">{city.arabic}</span>
+    </h1>
+    <p class="mt-3 max-w-2xl text-ink/80">{city.tagline}</p>
+    <p class="mt-4 flex flex-wrap gap-3">
+      <a href="/#map" class="rounded-full bg-deep-green px-5 py-2.5 font-semibold text-paper shadow hover:bg-faded-green">See {city.name} on the map</a>
+      <a href={`/memories/?city=${city.name}`} class="rounded-full border-2 border-deep-green px-5 py-2.5 font-semibold text-deep-green hover:bg-paper-deep">Filter the archive</a>
+    </p>
+
+    {items.length === 0 ? (
+      <div class="mt-12 rounded-2xl border border-dashed border-deep-green/40 p-10 text-center">
+        <p class="stamp text-riyal">No pins yet</p>
+        <h2 class="mt-2 font-display text-3xl font-bold">The first {city.name} memory is still out there.</h2>
+        <p class="mx-auto mt-3 max-w-md text-ink/80">
+          Which corner of {city.name} should be hunted first — a school, a market,
+          a corniche evening? Tell us, and it joins the hunt list.
+        </p>
+        <a href="/request/" class="mt-6 inline-block rounded-full bg-deep-green px-7 py-3 font-semibold text-paper shadow hover:bg-faded-green">
+          Request the first {city.name} memory
+        </a>
+      </div>
+    ) : (
+      <>
+        {areas.map((area) => (
+          <section class="mt-12">
+            <p class="stamp text-riyal">Neighbourhood</p>
+            <h2 class="mt-1 font-display text-3xl font-bold">{area}</h2>
+            <div class="mt-6 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
+              {items.filter((m) => m.area === area).map((m) => <MemoryCard memory={m} />)}
+            </div>
+          </section>
+        ))}
+        {ungrouped.length > 0 && (
+          <section class="mt-12">
+            <p class="stamp text-riyal">Across the city</p>
+            <h2 class="mt-1 font-display text-3xl font-bold">{areas.length ? `More of ${city.name}` : `${city.name} memories`}</h2>
+            <div class="mt-6 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
+              {ungrouped.map((m) => <MemoryCard memory={m} />)}
+            </div>
+          </section>
+        )}
+        <p class="mt-12 text-center text-ink/80">
+          Missing your corner of {city.name}?
+          <a class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay" href="/request/">Request it →</a>
+        </p>
+      </>
+    )}
+  </main>
+</Layout>
