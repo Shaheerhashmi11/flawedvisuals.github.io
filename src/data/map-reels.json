@@ -1,25 +1,25 @@
 {
  "generated": "2026-12-17",
  "total": 265,
- "pinned": 176,
- "unpinned": 89,
+ "pinned": 182,
+ "unpinned": 83,
  "byCity": {
-  "Riyadh": 130,
+  "Riyadh": 137,
   "Dammam / Khobar": 10,
-  "Everywhere": 47,
-  "Jeddah": 34,
+  "Everywhere": 41,
+  "Jeddah": 33,
   "Madinah": 1,
   "Makkah": 1,
   "unknown": 42
  },
  "byTheme": {
-  "Parks": 23,
-  "General": 78,
+  "Parks": 22,
+  "General": 77,
   "Areas": 46,
-  "Markets": 56,
+  "Markets": 57,
   "Food": 19,
   "Objects": 10,
-  "Schools": 33
+  "Schools": 34
  },
  "reels": [
   {
@@ -748,7 +748,7 @@
    "lat": 26.2902,
    "lng": 50.21293,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DJeDMF2o19L.jpg",
    "slug": null,
    "likes": "170",
    "comments": "10"
@@ -765,7 +765,7 @@
    "lat": 26.34409,
    "lng": 50.11877,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DMqHVHGoNPE.jpg",
    "slug": null,
    "likes": "810",
    "comments": "15"
@@ -782,7 +782,7 @@
    "lat": 26.38243,
    "lng": 50.18798,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DfXZCOPIF_7.jpg",
    "slug": null,
    "likes": "22K",
    "comments": "150"
@@ -793,13 +793,13 @@
    "url": "https://www.instagram.com/reel/DfmMcj4IbnO/",
    "city": "Dammam / Khobar",
    "area": null,
-   "theme": "General",
-   "confidence": "low",
+   "theme": "Markets",
+   "confidence": "high",
    "needsConfirmation": true,
    "lat": 26.36902,
    "lng": 50.11814,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DfmMcj4IbnO.jpg",
    "slug": null,
    "likes": "2.1K",
    "comments": "45"
@@ -816,7 +816,7 @@
    "lat": 26.35327,
    "lng": 50.11868,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-Dgh-r-2IIx6.jpg",
    "slug": null,
    "likes": "5.4K",
    "comments": "130"
@@ -850,7 +850,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DJrMTYBIBXd.jpg",
    "slug": null,
    "likes": "630",
    "comments": "17"
@@ -867,7 +867,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DKZgRCtIBjo.jpg",
    "slug": null,
    "likes": "530",
    "comments": "21"
@@ -876,15 +876,15 @@
    "id": "DL4z_HNomjO",
    "title": "Is a first-person driving tour through Badiah, presented as a nostalgic…",
    "url": "https://www.instagram.com/reel/DL4z_HNomjO/",
-   "city": "Everywhere",
-   "area": null,
+   "city": "Riyadh",
+   "area": "Badiya",
    "theme": "Areas",
-   "confidence": "medium",
+   "confidence": "high",
    "needsConfirmation": false,
-   "lat": null,
-   "lng": null,
-   "pin": null,
-   "cover": null,
+   "lat": 24.60534,
+   "lng": 46.61501,
+   "pin": "area",
+   "cover": "/covers/map-DL4z_HNomjO.jpg",
    "slug": null,
    "likes": "320",
    "comments": "16"
@@ -893,15 +893,15 @@
    "id": "DLkX6gvILVy",
    "title": ", posted by Shaheer Hashmi (@flawed",
    "url": "https://www.instagram.com/reel/DLkX6gvILVy/",
-   "city": "Everywhere",
-   "area": null,
+   "city": "Riyadh",
+   "area": "Sultanah",
    "theme": "Areas",
-   "confidence": "medium",
+   "confidence": "high",
    "needsConfirmation": false,
-   "lat": null,
-   "lng": null,
-   "pin": null,
-   "cover": null,
+   "lat": 24.60394,
+   "lng": 46.67756,
+   "pin": "area",
+   "cover": "/covers/map-DLkX6gvILVy.jpg",
    "slug": null,
    "likes": "330",
    "comments": "20"
@@ -910,15 +910,15 @@
    "id": "DMGDUKdoO-g",
    "title": "IKEA store",
    "url": "https://www.instagram.com/reel/DMGDUKdoO-g/",
-   "city": "Everywhere",
+   "city": "Riyadh",
    "area": null,
    "theme": "Markets",
-   "confidence": "medium",
+   "confidence": "high",
    "needsConfirmation": false,
-   "lat": null,
-   "lng": null,
-   "pin": null,
-   "cover": null,
+   "lat": 24.72386,
+   "lng": 46.69915,
+   "pin": "city",
+   "cover": "/covers/map-DMGDUKdoO-g.jpg",
    "slug": null,
    "likes": "740",
    "comments": "32"
@@ -935,7 +935,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DOqxPXMCI4u.jpg",
    "slug": null,
    "likes": "1.6K",
    "comments": "41"
@@ -952,7 +952,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DR4z2idiH58.jpg",
    "slug": null,
    "likes": "6.3K",
    "comments": "55"
@@ -969,7 +969,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DRkHlVsiMLV.jpg",
    "slug": null,
    "likes": "8K",
    "comments": "120"
@@ -986,7 +986,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DSKo-C_CP4a.jpg",
    "slug": null,
    "likes": "2.9K",
    "comments": "35"
@@ -995,15 +995,15 @@
    "id": "DSfRkdMCEwx",
    "title": "Is a slow, atmospheric visual tribute to the former Dhuha International…",
    "url": "https://www.instagram.com/reel/DSfRkdMCEwx/",
-   "city": "Everywhere",
+   "city": "Riyadh",
    "area": null,
    "theme": "Schools",
-   "confidence": "medium",
+   "confidence": "high",
    "needsConfirmation": false,
-   "lat": null,
-   "lng": null,
-   "pin": null,
-   "cover": null,
+   "lat": 24.74762,
+   "lng": 46.65901,
+   "pin": "city",
+   "cover": "/covers/map-DSfRkdMCEwx.jpg",
    "slug": null,
    "likes": "450",
    "comments": "120"
@@ -1020,7 +1020,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DTX0z4QCJ2J.jpg",
    "slug": null,
    "likes": "10K",
    "comments": "200"
@@ -1037,7 +1037,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DWJh_iqiPlr.jpg",
    "slug": null,
    "likes": "460",
    "comments": "3"
@@ -1054,7 +1054,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DWtgjXHCBgh.jpg",
    "slug": null,
    "likes": "18K",
    "comments": "210"
@@ -1071,7 +1071,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DXWp23hCJ0b.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "47"
@@ -1088,7 +1088,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DY0Q9pfoutq.jpg",
    "slug": null,
    "likes": "660",
    "comments": "29"
@@ -1105,7 +1105,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DaaeqaYI2HJ.jpg",
    "slug": null,
    "likes": "2.2K",
    "comments": "20"
@@ -1114,15 +1114,15 @@
    "id": "DasgJ-bIIH3",
    "title": "Is a first-person driving tour of Wadi Hanifa Park in Saudi Arabia,…",
    "url": "https://www.instagram.com/reel/DasgJ-bIIH3/",
-   "city": "Everywhere",
-   "area": null,
+   "city": "Riyadh",
+   "area": "Wadi Hanifa",
    "theme": "Parks",
-   "confidence": "medium",
+   "confidence": "high",
    "needsConfirmation": false,
-   "lat": null,
-   "lng": null,
-   "pin": null,
-   "cover": null,
+   "lat": 24.61934,
+   "lng": 46.58282,
+   "pin": "area",
+   "cover": "/covers/map-DasgJ-bIIH3.jpg",
    "slug": null,
    "likes": "1.4K",
    "comments": "33"
@@ -1139,7 +1139,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Db0msNGosZd.jpg",
    "slug": null,
    "likes": "17K",
    "comments": "95"
@@ -1156,7 +1156,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DbTIUP9I2oY.jpg",
    "slug": null,
    "likes": "8.7K",
    "comments": "100"
@@ -1173,7 +1173,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Dbdbi61I2yT.jpg",
    "slug": null,
    "likes": "6.7K",
    "comments": "110"
@@ -1190,7 +1190,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DbyG8GzoMgY.jpg",
    "slug": null,
    "likes": "530",
    "comments": "23"
@@ -1207,7 +1207,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DcD3hrRIWjM.jpg",
    "slug": null,
    "likes": "720",
    "comments": "27"
@@ -1224,7 +1224,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DctPUtEIMNq.jpg",
    "slug": null,
    "likes": "20K",
    "comments": "3.3K"
@@ -1241,7 +1241,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DcyYDngIp5o.jpg",
    "slug": null,
    "likes": "6.9K",
    "comments": "92"
@@ -1258,7 +1258,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DdbVr8RoXz3.jpg",
    "slug": null,
    "likes": "22K",
    "comments": "150"
@@ -1275,7 +1275,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DdywL-XoJeK.jpg",
    "slug": null,
    "likes": "8.3K",
    "comments": "64"
@@ -1292,7 +1292,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DeFCK1JoNrg.jpg",
    "slug": null,
    "likes": "34K",
    "comments": "370"
@@ -1301,15 +1301,15 @@
    "id": "De_4AfAo8Mm",
    "title": "This video is a quiet, observational tour of the exterior of the former…",
    "url": "https://www.instagram.com/reel/De_4AfAo8Mm/",
-   "city": "Everywhere",
+   "city": "Riyadh",
    "area": null,
    "theme": "Schools",
-   "confidence": "medium",
+   "confidence": "high",
    "needsConfirmation": false,
-   "lat": null,
-   "lng": null,
-   "pin": null,
-   "cover": null,
+   "lat": 24.73394,
+   "lng": 46.66738,
+   "pin": "city",
+   "cover": "/covers/map-De_4AfAo8Mm.jpg",
    "slug": null,
    "likes": "810",
    "comments": "97"
@@ -1343,7 +1343,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Del9L3-IqAa.jpg",
    "slug": null,
    "likes": "1.6K",
    "comments": "43"
@@ -1360,7 +1360,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DezDVHvoYDC.jpg",
    "slug": null,
    "likes": "4.6K",
    "comments": "72"
@@ -1377,7 +1377,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DfKFeOyoOMF.jpg",
    "slug": null,
    "likes": "1.9K",
    "comments": "25"
@@ -1394,7 +1394,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Dfje-rFoNYt.jpg",
    "slug": null,
    "likes": "19K",
    "comments": "400"
@@ -1411,7 +1411,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Dg-S2r-sNAF.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "42"
@@ -1428,7 +1428,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Dg2lKsAI9TP.jpg",
    "slug": null,
    "likes": "5.6K",
    "comments": "74"
@@ -1445,7 +1445,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Dg4202kIfqY.jpg",
    "slug": null,
    "likes": "3K",
    "comments": "43"
@@ -1462,7 +1462,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Dg9rn5lIxXO.jpg",
    "slug": null,
    "likes": "8.6K",
    "comments": "110"
@@ -1479,7 +1479,7 @@
    "lat": 21.46321,
    "lng": 39.23579,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DT-jv9miBbU.jpg",
    "slug": null,
    "likes": "5.6K",
    "comments": "81"
@@ -1496,7 +1496,7 @@
    "lat": 21.48122,
    "lng": 39.18466,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DT21u9QiDAl.jpg",
    "slug": null,
    "likes": "9.6K",
    "comments": "78"
@@ -1513,7 +1513,7 @@
    "lat": 21.48751,
    "lng": 39.16631,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DUDhdF7CABr.jpg",
    "slug": null,
    "likes": "6.6K",
    "comments": "52"
@@ -1524,13 +1524,13 @@
    "url": "https://www.instagram.com/reel/DUODAyliJcS/",
    "city": "Jeddah",
    "area": null,
-   "theme": "Parks",
-   "confidence": "medium",
+   "theme": "Schools",
+   "confidence": "high",
    "needsConfirmation": true,
    "lat": 21.47167,
    "lng": 39.2366,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DUODAyliJcS.jpg",
    "slug": null,
    "likes": "6.1K",
    "comments": "120"
@@ -1547,7 +1547,7 @@
    "lat": 21.51892,
    "lng": 39.22571,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DUYWaV5CBUa.jpg",
    "slug": null,
    "likes": "6.3K",
    "comments": "25"
@@ -1556,15 +1556,15 @@
    "id": "DUu8aT7CNLZ",
    "title": "King Abdulaziz airport runway Jeddah",
    "url": "https://www.instagram.com/reel/DUu8aT7CNLZ/",
-   "city": "Jeddah",
+   "city": "Riyadh",
    "area": null,
    "theme": "General",
-   "confidence": "low",
+   "confidence": "high",
    "needsConfirmation": true,
-   "lat": 21.50344,
-   "lng": 39.22931,
+   "lat": 24.73124,
+   "lng": 46.71211,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DUu8aT7CNLZ.jpg",
    "slug": null,
    "likes": "7.7K",
    "comments": "60"
@@ -1581,7 +1581,7 @@
    "lat": 21.57531,
    "lng": 39.1852,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DaLBGjBoTky.jpg",
    "slug": null,
    "likes": "610",
    "comments": "17"
@@ -1593,12 +1593,12 @@
    "city": "Jeddah",
    "area": null,
    "theme": "Schools",
-   "confidence": "medium",
+   "confidence": "high",
    "needsConfirmation": true,
    "lat": 21.44206,
    "lng": 39.2051,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DaNm98GoCHo.jpg",
    "slug": null,
    "likes": "3.1K",
    "comments": "140"
@@ -1615,7 +1615,7 @@
    "lat": 21.47365,
    "lng": 39.22697,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DaX52DToUew.jpg",
    "slug": null,
    "likes": "7K",
    "comments": "130"
@@ -1632,7 +1632,7 @@
    "lat": 21.52585,
    "lng": 39.16406,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DaiQcg2KTzj.jpg",
    "slug": null,
    "likes": "2.2K",
    "comments": "66"
@@ -1649,7 +1649,7 @@
    "lat": 21.50686,
    "lng": 39.20681,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DakxtYWIm3l.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "36"
@@ -1666,7 +1666,7 @@
    "lat": 21.51217,
    "lng": 39.22265,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DanQQ_BIOeC.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "32"
@@ -1683,7 +1683,7 @@
    "lat": 21.52045,
    "lng": 39.20735,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DavFEixoXHq.jpg",
    "slug": null,
    "likes": "4.6K",
    "comments": "65"
@@ -1700,7 +1700,7 @@
    "lat": 21.47086,
    "lng": 39.18728,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DbLaKHfIBwF.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "8"
@@ -1717,7 +1717,7 @@
    "lat": 21.52135,
    "lng": 39.23516,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DbYRrpGotoY.jpg",
    "slug": null,
    "likes": "2.7K",
    "comments": "87"
@@ -1734,7 +1734,7 @@
    "lat": 21.46159,
    "lng": 39.21185,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DblJrcmo_GT.jpg",
    "slug": null,
    "likes": "2.7K",
    "comments": "60"
@@ -1751,7 +1751,7 @@
    "lat": 21.48322,
    "lng": 39.18011,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DbnumIMo7UA.jpg",
    "slug": null,
    "likes": "5.6K",
    "comments": "77"
@@ -1768,7 +1768,7 @@
    "lat": 21.48462,
    "lng": 39.18575,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DcJM3q-oUuQ.jpg",
    "slug": null,
    "likes": "1.9K",
    "comments": "39"
@@ -1785,7 +1785,7 @@
    "lat": 21.51928,
    "lng": 39.18521,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DcL3zfmonZU.jpg",
    "slug": null,
    "likes": "910",
    "comments": "40"
@@ -1802,7 +1802,7 @@
    "lat": 21.47635,
    "lng": 39.2204,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DcTcVUdIx_i.jpg",
    "slug": null,
    "likes": "7.7K",
    "comments": "120"
@@ -1819,7 +1819,7 @@
    "lat": 21.47203,
    "lng": 39.21095,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DcbMRRKIgOZ.jpg",
    "slug": null,
    "likes": "34K",
    "comments": "210"
@@ -1836,7 +1836,7 @@
    "lat": 21.44773,
    "lng": 39.14993,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-Df9wx6GKDjJ.jpg",
    "slug": null,
    "likes": "2.4K",
    "comments": "89"
@@ -1853,7 +1853,7 @@
    "lat": 21.49462,
    "lng": 39.22607,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DgFcWjkIVZY.jpg",
    "slug": null,
    "likes": "560",
    "comments": "25"
@@ -1863,14 +1863,14 @@
    "title": "Al Jazira Store Jeddah",
    "url": "https://www.instagram.com/reel/DgIKFNPI38m/",
    "city": "Jeddah",
-   "area": "Al Balad",
+   "area": "Aziziah",
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.48024,
-   "lng": 39.18228,
+   "lat": 21.57724,
+   "lng": 39.18628,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DgIKFNPI38m.jpg",
    "slug": null,
    "likes": "2.5K",
    "comments": "37"
@@ -1887,7 +1887,7 @@
    "lat": 21.48158,
    "lng": 39.18956,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DgM5Ki7oSRa.jpg",
    "slug": null,
    "likes": "3K",
    "comments": "34"
@@ -1938,7 +1938,7 @@
    "lat": 24.47125,
    "lng": 39.63918,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DRP10bziFvx.jpg",
    "slug": null,
    "likes": "300",
    "comments": "6"
@@ -1955,7 +1955,7 @@
    "lat": 21.40891,
    "lng": 39.78354,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DRUVVT4CJsP.jpg",
    "slug": null,
    "likes": "5.8K",
    "comments": "42"
@@ -1972,7 +1972,7 @@
    "lat": 24.68543,
    "lng": 46.71103,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DJ4rjduozLW.jpg",
    "slug": null,
    "likes": "1.7K",
    "comments": "90"
@@ -1989,7 +1989,7 @@
    "lat": 24.62476,
    "lng": 46.67857,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DJ84b_0oh_y.jpg",
    "slug": null,
    "likes": "5K",
    "comments": "150"
@@ -2006,7 +2006,7 @@
    "lat": 24.6269,
    "lng": 46.67834,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DJ_g4GNI2d4.jpg",
    "slug": null,
    "likes": "10K",
    "comments": "270"
@@ -2023,7 +2023,7 @@
    "lat": 24.62485,
    "lng": 46.71273,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DJt4wIsINPo.jpg",
    "slug": null,
    "likes": "170",
    "comments": "5"
@@ -2040,7 +2040,7 @@
    "lat": 24.68156,
    "lng": 46.63336,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DJw2VtdIOnm.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "88"
@@ -2057,7 +2057,7 @@
    "lat": 24.63176,
    "lng": 46.71352,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DK4Ki5joscy.jpg",
    "slug": null,
    "likes": "800",
    "comments": "23"
@@ -2074,7 +2074,7 @@
    "lat": 24.68039,
    "lng": 46.68421,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DKACPnjoF6D.jpg",
    "slug": null,
    "likes": "530",
    "comments": "13"
@@ -2091,7 +2091,7 @@
    "lat": 24.7253,
    "lng": 46.66342,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DKCT7bcotCb.jpg",
    "slug": null,
    "likes": "1.4K",
    "comments": "48"
@@ -2108,7 +2108,7 @@
    "lat": 24.62412,
    "lng": 46.71972,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DKKJDIRoGzw.jpg",
    "slug": null,
    "likes": "1.5K",
    "comments": "26"
@@ -2125,7 +2125,7 @@
    "lat": 24.62526,
    "lng": 46.67636,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DKRmjYvoo5E.jpg",
    "slug": null,
    "likes": "470",
    "comments": "16"
@@ -2142,7 +2142,7 @@
    "lat": 24.63164,
    "lng": 46.68397,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DKUVyvyIDWx.jpg",
    "slug": null,
    "likes": "560",
    "comments": "19"
@@ -2159,7 +2159,7 @@
    "lat": 24.63849,
    "lng": 46.6751,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DKhPZRsozaB.jpg",
    "slug": null,
    "likes": "1.7K",
    "comments": "62"
@@ -2193,7 +2193,7 @@
    "lat": 24.70793,
    "lng": 46.63327,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DKt460-oj6l.jpg",
    "slug": null,
    "likes": "1.4K",
    "comments": "57"
@@ -2210,7 +2210,7 @@
    "lat": 24.6286,
    "lng": 46.70917,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DKww41oIYtg.jpg",
    "slug": null,
    "likes": "2.3K",
    "comments": "110"
@@ -2227,7 +2227,7 @@
    "lat": 24.68237,
    "lng": 46.68619,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DKzR4cbo3n3.jpg",
    "slug": null,
    "likes": "1.3K",
    "comments": "41"
@@ -2244,7 +2244,7 @@
    "lat": 24.70167,
    "lng": 46.76557,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DL9_BrrIujq.jpg",
    "slug": null,
    "likes": "1.5K",
    "comments": "26"
@@ -2261,7 +2261,7 @@
    "lat": 24.74123,
    "lng": 46.65631,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DLSDxogoNVF.jpg",
    "slug": null,
    "likes": "950",
    "comments": "29"
@@ -2278,7 +2278,7 @@
    "lat": 24.72221,
    "lng": 46.79451,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DLUo_7-ov6X.jpg",
    "slug": null,
    "likes": "730",
    "comments": "27"
@@ -2295,7 +2295,7 @@
    "lat": 24.70235,
    "lng": 46.68619,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DLm3Ad5qMPV.jpg",
    "slug": null,
    "likes": "480",
    "comments": "22"
@@ -2312,7 +2312,7 @@
    "lat": 24.71406,
    "lng": 46.79358,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DLz1S63oq2A.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "32"
@@ -2329,7 +2329,7 @@
    "lat": 24.68381,
    "lng": 46.64245,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DM0Q-NUoNQY.jpg",
    "slug": null,
    "likes": "4.1K",
    "comments": "130"
@@ -2346,7 +2346,7 @@
    "lat": 24.72522,
    "lng": 46.79272,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DM8HrshIbiK.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "19"
@@ -2363,7 +2363,7 @@
    "lat": 24.66049,
    "lng": 46.70507,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DMN0G_IoCab.jpg",
    "slug": null,
    "likes": "7K",
    "comments": "140"
@@ -2380,7 +2380,7 @@
    "lat": 24.74717,
    "lng": 46.6825,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DMS7ZZyoSGY.jpg",
    "slug": null,
    "likes": "13K",
    "comments": "470"
@@ -2397,7 +2397,7 @@
    "lat": 24.67535,
    "lng": 46.64236,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DMVgdLAI6aQ.jpg",
    "slug": null,
    "likes": "6.1K",
    "comments": "190"
@@ -2414,7 +2414,7 @@
    "lat": 24.67931,
    "lng": 46.65586,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DMYGfgKI_3x.jpg",
    "slug": null,
    "likes": "1.4K",
    "comments": "32"
@@ -2448,7 +2448,7 @@
    "lat": 24.66741,
    "lng": 46.72298,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DMdOrYMow9I.jpg",
    "slug": null,
    "likes": "3.6K",
    "comments": "110"
@@ -2465,7 +2465,7 @@
    "lat": 24.70586,
    "lng": 46.64299,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DMx1EeGIVv6.jpg",
    "slug": null,
    "likes": "460",
    "comments": "42"
@@ -2482,7 +2482,7 @@
    "lat": 24.63092,
    "lng": 46.68131,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DNBS9f9IBZO.jpg",
    "slug": null,
    "likes": "16K",
    "comments": "320"
@@ -2499,7 +2499,7 @@
    "lat": 24.67511,
    "lng": 46.7149,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DND3pQjIpDS.jpg",
    "slug": null,
    "likes": "23K",
    "comments": "500"
@@ -2516,7 +2516,7 @@
    "lat": 24.71758,
    "lng": 46.78675,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DNTTEqLovch.jpg",
    "slug": null,
    "likes": "950",
    "comments": "35"
@@ -2533,7 +2533,7 @@
    "lat": 24.67133,
    "lng": 46.71881,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DNV3msyIUza.jpg",
    "slug": null,
    "likes": "580",
    "comments": "25"
@@ -2550,7 +2550,7 @@
    "lat": 24.70802,
    "lng": 46.63174,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DNgKuWmoX1U.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "11"
@@ -2567,7 +2567,7 @@
    "lat": 24.61826,
    "lng": 46.6947,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DNlQq0LoUWE.jpg",
    "slug": null,
    "likes": "7.2K",
    "comments": "200"
@@ -2584,7 +2584,7 @@
    "lat": 24.69569,
    "lng": 46.67386,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DNyiGDR0DgZ.jpg",
    "slug": null,
    "likes": "27K",
    "comments": "210"
@@ -2601,7 +2601,7 @@
    "lat": 24.66928,
    "lng": 46.72342,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DOlr7H7CDSW.jpg",
    "slug": null,
    "likes": "1.3K",
    "comments": "54"
@@ -2618,7 +2618,7 @@
    "lat": 24.74258,
    "lng": 46.66711,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DPROFroCO1G.jpg",
    "slug": null,
    "likes": "20K",
    "comments": "260"
@@ -2635,7 +2635,7 @@
    "lat": 24.67661,
    "lng": 46.67314,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DPWiA6IiEcO.jpg",
    "slug": null,
    "likes": "470",
    "comments": "18"
@@ -2652,7 +2652,7 @@
    "lat": 24.67004,
    "lng": 46.67602,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DQO4mjPiGos.jpg",
    "slug": null,
    "likes": "3K",
    "comments": "63"
@@ -2669,7 +2669,7 @@
    "lat": 24.66942,
    "lng": 46.72208,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DQuHplRCF9F.jpg",
    "slug": null,
    "likes": "1.4K",
    "comments": "26"
@@ -2686,7 +2686,7 @@
    "lat": 24.63148,
    "lng": 46.6774,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DQwn4j9CCe6.jpg",
    "slug": null,
    "likes": "4.3K",
    "comments": "95"
@@ -2703,7 +2703,7 @@
    "lat": 24.75014,
    "lng": 46.63543,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DRM5gQwCHKh.jpg",
    "slug": null,
    "likes": "960",
    "comments": "29"
@@ -2720,7 +2720,7 @@
    "lat": 24.72386,
    "lng": 46.68763,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DRe6AYeCLAh.jpg",
    "slug": null,
    "likes": "1.6K",
    "comments": "21"
@@ -2737,7 +2737,7 @@
    "lat": 24.68786,
    "lng": 46.65163,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DRnLq-dCICR.jpg",
    "slug": null,
    "likes": "5.3K",
    "comments": "140"
@@ -2754,7 +2754,7 @@
    "lat": 24.7379,
    "lng": 46.64686,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DRrynGZDHwQ.jpg",
    "slug": null,
    "likes": "16K",
    "comments": "270"
@@ -2771,7 +2771,7 @@
    "lat": 24.73898,
    "lng": 46.6411,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DRuWWfViEmp.jpg",
    "slug": null,
    "likes": "4.6K",
    "comments": "86"
@@ -2788,7 +2788,7 @@
    "lat": 24.67499,
    "lng": 46.63831,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DS4-LlqiHkD.jpg",
    "slug": null,
    "likes": "3K",
    "comments": "200"
@@ -2805,7 +2805,7 @@
    "lat": 24.69515,
    "lng": 46.66045,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DSAYDpQCG0m.jpg",
    "slug": null,
    "likes": "6.2K",
    "comments": "57"
@@ -2822,7 +2822,7 @@
    "lat": 24.59842,
    "lng": 46.7153,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DSC-g1mCDcE.jpg",
    "slug": null,
    "likes": "5.6K",
    "comments": "120"
@@ -2839,7 +2839,7 @@
    "lat": 24.631,
    "lng": 46.68142,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DScob90iGHR.jpg",
    "slug": null,
    "likes": "2.8K",
    "comments": "68"
@@ -2856,7 +2856,7 @@
    "lat": 24.69227,
    "lng": 46.66414,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DSh1vqyiDN2.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "84"
@@ -2873,7 +2873,7 @@
    "lat": 24.67697,
    "lng": 46.66504,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DSkYobhiBnv.jpg",
    "slug": null,
    "likes": "1.4K",
    "comments": "15"
@@ -2890,7 +2890,7 @@
    "lat": 24.63168,
    "lng": 46.72074,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DSm9X6zCKUW.jpg",
    "slug": null,
    "likes": "4.2K",
    "comments": "130"
@@ -2907,7 +2907,7 @@
    "lat": 24.67506,
    "lng": 46.72186,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DTF5YnkCIvs.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "56"
@@ -2924,7 +2924,7 @@
    "lat": 24.68561,
    "lng": 46.67314,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DTSx-EHCKI2.jpg",
    "slug": null,
    "likes": "2K",
    "comments": "29"
@@ -2941,7 +2941,7 @@
    "lat": 24.6848,
    "lng": 46.64794,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DTVLPtfiAxg.jpg",
    "slug": null,
    "likes": "1.4K",
    "comments": "110"
@@ -2958,7 +2958,7 @@
    "lat": 24.72737,
    "lng": 46.71409,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DUTOG9qiGwd.jpg",
    "slug": null,
    "likes": "29K",
    "comments": "73"
@@ -2975,7 +2975,7 @@
    "lat": 24.74042,
    "lng": 46.64884,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DVWelhNiD5q.jpg",
    "slug": null,
    "likes": "3.4K",
    "comments": "91"
@@ -2992,7 +2992,7 @@
    "lat": 24.67004,
    "lng": 46.71481,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DVylFwwiDqO.jpg",
    "slug": null,
    "likes": "23K",
    "comments": "55"
@@ -3009,7 +3009,7 @@
    "lat": 24.71549,
    "lng": 46.70095,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DW6ZBD7CO-f.jpg",
    "slug": null,
    "likes": "5.7K",
    "comments": "110"
@@ -3026,7 +3026,7 @@
    "lat": 24.63479,
    "lng": 46.6772,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DWFP67CiJuQ.jpg",
    "slug": null,
    "likes": "2K",
    "comments": "36"
@@ -3043,7 +3043,7 @@
    "lat": 24.67248,
    "lng": 46.72043,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DWOegdzCN9Y.jpg",
    "slug": null,
    "likes": "2.4K",
    "comments": "46"
@@ -3060,7 +3060,7 @@
    "lat": 24.72638,
    "lng": 46.67782,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DY1Gcl9oICI.jpg",
    "slug": null,
    "likes": "2.7K",
    "comments": "35"
@@ -3077,7 +3077,7 @@
    "lat": 24.6708,
    "lng": 46.72341,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DY2k0yVoNC1.jpg",
    "slug": null,
    "likes": "1.8K",
    "comments": "79"
@@ -3094,7 +3094,7 @@
    "lat": 24.70892,
    "lng": 46.70041,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DYM_8dgo2PX.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "47"
@@ -3111,7 +3111,7 @@
    "lat": 24.62698,
    "lng": 46.6742,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DYPbeyCKucS.jpg",
    "slug": null,
    "likes": "7.5K",
    "comments": "400"
@@ -3128,7 +3128,7 @@
    "lat": 24.72611,
    "lng": 46.65388,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DYkDi-Bof4r.jpg",
    "slug": null,
    "likes": "12K",
    "comments": "380"
@@ -3145,7 +3145,7 @@
    "lat": 24.72719,
    "lng": 46.66459,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DYo6FuXoGR2.jpg",
    "slug": null,
    "likes": "2.5K",
    "comments": "21"
@@ -3162,7 +3162,7 @@
    "lat": 24.6246,
    "lng": 46.68086,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DYw27KHIb8s.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "110"
@@ -3179,7 +3179,7 @@
    "lat": 24.69533,
    "lng": 46.68529,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DZSYlyVoODx.jpg",
    "slug": null,
    "likes": "730",
    "comments": "18"
@@ -3196,7 +3196,7 @@
    "lat": 24.71324,
    "lng": 46.70509,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DZkZpuBIYUe.jpg",
    "slug": null,
    "likes": "7.4K",
    "comments": "210"
@@ -3213,7 +3213,7 @@
    "lat": 24.63448,
    "lng": 46.68523,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DZutQJLRTn_.jpg",
    "slug": null,
    "likes": "1.5K",
    "comments": "52"
@@ -3230,7 +3230,7 @@
    "lat": 24.73106,
    "lng": 46.63516,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DZz5FczI-tZ.jpg",
    "slug": null,
    "likes": "1.8K",
    "comments": "21"
@@ -3247,7 +3247,7 @@
    "lat": 24.67571,
    "lng": 46.6978,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-Da2zhxjIYoQ.jpg",
    "slug": null,
    "likes": "640",
    "comments": "52"
@@ -3264,7 +3264,7 @@
    "lat": 24.73682,
    "lng": 46.69339,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DaSwTY1o2ye.jpg",
    "slug": null,
    "likes": "8.6K",
    "comments": "87"
@@ -3281,7 +3281,7 @@
    "lat": 24.67301,
    "lng": 46.72436,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DadDXWYKrId.jpg",
    "slug": null,
    "likes": "600",
    "comments": "42"
@@ -3298,7 +3298,7 @@
    "lat": 24.73376,
    "lng": 46.69501,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DafoMhDoM3E.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "28"
@@ -3315,7 +3315,7 @@
    "lat": 24.75122,
    "lng": 46.64776,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-Dap76g9I9IN.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "13"
@@ -3332,7 +3332,7 @@
    "lat": 24.63359,
    "lng": 46.68119,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-Db3RncqI3s7.jpg",
    "slug": null,
    "likes": "2.5K",
    "comments": "61"
@@ -3349,7 +3349,7 @@
    "lat": 24.70082,
    "lng": 46.6555,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DbBGdRJopsj.jpg",
    "slug": null,
    "likes": "1.6K",
    "comments": "29"
@@ -3366,7 +3366,7 @@
    "lat": 24.7505,
    "lng": 46.6978,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DcdzE_7Ica8.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "31"
@@ -3383,7 +3383,7 @@
    "lat": 24.67148,
    "lng": 46.71679,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DcgcR_YowoS.jpg",
    "slug": null,
    "likes": "14K",
    "comments": "130"
@@ -3400,7 +3400,7 @@
    "lat": 24.66977,
    "lng": 46.68538,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DcqpxS8qBR8.jpg",
    "slug": null,
    "likes": "4.7K",
    "comments": "140"
@@ -3417,7 +3417,7 @@
    "lat": 24.60186,
    "lng": 46.70639,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-Dd9eWFTo9Q0.jpg",
    "slug": null,
    "likes": "1.7K",
    "comments": "31"
@@ -3434,7 +3434,7 @@
    "lat": 24.63302,
    "lng": 46.67646,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DdJchbZI9d_.jpg",
    "slug": null,
    "likes": "3.4K",
    "comments": "75"
@@ -3451,7 +3451,7 @@
    "lat": 24.71558,
    "lng": 46.63057,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DdWPEXhIcLx.jpg",
    "slug": null,
    "likes": "2.5K",
    "comments": "66"
@@ -3468,7 +3468,7 @@
    "lat": 24.73709,
    "lng": 46.7158,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DdZCz8qIObW.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "46"
@@ -3485,7 +3485,7 @@
    "lat": 24.63419,
    "lng": 46.6816,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-Dd_MYMkoxsX.jpg",
    "slug": null,
    "likes": "3.4K",
    "comments": "76"
@@ -3502,7 +3502,7 @@
    "lat": 24.67337,
    "lng": 46.71657,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-Dd_rmKoIVed.jpg",
    "slug": null,
    "likes": "13K",
    "comments": "250"
@@ -3519,7 +3519,7 @@
    "lat": 24.719,
    "lng": 46.66378,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DdeGGZ4IGly.jpg",
    "slug": null,
    "likes": "6.8K",
    "comments": "60"
@@ -3536,7 +3536,7 @@
    "lat": 24.67608,
    "lng": 46.64583,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DdtjflUIncJ.jpg",
    "slug": null,
    "likes": "2.8K",
    "comments": "71"
@@ -3553,7 +3553,7 @@
    "lat": 24.63422,
    "lng": 46.71507,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-De1x7_aoj7f.jpg",
    "slug": null,
    "likes": "8.3K",
    "comments": "81"
@@ -3570,7 +3570,7 @@
    "lat": 24.73358,
    "lng": 46.69447,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-De4j2qpIga2.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "38"
@@ -3587,7 +3587,7 @@
    "lat": 24.69668,
    "lng": 46.6753,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-De9SWI8IrOQ.jpg",
    "slug": null,
    "likes": "4.3K",
    "comments": "110"
@@ -3604,7 +3604,7 @@
    "lat": 24.62551,
    "lng": 46.67958,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DeEtoxiI2cJ.jpg",
    "slug": null,
    "likes": "1K",
    "comments": "25"
@@ -3621,7 +3621,7 @@
    "lat": 24.67168,
    "lng": 46.72264,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DejXdQOIZUh.jpg",
    "slug": null,
    "likes": "36K",
    "comments": "500"
@@ -3638,7 +3638,7 @@
    "lat": 24.63493,
    "lng": 46.68032,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-Demf61moIKB.jpg",
    "slug": null,
    "likes": "20K",
    "comments": "190"
@@ -3655,7 +3655,7 @@
    "lat": 24.75824,
    "lng": 46.69501,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DfATdruoHyT.jpg",
    "slug": null,
    "likes": "890",
    "comments": "18"
@@ -3672,7 +3672,7 @@
    "lat": 24.63118,
    "lng": 46.68421,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DfHhB-WIl7w.jpg",
    "slug": null,
    "likes": "4.9K",
    "comments": "130"
@@ -3689,7 +3689,7 @@
    "lat": 24.67542,
    "lng": 46.72066,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DfP0BCjoB5L.jpg",
    "slug": null,
    "likes": "2.1K",
    "comments": "64"
@@ -3706,7 +3706,7 @@
    "lat": 24.63568,
    "lng": 46.68024,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DfSEvECowDb.jpg",
    "slug": null,
    "likes": "1.7K",
    "comments": "39"
@@ -3723,7 +3723,7 @@
    "lat": 24.66778,
    "lng": 46.71681,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DfUn6uVIYgs.jpg",
    "slug": null,
    "likes": "8.5K",
    "comments": "160"
@@ -3740,7 +3740,7 @@
    "lat": 24.72809,
    "lng": 46.69735,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DfcU1FGobCJ.jpg",
    "slug": null,
    "likes": "2.8K",
    "comments": "48"
@@ -3757,7 +3757,7 @@
    "lat": 24.66705,
    "lng": 46.72431,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-Dfe4xiKoL4w.jpg",
    "slug": null,
    "likes": "1.3K",
    "comments": "20"
@@ -3774,7 +3774,7 @@
    "lat": 24.62522,
    "lng": 46.6855,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DgnGkYMxprr.jpg",
    "slug": null,
    "likes": "6.7K",
    "comments": "170"
@@ -3791,7 +3791,7 @@
    "lat": 24.75752,
    "lng": 46.71076,
    "pin": "city",
-   "cover": null,
+   "cover": "/covers/map-DgsRyxcIf4T.jpg",
    "slug": null,
    "likes": "1.7K",
    "comments": "44"
@@ -3808,7 +3808,7 @@
    "lat": 24.62615,
    "lng": 46.67554,
    "pin": "area",
-   "cover": null,
+   "cover": "/covers/map-DhDexRqoRaf.jpg",
    "slug": null,
    "likes": "690",
    "comments": "9"
@@ -3825,7 +3825,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DJ6l7Onoj1O.jpg",
    "slug": null,
    "likes": null,
    "comments": null
@@ -3842,7 +3842,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DJzWpneIOEY.jpg",
    "slug": null,
    "likes": "390",
    "comments": "13"
@@ -3859,7 +3859,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DLM46Y0I3FZ.jpg",
    "slug": null,
    "likes": "2.4K",
    "comments": "140"
@@ -3876,7 +3876,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DLxN6bYIvpp.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "200"
@@ -3893,7 +3893,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DMss6BFIfqK.jpg",
    "slug": null,
    "likes": "720",
    "comments": "40"
@@ -3910,7 +3910,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DOTqgD1iIpi.jpg",
    "slug": null,
    "likes": "3.2K",
    "comments": "150"
@@ -3927,7 +3927,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DRw8DozCCB6.jpg",
    "slug": null,
    "likes": "1.4K",
    "comments": "49"
@@ -3944,7 +3944,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DSFnmwuCIqS.jpg",
    "slug": null,
    "likes": "6.4K",
    "comments": "95"
@@ -3961,7 +3961,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DTmruyhCLGR.jpg",
    "slug": null,
    "likes": "9.6K",
    "comments": "140"
@@ -3978,7 +3978,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DX4OM7hI11A.jpg",
    "slug": null,
    "likes": "4.5K",
    "comments": "59"
@@ -3995,7 +3995,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DXCXDE7CKsE.jpg",
    "slug": null,
    "likes": "7.4K",
    "comments": "56"
@@ -4012,7 +4012,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DXMZwumCAc-.jpg",
    "slug": null,
    "likes": "2.9K",
    "comments": "140"
@@ -4029,7 +4029,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DYCkeI_IjPO.jpg",
    "slug": null,
    "likes": "7.1K",
    "comments": "78"
@@ -4046,7 +4046,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DZ2bqmWRMCM.jpg",
    "slug": null,
    "likes": "2.2K",
    "comments": "33"
@@ -4063,7 +4063,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DZC9Lizoivr.jpg",
    "slug": null,
    "likes": "1K",
    "comments": "150"
@@ -4080,7 +4080,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DZFiCInoMc2.jpg",
    "slug": null,
    "likes": "4.5K",
    "comments": "120"
@@ -4097,7 +4097,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DaIcWkroUWn.jpg",
    "slug": null,
    "likes": "930",
    "comments": "86"
@@ -4114,7 +4114,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DbI065FI9Mv.jpg",
    "slug": null,
    "likes": "9K",
    "comments": "100"
@@ -4131,7 +4131,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DbQlqyCIxwi.jpg",
    "slug": null,
    "likes": "41K",
    "comments": "280"
@@ -4148,7 +4148,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DbVtFQmoO5M.jpg",
    "slug": null,
    "likes": "10K",
    "comments": "75"
@@ -4165,7 +4165,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DbqTWiBqTmJ.jpg",
    "slug": null,
    "likes": "4.6K",
    "comments": "120"
@@ -4182,7 +4182,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DbvcoNXIcj4.jpg",
    "slug": null,
    "likes": "220",
    "comments": "11"
@@ -4199,7 +4199,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Dc09vhLI7ot.jpg",
    "slug": null,
    "likes": "390",
    "comments": "68"
@@ -4216,7 +4216,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Dc8rIWKoilx.jpg",
    "slug": null,
    "likes": "630",
    "comments": "9"
@@ -4233,7 +4233,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DcoHveMIesx.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "37"
@@ -4250,7 +4250,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DdG_SujItQ7.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "64"
@@ -4267,7 +4267,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DdMEBBAIVG3.jpg",
    "slug": null,
    "likes": "230",
    "comments": "17"
@@ -4284,7 +4284,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DdRhkxaoDFy.jpg",
    "slug": null,
    "likes": "2.4K",
    "comments": "190"
@@ -4301,7 +4301,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DdUGIKNIjkH.jpg",
    "slug": null,
    "likes": "680",
    "comments": "56"
@@ -4318,7 +4318,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DdjRG1wIp9l.jpg",
    "slug": null,
    "likes": "1.5K",
    "comments": "32"
@@ -4335,7 +4335,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DeHoOmKIhOn.jpg",
    "slug": null,
    "likes": "790",
    "comments": "35"
@@ -4352,7 +4352,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DeJrKRiIk2V.jpg",
    "slug": null,
    "likes": "710",
    "comments": "12"
@@ -4369,7 +4369,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DeRVb5KI1ag.jpg",
    "slug": null,
    "likes": "4K",
    "comments": "330"
@@ -4386,7 +4386,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Deb2Q78I1IO.jpg",
    "slug": null,
    "likes": "1.6K",
    "comments": "210"
@@ -4403,7 +4403,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DehMlGZo9yH.jpg",
    "slug": null,
    "likes": "7.4K",
    "comments": "66"
@@ -4420,7 +4420,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DeooMMjorMY.jpg",
    "slug": null,
    "likes": "930",
    "comments": "45"
@@ -4437,7 +4437,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DfFQ4LxoC8R.jpg",
    "slug": null,
    "likes": "1.8K",
    "comments": "28"
@@ -4454,7 +4454,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DfXQN9WoDVd.jpg",
    "slug": null,
    "likes": "480",
    "comments": "14"
@@ -4471,7 +4471,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-Dg0QxRKIF0J.jpg",
    "slug": null,
    "likes": "1.7K",
    "comments": "18"
@@ -4488,7 +4488,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DgCs-pZoVp9.jpg",
    "slug": null,
    "likes": "800",
    "comments": "18"
@@ -4505,7 +4505,7 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DgabBYaIwuH.jpg",
    "slug": null,
    "likes": "1.1K",
    "comments": "30"
@@ -4522,10 +4522,11 @@
    "lat": null,
    "lng": null,
    "pin": null,
-   "cover": null,
+   "cover": "/covers/map-DhAmYzMo26K.jpg",
    "slug": null,
    "likes": "1.2K",
    "comments": "24"
   }
- ]
+ ],
+ "covers": 259
 }
