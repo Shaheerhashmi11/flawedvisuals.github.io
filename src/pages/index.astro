@@ -105,7 +105,7 @@ const featured = memories.filter((m) => m.featured);
     <div class="mt-8 grid gap-4 sm:grid-cols-3 sm:gap-6">
       {
         voiceComments.map((c) => (
-          <figure class="flex flex-col rounded-xl border border-deep-green/20 bg-paper p-5 shadow-sm">
+          <figure class="voice-card flex flex-col p-5">
             <blockquote class="font-display text-lg leading-snug">“{c.quote}”</blockquote>
             {c.translation && <p class="mt-2 text-sm italic text-ink/65">“{c.translation}”</p>}
             <figcaption class="mt-auto pt-4 text-sm text-ink/70">
