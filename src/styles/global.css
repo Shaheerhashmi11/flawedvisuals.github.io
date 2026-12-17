@@ -77,3 +77,7 @@ body {
   color: var(--color-ink);
   border-radius: 10px;
 }
+
+/* Sticky header offset for anchor sections */
+section[id] { scroll-margin-top: 5.5rem; }
+html { scroll-padding-top: 5.5rem; }

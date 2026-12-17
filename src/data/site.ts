@@ -21,12 +21,14 @@ export const site = {
     sub: "We all left something in those streets — areas, schools, parks and markets from the Saudi we grew up in. Find your place, relive your story.",
   },
   about: {
-    heading: "Shaheer Hashmi — flawed.visuals",
-    // PLACEHOLDER copy — Shaheer to rewrite in his own voice.
+    heading: "The guy behind flawed.visuals",
+    // Shaheer's own introduction, adapted 2026-12-17.
     paragraphs: [
-      "Exploring Saudi through reels and hidden corners: nostalgia, stories and culture from Riyadh, Jeddah and beyond — for everyone who stayed, and everyone who left but never really did.",
-      "PLACEHOLDER — Shaheer's own story goes here: where he grew up, why he started filming the everyday corners everyone else walked past, and what the comments have turned into.",
+      "I'm Shaheer Hashmi — born and raised in Riyadh, and yes, a proud 90s kid. I grew up in the compound of Yamama Cement Factory; maybe some of you know it.",
+      "By day I work in IT here in Riyadh. This page began as a random idea, but one of my early videos — about the closed PISR branch — changed everything. The response showed me what people truly want: memories and places that matter.",
+      "Since then, I've focused on bringing back the special memories we almost forgot, or didn't even realize we had — the areas, schools, parks and markets of the Saudi we grew up in.",
+      "I'm a bit introverted and usually stay behind the scenes, so consider this my proper introduction. Thank you for being here and sharing this journey — especially the early followers who were here when there were just 40 or 50 of you. Your support means everything.",
     ],
-    collab: "Heritage, culture and local-brand collaborations welcome.",
+    collab: "Collaborations and partnerships welcome — if your brand, place or story connects with the Saudi we grew up in, let's talk.",
   },
 };
