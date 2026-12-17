@@ -27,7 +27,7 @@ export const site = {
       "I'm Shaheer Hashmi — born and raised in Riyadh, and yes, a proud 90s kid.",
       "By day I work in IT here in Riyadh. This page began as a random idea, but one of my early videos — about the closed PISR branch — changed everything. The response showed me what people truly want: memories and places that matter.",
       "Since then, I've focused on bringing back the special memories we almost forgot, or didn't even realize we had — the areas, schools, parks and markets of the Saudi we grew up in.",
-      "I'm a bit introverted and usually stay behind the scenes, so consider this my proper introduction. Thank you for being here and sharing this journey — especially the early followers who were here when there were just 40 or 50 of you. Your support means everything.",
+      "I'm a bit introverted and usually stay behind the scenes. Thank you for being here and sharing this journey — especially the early followers who were here when there were just 40 or 50 of you. Your support means everything.",
     ],
     collab: "Collaborations and partnerships welcome — if your brand, place or story connects with the Saudi we grew up in, let's talk.",
   },
