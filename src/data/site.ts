@@ -16,8 +16,9 @@ export const site = {
   ],
   avatar: "/avatar.png", // Shaheer's picture, the one he uses everywhere
   hero: {
-    headline: "Some places changed. The memories didn't.",
-    sub: "Areas, schools, parks and markets from the Saudi we grew up in — find your place, relive your story.",
+    tagline: "Flawed, faded, and unforgettable.",
+    headline: "Every corner has a memory. I go find it.",
+    sub: "We all left something in those streets — areas, schools, parks and markets from the Saudi we grew up in. Find your place, relive your story.",
   },
   about: {
     heading: "Shaheer Hashmi — flawed.visuals",
