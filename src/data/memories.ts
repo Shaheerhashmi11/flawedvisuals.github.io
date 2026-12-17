@@ -1,145 +1,84 @@
-// Memory archive data model.
-// Phase 1: city-level pins (Riyadh / Jeddah / Dammam).
-// Phase 2: area-level pins — the `area` field (e.g. "Ghubaira", "Malaz")
-// and per-memory coordinates are already here so no rebuild is needed.
-//
-// PROTOTYPE DATA: titles come from Shaheer's real top reels (Dec 2026
-// research). Reel URLs point at the Instagram profile until exact reel
-// URLs are inventoried — do not invent reel IDs. Thumbnails are styled
-// CSS placeholders until real reel covers are supplied.
+// Memory archive data — REAL content loaded 2026-12-17.
+// Source: Shaheer's manual reel picks (21) merged with Muse's public
+// shortlist (25), deduped by reel ID (4 overlaps) = 42 reels.
+// Coordinates are APPROXIMATE (city/area level) for map pins — refine
+// per place later. Blurbs are draft copy for Shaheer to approve/edit.
+// Thumbnails are styled CSS placeholders until real reel covers arrive.
+// Comments wall below is still SAMPLE placeholder content.
 
 export interface Memory {
   slug: string;
   title: string;
-  city: "Riyadh" | "Jeddah" | "Dammam" | "Everywhere";
-  area?: string; // neighbourhood, for phase-2 area pins
+  city: "Riyadh" | "Jeddah" | "Dammam / Khobar" | "Everywhere";
+  area?: string;
   lat?: number;
   lng?: number;
-  era: string; // e.g. "1990s", "2001"
-  theme: "Objects" | "Places" | "Rituals" | "Quiet City";
-  stamp: string; // film date-stamp label
+  era: string;
+  theme: "Areas" | "Schools" | "Parks" | "Markets" | "Food" | "Objects" | "General";
+  stamp: string;
   blurb: string;
   reelUrl: string;
   featured?: boolean;
-  story?: string; // longer write-up; placeholder shown until written
+  story?: string;
 }
-
-const IG = "https://www.instagram.com/flawed.visuals/";
 
 export const cities = [
   { name: "Riyadh", slug: "riyadh", arabic: "الرياض", lat: 24.7136, lng: 46.6753,
     tagline: "Parks, school runs and the neighbourhoods in between." },
   { name: "Jeddah", slug: "jeddah", arabic: "جدة", lat: 21.4858, lng: 39.1925,
     tagline: "Old markets, sea air and streets that raised people." },
-  { name: "Dammam", slug: "dammam", arabic: "الدمام", lat: 26.4207, lng: 50.0888,
-    tagline: "The Eastern Province chapter — first pin still to come." },
+  { name: "Dammam / Khobar", slug: "dammam", arabic: "الدمام / الخبر", lat: 26.38, lng: 50.15,
+    tagline: "The Eastern Province chapter — corniche evenings and old Khobar streets." },
 ] as const;
 
+const reel = (id: string) => `https://www.instagram.com/reel/${id}/`;
 
 export const memories: Memory[] = [
-  {
-    slug: "toy-viewer",
-    title: "The red toy viewer",
-    city: "Everywhere",
-    era: "1990s",
-    theme: "Objects",
-    stamp: "SUMMER, 1998",
-    blurb: "Click through Makkah and Madinah, one tiny frame at a time.",
-    reelUrl: IG,
-    featured: true,
-  },
-  {
-    slug: "riyadh-parks",
-    title: "Riyadh parks montage",
-    city: "Riyadh",
-    lat: 24.7136,
-    lng: 46.6753,
-    era: "1990s–2000s",
-    theme: "Places",
-    stamp: "FRIDAY AFTERNOON",
-    blurb: "The parks every family rotated through, one weekend at a time.",
-    reelUrl: IG,
-    featured: true,
-  },
-  {
-    slug: "ice-cream-freezer",
-    title: "The ice-cream freezer",
-    city: "Everywhere",
-    era: "1990s",
-    theme: "Objects",
-    stamp: "AFTER SCHOOL",
-    blurb: "Sliding the glass lid and digging for the one at the bottom.",
-    reelUrl: IG,
-    featured: true,
-  },
-  {
-    slug: "water-gallon",
-    title: "Road-trip water gallon",
-    city: "Everywhere",
-    era: "1990s–2000s",
-    theme: "Rituals",
-    stamp: "HIGHWAY, 6 AM",
-    blurb: "Every long drive started with filling it to the brim.",
-    reelUrl: IG,
-    featured: true,
-  },
-  {
-    slug: "school-run-2001",
-    title: "The school run",
-    city: "Riyadh",
-    area: "Malaz",
-    lat: 24.6833,
-    lng: 46.7167,
-    era: "2001",
-    theme: "Rituals",
-    stamp: "DEC, 2001 · 6:30 AM",
-    blurb: "Cold mornings, fogged windows, the same route every day.",
-    reelUrl: IG,
-    featured: true,
-  },
-  {
-    slug: "rimal-center",
-    title: "Rimal Center",
-    city: "Riyadh",
-    lat: 24.76,
-    lng: 46.73,
-    era: "2000s",
-    theme: "Places",
-    stamp: "EID SHOPPING",
-    blurb: "Where the Eid outfit hunt always seemed to end up.",
-    reelUrl: IG,
-  },
-  {
-    slug: "shobra-market",
-    title: "Shobra Market",
-    city: "Jeddah",
-    lat: 21.49,
-    lng: 39.19,
-    era: "1990s–2000s",
-    theme: "Places",
-    stamp: "JEDDAH, OLD TOWN",
-    blurb: "Narrow lanes, fabric shops, and prices everyone remembers differently.",
-    reelUrl: IG,
-    featured: true,
-  },
-  {
-    slug: "al-nadi-al-ahli-street",
-    title: "Al Nadi Al Ahli Street",
-    city: "Jeddah",
-    lat: 21.52,
-    lng: 39.17,
-    era: "2000s",
-    theme: "Places",
-    stamp: "JEDDAH",
-    blurb: "A street name that unlocks a whole childhood for some people.",
-    reelUrl: IG,
-  },
-];
+  { slug:"panda", title:"Panda", city:"Everywhere", era:"1990s–2000s", theme:"Markets", stamp:"WEEKLY SHOP", blurb:"The supermarket run every family knew by heart.", reelUrl:reel("DYUkOhQoacx"), featured:true },
+  { slug:"haram-center", title:"Haram Center", city:"Everywhere", era:"1990s–2000s", theme:"Markets", stamp:"EID SHOPPING", blurb:"The center everyone ended up in before Eid.", reelUrl:reel("DX9jCjNoXKn"), featured:true },
+  { slug:"saudi-airline-puzzle", title:"Saudi airline puzzle", city:"Everywhere", era:"1990s–2000s", theme:"Objects", stamp:"WINDOW SEAT", blurb:"The little puzzle from the flight we all kept.", reelUrl:reel("DgSVXOMIOn1") },
+  { slug:"memories-we-left-behind", title:"The memories we left behind", city:"Everywhere", era:"1990s–2000s", theme:"General", stamp:"MONTAGE", blurb:"A montage of everything we left behind.", reelUrl:reel("DdOtSVLoOfB"), featured:true },
+  { slug:"ice-cream-truck", title:"The ice cream truck", city:"Everywhere", era:"1990s–2000s", theme:"Food", stamp:"AFTER SCHOOL", blurb:"Your childhood was sweet — the truck proved it.", reelUrl:reel("DQzFX4EiFhc"), featured:true },
+  { slug:"childhood-snacks", title:"Childhood snacks", city:"Everywhere", era:"1990s–2000s", theme:"Food", stamp:"BAQALA RUN", blurb:"Popo, cola candy and the rest of the baqala haul.", reelUrl:reel("Da7870pojp1") },
+  { slug:"jarir-bookstore", title:"Jarir Bookstore", city:"Everywhere", era:"1990s–2000s", theme:"Markets", stamp:"BACK TO SCHOOL", blurb:"Notebooks, pens and the start-of-year ritual.", reelUrl:reel("Da5Rh-uIGKx"), featured:true },
+  { slug:"tamees", title:"Tamees", city:"Everywhere", era:"1990s–2000s", theme:"Food", stamp:"BREAKFAST", blurb:"Hot tamees, straight from the oven.", reelUrl:reel("DaDSEHPIyBC") },
+  { slug:"ruz-bukhari", title:"Ruz bukhari", city:"Everywhere", era:"1990s–2000s", theme:"Food", stamp:"LUNCHTIME", blurb:"The bukhari plate that raised a generation.", reelUrl:reel("DWRMbOViHrg") },
+  { slug:"khubz", title:"Khubz", city:"Everywhere", era:"1990s–2000s", theme:"Food", stamp:"FRESH BREAD", blurb:"Fresh khubz, still warm in the bag.", reelUrl:reel("DepBM1OIxtN") },
+  { slug:"salam-park", title:"Salam Park", city:"Riyadh", area:"Salam Park", lat:24.625,lng:46.695, era:"1990s–2000s", theme:"Parks", stamp:"FRIDAY AFTERNOON", blurb:"The park at the heart of old Riyadh weekends.", reelUrl:reel("DhDKJbfocLY"), featured:true },
+  { slug:"qasr-mall", title:"Qasr Mall", city:"Riyadh", lat:24.685,lng:46.675, era:"1990s–2000s", theme:"Markets", stamp:"MALL DAYS", blurb:"Qasr Mall, the way we remember it.", reelUrl:reel("Dg7tH2DICS0") },
+  { slug:"shara-khazzan", title:"Shara Khazzan", city:"Riyadh", area:"Khazzan", lat:24.665,lng:46.69, era:"1990s–2000s", theme:"Areas", stamp:"OLD RIYADH", blurb:"Down Shara Khazzan, memory by memory.", reelUrl:reel("DgdMNfTxzFt") },
+  { slug:"othaim-mall-khurais", title:"Othaim Mall, Khurais", city:"Riyadh", area:"Khurais", lat:24.72,lng:46.79, era:"1990s–2000s", theme:"Markets", stamp:"KHURAIS ROAD", blurb:"Othaim Mall on Khurais Road.", reelUrl:reel("Df4lxw1KA93") },
+  { slug:"shola-market", title:"Shola Market", city:"Riyadh", area:"Shola", lat:24.685,lng:46.7, era:"1990s–2000s", theme:"Markets", stamp:"SHOLA", blurb:"Shola Market lanes and prices.", reelUrl:reel("DfMrSgNoUE3") },
+  { slug:"batha", title:"Batha", city:"Riyadh", area:"Batha", lat:24.63,lng:46.715, era:"1990s–2000s", theme:"Areas", stamp:"DOWNTOWN", blurb:"Batha — the downtown everyone passed through.", reelUrl:reel("DfC7ax6ojrn") },
+  { slug:"riyadh-airport", title:"Riyadh Airport", city:"Riyadh", lat:24.958,lng:46.699, era:"1990s–2000s", theme:"General", stamp:"DEPARTURES", blurb:"Arrivals, departures and the long goodbyes.", reelUrl:reel("DerTyvZI2Jf") },
+  { slug:"hara-drive", title:"Hara, Riyadh", city:"Riyadh", area:"Hara", lat:24.63,lng:46.68, era:"1990s–2000s", theme:"Areas", stamp:"HARA", blurb:"A drive through the neighbourhood.", reelUrl:reel("DKHawCXImxZ") },
+  { slug:"hara-thousand-stories", title:"Hara — a thousand stories", city:"Riyadh", area:"Hara", lat:24.632,lng:46.682, era:"1990s–2000s", theme:"Areas", stamp:"HARA", blurb:"Every street has a story. Hara has a thousand.", reelUrl:reel("DSIIFlCCH1G") },
+  { slug:"malaz-jamea-street", title:"Malaz — Jamea Street", city:"Riyadh", area:"Malaz", lat:24.67,lng:46.72, era:"1990s–2000s", theme:"Areas", stamp:"MALAZ", blurb:"Jamea Street, the Othaim corner, the uniform shop.", reelUrl:reel("DOGxbmCiPwf") },
+  { slug:"ghubaira", title:"Ghubaira, Riyadh", city:"Riyadh", area:"Ghubaira", lat:24.615,lng:46.69, era:"1990s–2000s", theme:"Areas", stamp:"GHUBAIRA", blurb:"Ghubaira, street by street.", reelUrl:reel("Dcvz066InP4") },
+  { slug:"pises-sulaimaniya", title:"PISES, Sulaimaniya", city:"Riyadh", area:"Sulaimaniya", lat:24.705,lng:46.685, era:"1990s–2000s", theme:"Schools", stamp:"SCHOOL DAYS", blurb:"PISES in Sulaimaniya — who else studied here?", reelUrl:reel("Dd3609NqkkX") },
+  { slug:"al-yasmin-school", title:"Al Yasmin International School", city:"Riyadh", lat:24.71,lng:46.68, era:"1990s–2000s", theme:"Schools", stamp:"SCHOOL DAYS", blurb:"Al Yasmin International School memories.", reelUrl:reel("DSNRpSYiPuO") },
+  { slug:"pisr-old-campus", title:"PISR Old Campus", city:"Riyadh", lat:24.7,lng:46.69, era:"1990s–2000s", theme:"Schools", stamp:"OLD CAMPUS", blurb:"The PISR old campus, as it was.", reelUrl:reel("DeUHoJ3IX6W") },
+  { slug:"iisr-malaz", title:"IISR Malaz", city:"Riyadh", area:"Malaz", lat:24.675,lng:46.725, era:"1990s–2000s", theme:"Schools", stamp:"MALAZ", blurb:"IISR Malaz — old students, check in.", reelUrl:reel("DeJ5Q6XIwLV") },
+  { slug:"king-abdul-aziz-park", title:"King Abdul Aziz Park", city:"Riyadh", area:"Malaz", lat:24.665,lng:46.735, era:"1990s–2000s", theme:"Parks", stamp:"SIMPLER TIMES", blurb:"Simpler times at King Abdul Aziz Park.", reelUrl:reel("DYcSNySoRnm"), featured:true },
+  { slug:"hara-park", title:"Hara Park", city:"Riyadh", area:"Hara", lat:24.635,lng:46.675, era:"1990s–2000s", theme:"Parks", stamp:"HARA PARK", blurb:"Hara Park on a family evening.", reelUrl:reel("DaQLxDWKGeq") },
+  { slug:"riyadh-parks-montage", title:"Riyadh parks montage", city:"Riyadh", lat:24.7136,lng:46.6753, era:"1990s–2000s", theme:"Parks", stamp:"FRIDAY AFTERNOON", blurb:"My favourite version of life was here.", reelUrl:reel("DgYFGZaInEi") },
+  { slug:"riyadh-gallery-mall", title:"Riyadh Gallery Mall", city:"Riyadh", lat:24.743,lng:46.657, era:"1990s–2000s", theme:"Markets", stamp:"MALL DAYS", blurb:"Riyadh Gallery, back in the day.", reelUrl:reel("DZKqMaPIy6p"), featured:true },
+  { slug:"hazzaz-market-hara", title:"Hazzaz Market, Hara", city:"Riyadh", area:"Hara", lat:24.628,lng:46.678, era:"1990s–2000s", theme:"Markets", stamp:"HARA", blurb:"Hazzaz Market in the heart of Hara.", reelUrl:reel("DLhqzkWo4vh") },
+  { slug:"dammam-old-corniche", title:"Dammam Old Corniche", city:"Dammam / Khobar", area:"Dammam Corniche", lat:26.44,lng:50.11, era:"1990s–2000s", theme:"Areas", stamp:"THE CORNICHE", blurb:"The Dammam corniche we remember.", reelUrl:reel("DgaPp0SodQ7") },
+  { slug:"toy-town", title:"Toy Town", city:"Dammam / Khobar", lat:26.42,lng:50.1, era:"1990s–2000s", theme:"Markets", stamp:"TOY TOWN", blurb:"Toy Town — every kid's favourite stop.", reelUrl:reel("DgXwjUDo1bf") },
+  { slug:"khobar-al-shamaliya", title:"Khobar Al Shamaliya", city:"Dammam / Khobar", area:"Al Shamaliya, Khobar", lat:26.29,lng:50.21, era:"1990s–2000s", theme:"Areas", stamp:"KHOBAR", blurb:"Al Shamaliya, Khobar — the old streets.", reelUrl:reel("DfpmB73I1RB") },
+  { slug:"seiko-building", title:"Seiko Building", city:"Dammam / Khobar", lat:26.43,lng:50.1, era:"1990s–2000s", theme:"General", stamp:"LANDMARK", blurb:"The Seiko Building everyone used as a landmark.", reelUrl:reel("DfaMXujIGg1") },
+  { slug:"al-nahda-park", title:"Al Nahda Park", city:"Dammam / Khobar", area:"Al Nahda", lat:26.4,lng:50.09, era:"1990s–2000s", theme:"Parks", stamp:"PARK EVENINGS", blurb:"Al Nahda Park family evenings.", reelUrl:reel("DJ1QOc-InEC") },
+  { slug:"jeddah-we-left-behind", title:"The Jeddah we left behind", city:"Jeddah", lat:21.4858,lng:39.1925, era:"1990s–2000s", theme:"Areas", stamp:"JEDDAH", blurb:"The Jeddah we left behind.", reelUrl:reel("DdREkPyIjf8"), featured:true },
+  { slug:"aziziah-jeddah", title:"Aziziah, Jeddah", city:"Jeddah", area:"Aziziah", lat:21.58,lng:39.19, era:"1990s–2000s", theme:"Areas", stamp:"AZIZIAH", blurb:"Aziziah streets and corners.", reelUrl:reel("DUdXdE5iL74") },
+  { slug:"iskan-jeddah", title:"Iskan Jeddah", city:"Jeddah", area:"Iskan", lat:21.62,lng:39.17, era:"1990s–2000s", theme:"Areas", stamp:"ISKAN", blurb:"Where childhood never really left.", reelUrl:reel("DbGeFg2o4wU") },
+  { slug:"balad-gold-market", title:"Balad Gold Market", city:"Jeddah", area:"Al Balad", lat:21.483,lng:39.186, era:"1990s–2000s", theme:"Markets", stamp:"AL BALAD", blurb:"The gold market lanes of Al Balad.", reelUrl:reel("DgKuYMmoifV") },
+  { slug:"flamingo-mall-jeddah", title:"Flamingo Mall", city:"Jeddah", lat:21.55,lng:39.17, era:"1990s–2000s", theme:"Markets", stamp:"MALL DAYS", blurb:"Flamingo Mall, Jeddah.", reelUrl:reel("DgGCHQnoV23") },
+  { slug:"shobra-jeddah", title:"Shobra, Jeddah", city:"Jeddah", area:"Shobra", lat:21.49,lng:39.19, era:"1990s–2000s", theme:"Markets", stamp:"SHOBRA", blurb:"Shobra Market, the way it was.", reelUrl:reel("Dfw0D13KOMb") },
+  { slug:"kababish-street-jeddah", title:"Kababish Street", city:"Jeddah", area:"Kababish", lat:21.5,lng:39.185, era:"1990s–2000s", theme:"Areas", stamp:"JEDDAH", blurb:"Kababish Street memories.", reelUrl:reel("DfrhQAZKChZ") },
+ ];
 
-// PLACEHOLDER comments wall — SAMPLE CONTENT ONLY.
-// These are NOT real comments and NOT real usernames. They exist so Shaheer
-// can judge the layout. Replace with real, curated comments (with usernames
-// credited) before launch.
+// PLACEHOLDER comments wall — SAMPLE CONTENT ONLY, not real comments.
 export const sampleComments = [
   {
     quote: "SAMPLE — a meaningful comment from a reel will sit here, exactly as written.",

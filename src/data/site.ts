@@ -30,7 +30,7 @@ export const site = {
     milestones: [
       { when: "Aug 2025", what: "10K followers on Instagram" },
       { when: "Dec 2026", what: "~43K on Instagram, ~26K on Facebook" },
-      { when: "Next", what: "The memory map — Riyadh, Jeddah, Dammam, then neighbourhood by neighbourhood" },
+      { when: "Next", what: "The memory map — Riyadh, Jeddah, Dammam / Khobar, then neighbourhood by neighbourhood" },
     ],
     collab: "Heritage, culture and local-brand collaborations welcome.",
   },
