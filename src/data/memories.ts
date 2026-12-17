@@ -4,7 +4,8 @@
 // Coordinates are APPROXIMATE (city/area level) for map pins — refine
 // per place later. Blurbs are draft copy for Shaheer to approve/edit.
 // Thumbnails are styled CSS placeholders until real reel covers arrive.
-// Comments wall below is still SAMPLE placeholder content.
+// Comments wall: real verbatim quotes from public comments (2026-12-17),
+// credited as 'from the comments' — usernames pending Shaheer's screenshots.
 
 export interface Memory {
   slug: string;
@@ -78,22 +79,57 @@ export const memories: Memory[] = [
   { slug:"kababish-street-jeddah", title:"Kababish Street", city:"Jeddah", area:"Kababish", lat:21.5,lng:39.185, era:"1990s–2000s", theme:"Areas", stamp:"JEDDAH", blurb:"Kababish Street memories.", reelUrl:reel("DfrhQAZKChZ") },
  ];
 
-// PLACEHOLDER comments wall — SAMPLE CONTENT ONLY, not real comments.
-export const sampleComments = [
+// Voices from the comments — real verbatim quotes found in public comments
+// on @flawed.visuals reels (2026-12-17). TODO: usernames pending — Shaheer
+// will research and provide screenshots to credit each commenter properly.
+// Until then, attribution is "from the comments" + reel name; do not invent
+// usernames.
+export const voiceComments = [
   {
-    quote: "SAMPLE — a meaningful comment from a reel will sit here, exactly as written.",
-    attribution: "@sample_username",
-    context: "on the school run reel",
+    quote: "Wow. Despite this being 25 years ago, even sitting 10,000 km away I could feel everytime the car turned, everytime it braked. I was transported back to my childhood.",
+    reelTitle: "Malaz, Riyadh drive",
+    reelUrl: reel("DOGxbmCiPwf"),
   },
   {
-    quote: "SAMPLE — the kind of comment where someone finds an old school friend again.",
-    attribution: "@placeholder_name",
-    context: "on the Riyadh parks reel",
+    quote: "How do I explain this feeling to someone who hasn't lived it?",
+    reelTitle: "King Abdul Aziz Park, Riyadh",
+    reelUrl: reel("DYcSNySoRnm"),
   },
   {
-    quote: "SAMPLE — a memory someone shared that deserves to be kept, not scrolled past.",
-    attribution: "@example_user",
-    context: "on the Shobra Market reel",
+    quote: "Watching this was like going into a time machine and having your childhood flash infront of you.",
+    reelTitle: "The memories we left behind",
+    reelUrl: reel("DdOtSVLoOfB"),
+  },
+  {
+    quote: "Eid k kpry tu yahi se leny hoty thy hmesha",
+    translation: "Eid clothes always had to be bought from here.",
+    reelTitle: "Al-Haram Center",
+    reelUrl: reel("DX9jCjNoXKn"),
+  },
+  {
+    quote: "Thank you so much for this reel I saw my home in it my whole childhood in those streets 😍😍",
+    reelTitle: "Malaz, Riyadh drive",
+    reelUrl: reel("DOGxbmCiPwf"),
+  },
+  {
+    quote: "leaving a city where you've grown hurts more than a breakup",
+    reelTitle: "The Riyadh we still carry in our hearts",
+    reelUrl: reel("DQO4mjPiGos"),
+  },
+  {
+    quote: "I still feel our footsteps with my mother echoing through these hallways.",
+    reelTitle: "Al Mahmal Centre, Jeddah",
+    reelUrl: reel("DblJrcmo_GT"),
+  },
+  {
+    quote: "14 years have passed but my heart still longs to visit again",
+    reelTitle: "Ghubaira, Riyadh",
+    reelUrl: reel("Dcvz066InP4"),
+  },
+  {
+    quote: "This was my father's best place to take us every weekend",
+    reelTitle: "Riyadh parks montage",
+    reelUrl: reel("DgYFGZaInEi"),
   },
 ];
 

@@ -1,6 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import { memories, cities, sampleComments } from "../data/memories";
+import { memories, cities, voiceComments } from "../data/memories";
 import { site } from "../data/site";
 import MemoryCard from "../components/MemoryCard.astro";
 
@@ -130,24 +130,27 @@ const mapData = {
     </div>
   </section>
 
-  <!-- Voices from the comments (PLACEHOLDER sample content — see src/data/memories.ts) -->
+  <!-- Voices from the comments (real quotes; usernames pending screenshots — see src/data/memories.ts) -->
   <section id="voices" class="mx-auto max-w-5xl px-4 py-14 sm:px-6">
     <p class="stamp text-riyal">03 · Voices from the comments</p>
     <h2 class="mt-1 font-display text-3xl font-bold sm:text-4xl">You said it better than we could</h2>
     <p class="mt-3 max-w-2xl text-ink/80">
       The comments are half the archive — exact places, old prices, school friends
-      found again. The most meaningful ones will live here.
+      found again. These are the ones that stopped us mid-scroll.
     </p>
     <div class="mt-8 grid gap-4 sm:grid-cols-3 sm:gap-6">
       {
-        sampleComments.map((c) => (
-          <figure class="rounded-xl border border-deep-green/20 bg-paper p-5 shadow-sm">
-            <span class="stamp rounded bg-clay/15 px-2 py-1 text-clay">Sample</span>
-            <blockquote class="mt-3 font-display text-lg leading-snug">“{c.quote}”</blockquote>
-            <figcaption class="mt-4 text-sm text-ink/70">
-              <span class="font-semibold text-deep-green">{c.attribution}</span>
+        voiceComments.map((c) => (
+          <figure class="flex flex-col rounded-xl border border-deep-green/20 bg-paper p-5 shadow-sm">
+            <blockquote class="font-display text-lg leading-snug">“{c.quote}”</blockquote>
+            {c.translation && <p class="mt-2 text-sm italic text-ink/65">“{c.translation}”</p>}
+            <figcaption class="mt-auto pt-4 text-sm text-ink/70">
+              <span class="font-semibold text-deep-green">from the comments</span>
               <br />
-              {c.context}
+              on{" "}
+              <a href={c.reelUrl} target="_blank" rel="noopener noreferrer" class="underline decoration-clay/60 underline-offset-2 hover:text-deep-green">
+                {c.reelTitle}
+              </a>
             </figcaption>
           </figure>
         ))
