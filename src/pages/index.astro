@@ -39,62 +39,23 @@ const mapData = {
 {site.hero.sub}
     </p>
     <div class="mt-7 flex flex-wrap justify-center gap-3">
-      <a href="#map" class="rounded-full bg-deep-green px-6 py-3 font-semibold text-paper shadow hover:bg-faded-green">
-        Explore the map
+      <a href="#reels" class="rounded-full bg-deep-green px-6 py-3 font-semibold text-paper shadow hover:bg-faded-green">
+        Start with the reels
       </a>
       <a
-        href="https://www.instagram.com/flawed.visuals/"
-        target="_blank"
-        rel="noopener"
+        href="#map"
         class="rounded-full border-2 border-deep-green px-6 py-3 font-semibold text-deep-green hover:bg-paper-deep"
       >
-        Watch on Instagram
+        Explore the map
       </a>
     </div>
     <p class="stamp mt-8 text-ink/50">Riyadh الرياض · Jeddah جدة · Dammam الدمام</p>
   </section>
 
-  <!-- Map -->
-  <section id="map" class="mx-auto max-w-5xl px-4 pb-14 sm:px-6">
-    <div class="flex flex-wrap items-end justify-between gap-3">
-      <div>
-        <p class="stamp text-riyal">01 · Explore by place</p>
-        <h2 class="mt-1 font-display text-3xl font-bold sm:text-4xl">The memory map</h2>
-      </div>
-      <div class="flex gap-2" role="group" aria-label="Jump to city">
-        {
-          cities.map((c) => (
-            <button
-              type="button"
-              data-city={c.name}
-              class="city-jump rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep"
-            >
-              {c.name} <span lang="ar">{c.arabic}</span>
-            </button>
-          ))
-        }
-      </div>
-    </div>
-    <p class="mt-3 max-w-2xl text-ink/80">
-      Zoom into a city to find its reels. Neighbourhood pins — Ghubaira, Malaz and
-      beyond — come next, as the archive grows.
-    </p>
-    <div
-      id="memory-map"
-      class="mt-5 h-[420px] w-full overflow-hidden rounded-2xl border border-deep-green/25 shadow sm:h-[520px]"
-      data-map={JSON.stringify(mapData)}
-      aria-label="Zoomable map of Saudi Arabia with memory pins in Riyadh, Jeddah and Dammam"
-    >
-    </div>
-    <div id="city-results" class="mt-5" aria-live="polite">
-      <p class="stamp text-ink/60">Tap a city pin to see its reels here</p>
-    </div>
-  </section>
-
   <!-- Featured reels -->
   <section id="reels" class="bg-paper-deep/60 py-14">
     <div class="mx-auto max-w-5xl px-4 sm:px-6">
-      <p class="stamp text-riyal">02 · Featured reels</p>
+      <p class="stamp text-riyal">01 · Featured reels</p>
       <h2 class="mt-1 font-display text-3xl font-bold sm:text-4xl">The ones everyone remembers</h2>
       <div class="mt-8 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
         {featured.map((m) => <MemoryCard memory={m} />)}
@@ -116,6 +77,43 @@ const mapData = {
           All reels on Instagram →
         </a>
       </p>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section id="map" class="mx-auto max-w-5xl px-4 pb-14 sm:px-6">
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <p class="stamp text-riyal">02 · Explore by place</p>
+        <h2 class="mt-1 font-display text-3xl font-bold sm:text-4xl">The memory map</h2>
+      </div>
+      <div class="flex gap-2" role="group" aria-label="Jump to city">
+        {
+          cities.map((c) => (
+            <button
+              type="button"
+              data-city={c.name}
+              class="city-jump rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep"
+            >
+              {c.name} <span lang="ar">{c.arabic}</span>
+            </button>
+          ))
+        }
+      </div>
+    </div>
+    <p class="mt-3 max-w-2xl text-ink/80">
+      Now explore them by place — zoom into a city to find its reels. Neighbourhood pins — Ghubaira, Malaz and
+      beyond — come next, as the archive grows.
+    </p>
+    <div
+      id="memory-map"
+      class="mt-5 h-[420px] w-full overflow-hidden rounded-2xl border border-deep-green/25 shadow sm:h-[520px]"
+      data-map={JSON.stringify(mapData)}
+      aria-label="Zoomable map of Saudi Arabia with memory pins in Riyadh, Jeddah and Dammam"
+    >
+    </div>
+    <div id="city-results" class="mt-5" aria-live="polite">
+      <p class="stamp text-ink/60">Tap a city pin to see its reels here</p>
     </div>
   </section>
 
