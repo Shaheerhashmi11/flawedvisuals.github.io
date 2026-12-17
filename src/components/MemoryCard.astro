@@ -1,0 +1,23 @@
+---
+import type { Memory } from "../data/memories";
+interface Props { memory: Memory }
+const { memory: m } = Astro.props;
+---
+<a
+  href={`/memories/${m.slug}/`}
+  class="memory-card group overflow-hidden rounded-xl bg-paper shadow transition hover:-translate-y-1 hover:shadow-lg"
+  data-city={m.city}
+  data-era={m.era}
+  data-theme={m.theme}
+  data-search={`${m.title} ${m.city} ${m.area ?? ""} ${m.era} ${m.theme} ${m.blurb}`.toLowerCase()}
+>
+  <div class="relative flex aspect-[4/5] items-end bg-gradient-to-br from-faded-green via-paper-deep to-riyal/70 p-3">
+    <span class="stamp absolute left-3 top-3 rounded bg-ink/70 px-2 py-1 text-paper">{m.stamp}</span>
+    <span class="flex h-10 w-10 items-center justify-center rounded-full bg-paper/90 text-deep-green shadow group-hover:scale-110" aria-hidden="true">▶</span>
+  </div>
+  <div class="p-4">
+    <p class="stamp text-riyal">{m.city}{m.area ? ` · ${m.area}` : ""} · {m.era} · {m.theme}</p>
+    <h3 class="mt-1 font-display text-lg font-bold leading-snug">{m.title}</h3>
+    <p class="mt-1 text-sm leading-relaxed text-ink/75">{m.blurb}</p>
+  </div>
+</a>

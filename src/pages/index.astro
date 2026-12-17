@@ -1,11 +1,13 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import { memories, cities, sampleComments } from "../data/memories";
+import { site } from "../data/site";
+import MemoryCard from "../components/MemoryCard.astro";
 
 const featured = memories.filter((m) => m.featured);
 const mapData = {
   cities: cities.map((c) => ({
-    ...c,
+    name: c.name, slug: c.slug, arabic: c.arabic, lat: c.lat, lng: c.lng,
     count: memories.filter((m) => m.city === c.name).length,
   })),
   memories: memories
@@ -17,7 +19,7 @@ const mapData = {
       lat: m.lat,
       lng: m.lng,
       stamp: m.stamp,
-      reelUrl: m.reelUrl,
+      slug: m.slug,
     })),
 };
 ---
@@ -26,28 +28,15 @@ const mapData = {
   title="flawed.visuals — Saudi nostalgia, everyday corners"
   description="A community archive of Saudi nostalgia: explore memories by city on the map, watch the reels, and request the place you grew up in."
 >
-  <!-- Header -->
-  <header class="mx-auto flex max-w-5xl items-center justify-between px-4 py-5 sm:px-6">
-    <a href="/" class="font-display text-xl font-bold tracking-tight">
-      flawed<span class="text-clay">.</span>visuals
-    </a>
-    <nav class="stamp flex gap-4 text-deep-green">
-      <a href="#map" class="hover:text-clay">Map</a>
-      <a href="#reels" class="hover:text-clay">Reels</a>
-      <a href="#voices" class="hover:text-clay">Voices</a>
-      <a href="#request" class="hover:text-clay">Request</a>
-    </nav>
-  </header>
 
   <!-- Hero -->
   <section class="mx-auto max-w-5xl px-4 pb-10 pt-6 text-center sm:px-6 sm:pt-12">
     <p class="stamp text-riyal">Memories · Culture · Stories</p>
     <h1 class="mx-auto mt-4 max-w-2xl font-display text-4xl font-bold leading-tight sm:text-6xl">
-      If you remember this, you grew up in a different Saudi.
+      {site.hero.headline}
     </h1>
     <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-ink/80 sm:text-lg">
-      Old parks, school runs, market lanes, the ice-cream freezer. Explore the
-      archive by city, watch the reels, and tell us which corner we should hunt next.
+{site.hero.sub}
     </p>
     <div class="mt-7 flex flex-wrap justify-center gap-3">
       <a href="#map" class="rounded-full bg-deep-green px-6 py-3 font-semibold text-paper shadow hover:bg-faded-green">
@@ -108,37 +97,18 @@ const mapData = {
       <p class="stamp text-riyal">02 · Featured reels</p>
       <h2 class="mt-1 font-display text-3xl font-bold sm:text-4xl">The ones everyone remembers</h2>
       <div class="mt-8 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
-        {
-          featured.map((m) => (
-            <a
-              href={m.reelUrl}
-              target="_blank"
-              rel="noopener"
-              class="group overflow-hidden rounded-xl bg-paper shadow transition hover:-translate-y-1 hover:shadow-lg"
-            >
-              <div class="relative flex aspect-[4/5] items-end bg-gradient-to-br from-faded-green via-paper-deep to-riyal/70 p-3">
-                <span class="stamp absolute left-3 top-3 rounded bg-ink/70 px-2 py-1 text-paper">
-                  {m.stamp}
-                </span>
-                <span class="flex h-10 w-10 items-center justify-center rounded-full bg-paper/90 text-deep-green shadow group-hover:scale-110" aria-hidden="true">
-                  ▶
-                </span>
-              </div>
-              <div class="p-4">
-                <p class="stamp text-riyal">
-                  {m.city}
-                  {m.area ? ` · ${m.area}` : ""} · {m.era}
-                </p>
-                <h3 class="mt-1 font-display text-lg font-bold leading-snug">{m.title}</h3>
-                <p class="mt-1 text-sm leading-relaxed text-ink/75">{m.blurb}</p>
-              </div>
-            </a>
-          ))
-        }
+        {featured.map((m) => <MemoryCard memory={m} />)}
       </div>
       <p class="mt-6 text-center">
         <a
-          href="https://www.instagram.com/flawed.visuals/"
+          href="/memories/"
+          class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay"
+        >
+          Browse the full archive →
+        </a>
+        <span class="mx-2 text-ink/40">·</span>
+        <a
+          href={site.instagram}
           target="_blank"
           rel="noopener"
           class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay"
@@ -186,7 +156,7 @@ const mapData = {
         place and the years, and it joins the hunt list.
       </p>
       <a
-        href="mailto:hello@flawedvisuals.com?subject=Request%20a%20memory"
+        href="/request/"
         class="mt-7 inline-block rounded-full bg-paper px-7 py-3 font-semibold text-deep-green shadow hover:bg-paper-deep"
       >
         Request a place
@@ -194,51 +164,6 @@ const mapData = {
     </div>
   </section>
 
-  <!-- About / collab footer -->
-  <footer class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
-    <div class="grid gap-8 sm:grid-cols-2">
-      <div>
-        <p class="stamp text-riyal">About</p>
-        <h2 class="mt-1 font-display text-2xl font-bold">Shaheer Hashmi — flawed.visuals</h2>
-        <p class="mt-3 leading-relaxed text-ink/80">
-          Exploring Saudi through reels and hidden corners: nostalgia, stories and
-          culture from Riyadh, Jeddah and beyond — for everyone who stayed, and
-          everyone who left but never really did.
-        </p>
-      </div>
-      <div>
-        <p class="stamp text-riyal">Follow &amp; collaborate</p>
-        <ul class="mt-3 space-y-2 font-semibold text-deep-green">
-          <li>
-            <a class="hover:text-clay" href="https://www.instagram.com/flawed.visuals/" target="_blank" rel="noopener">
-              Instagram — @flawed.visuals
-            </a>
-          </li>
-          <li>
-            <a class="hover:text-clay" href="https://www.facebook.com/people/FlawedVisuals/61577376651783/" target="_blank" rel="noopener">
-              Facebook — FlawedVisuals
-            </a>
-          </li>
-          <li>
-            <a class="hover:text-clay" href="https://www.youtube.com/@FlawedVisuals" target="_blank" rel="noopener">
-              YouTube — @FlawedVisuals
-            </a>
-          </li>
-          <li>
-            <a class="hover:text-clay" href="mailto:hello@flawedvisuals.com">
-              hello@flawedvisuals.com
-            </a>
-          </li>
-        </ul>
-        <p class="mt-4 text-sm text-ink/70">
-          Heritage, culture and local-brand collaborations welcome.
-        </p>
-      </div>
-    </div>
-    <p class="stamp mt-10 border-t border-deep-green/20 pt-5 text-center text-ink/50">
-      flawed.visuals · Memories | Culture | Stories
-    </p>
-  </footer>
 
   <script>
     import L from "leaflet";
@@ -264,9 +189,10 @@ const mapData = {
           results.innerHTML =
             `<p class="stamp" style="color:#a9714b">${city}</p>` +
             `<p class="mt-2 text-ink/80">No reels pinned here yet — ` +
-            `<a class="font-semibold underline" href="#request">request the first ${city} memory</a>.</p>`;
+            `<a class="font-semibold underline" href="/request/">request the first ${city} memory</a>.</p>`;
           return;
         }
+        const citySlug = (data.cities || []).find((x: any) => x.name === city)?.slug;
         results.innerHTML =
           `<p class="stamp" style="color:#a9714b">Reels in ${city}</p><ul class="mt-3 grid gap-3 sm:grid-cols-2">` +
           items
@@ -274,10 +200,13 @@ const mapData = {
               (m: any) =>
                 `<li class="rounded-xl border border-deep-green/20 bg-paper p-4 shadow-sm">` +
                 `<p class="stamp" style="color:#a9714b">${m.stamp}${m.area ? " · " + m.area : ""}</p>` +
-                `<a class="font-display text-lg font-bold hover:text-clay" href="${m.reelUrl}" target="_blank" rel="noopener">${m.title} →</a></li>`,
+                `<a class="font-display text-lg font-bold hover:text-clay" href="/memories/${m.slug}/">${m.title} →</a></li>`,
             )
             .join("") +
-          `</ul>`;
+          `</ul>` +
+          (citySlug
+            ? `<p class="mt-4"><a class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay" href="/places/${citySlug}/">Hunt ${city} — all its memories →</a></p>`
+            : "");
       };
 
       for (const c of data.cities || []) {
@@ -305,7 +234,7 @@ const mapData = {
           .addTo(map)
           .bindPopup(
             `<strong>${m.title}</strong><br>${m.city}${m.area ? " · " + m.area : ""}<br>` +
-              `<a href="${m.reelUrl}" target="_blank" rel="noopener">Watch the reel →</a>`,
+              `<a href="/memories/${m.slug}/">Open this memory →</a>`,
           );
       }
       document.querySelectorAll<HTMLButtonElement>(".city-jump").forEach((btn) => {

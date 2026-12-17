@@ -21,15 +21,20 @@ export interface Memory {
   blurb: string;
   reelUrl: string;
   featured?: boolean;
+  story?: string; // longer write-up; placeholder shown until written
 }
 
 const IG = "https://www.instagram.com/flawed.visuals/";
 
 export const cities = [
-  { name: "Riyadh", arabic: "الرياض", lat: 24.7136, lng: 46.6753 },
-  { name: "Jeddah", arabic: "جدة", lat: 21.4858, lng: 39.1925 },
-  { name: "Dammam", arabic: "الدمام", lat: 26.4207, lng: 50.0888 },
+  { name: "Riyadh", slug: "riyadh", arabic: "الرياض", lat: 24.7136, lng: 46.6753,
+    tagline: "Parks, school runs and the neighbourhoods in between." },
+  { name: "Jeddah", slug: "jeddah", arabic: "جدة", lat: 21.4858, lng: 39.1925,
+    tagline: "Old markets, sea air and streets that raised people." },
+  { name: "Dammam", slug: "dammam", arabic: "الدمام", lat: 26.4207, lng: 50.0888,
+    tagline: "The Eastern Province chapter — first pin still to come." },
 ] as const;
+
 
 export const memories: Memory[] = [
   {
@@ -152,3 +157,7 @@ export const sampleComments = [
     context: "on the Shobra Market reel",
   },
 ];
+
+export const eras = [...new Set(memories.map((m) => m.era))];
+export const themes = [...new Set(memories.map((m) => m.theme))];
+export const byCity = (city: string) => memories.filter((m) => m.city === city);

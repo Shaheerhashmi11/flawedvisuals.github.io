@@ -1,0 +1,16 @@
+---
+import { site } from "../data/site";
+const path = Astro.url.pathname;
+---
+<header class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-5 sm:px-6">
+  <a href="/" class="font-display text-xl font-bold tracking-tight">
+    flawed<span class="text-clay">.</span>visuals
+  </a>
+  <nav class="stamp flex flex-wrap gap-4 text-deep-green" aria-label="Main">
+    {site.nav.map((item) => (
+      <a href={item.href} class:list={["hover:text-clay", path.startsWith(item.href) && item.href !== "/#map" && "text-clay underline underline-offset-4"]}>
+        {item.label}
+      </a>
+    ))}
+  </nav>
+</header>
