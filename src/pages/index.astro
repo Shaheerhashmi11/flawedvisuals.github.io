@@ -15,7 +15,7 @@ import {
 } from "../config";
 
 // fetch all Markdown files in the links directory
-const links = await Astro.glob("./links/*.md");
+const links = Object.values(import.meta.glob("./links/*.md", { eager: true })) as any[];
 ---
 
 <Layout title={TITLE + " - " + SUBTITLE}>

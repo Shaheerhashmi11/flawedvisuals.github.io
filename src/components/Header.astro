@@ -8,7 +8,7 @@ export interface Props {
 }
 
 const { subtitle, title, tagline } = Astro.props;
-const socials = await Astro.glob("./../pages/socials/*.md");
+const socials = Object.values(import.meta.glob("../pages/socials/*.md", { eager: true }));
 ---
 
 <div>
