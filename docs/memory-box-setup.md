@@ -15,10 +15,12 @@ Dashboard → D1 → flawedvisuals-letters → Console → paste the contents of
 `migrations/0001_letters.sql` → Execute.
 Or: `wrangler d1 execute flawedvisuals-letters --remote --file=migrations/0001_letters.sql`
 
-## 3. Bind it to Pages (Production AND Preview)
-Dashboard → Workers & Pages → flawedvisuals → Settings → Bindings →
-Add → D1 database → Variable name: `DB` → Database: `flawedvisuals-letters`.
-Do it for Production and for Preview, then redeploy (Deployments → Retry, or push any commit).
+## 3. Bind it to Pages (Production AND Preview) — done in wrangler.toml
+The `DB` → `flawedvisuals-letters` binding lives in `wrangler.toml`:
+top-level `[[d1_databases]]` for Production and
+`[[env.preview.d1_databases]]` for Preview (same database). Because a
+wrangler.toml exists, the dashboard Bindings UI is read-only — edit the
+file, not the dashboard. Redeploy after changing it.
 
 ## 4. Set secrets (Production AND Preview)
 Settings → Variables and secrets → Add (type: Secret/encrypted):
@@ -36,4 +38,4 @@ nothing is ever auto-public. Flagged letters (links/profanity) sort first.
 `npm run build && npx wrangler pages dev dist -b ADMIN_TOKEN=dev-token`
 then apply migration locally:
 `npx wrangler d1 execute flawedvisuals-letters --local --file=migrations/0001_letters.sql`
-(local DB name/binding may need the [[d1_databases]] block in wrangler.toml uncommented with a dummy id for local-only use.)
+(the [[d1_databases]] binding in wrangler.toml is used locally too.)
