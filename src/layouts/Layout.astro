@@ -7,9 +7,10 @@ export interface Props {
 	title: string;
 	description?: string;
 	chrome?: boolean; // site header/footer; off for legacy template pages
+	noindex?: boolean;
 }
 
-const { title, description, chrome = true } = Astro.props;
+const { title, description, chrome = true, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -23,6 +24,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
 		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 		<meta name="generator" content={Astro.generator} />
+		{noindex && <meta name="robots" content="noindex, nofollow" />}
 		<link rel="canonical" href={canonical} />
 		{description && <meta name="description" content={description} />}
 		<meta property="og:title" content={title} />

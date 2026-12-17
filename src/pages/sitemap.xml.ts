@@ -13,6 +13,7 @@ export const GET: APIRoute = ({ site }) => {
     ...memories.map((m) => `/memories/${m.slug}/`),
     "/about/",
     "/request/",
+    "/letters/",
   ];
   const urls = paths
     .map((p) => `  <url><loc>${base}${p}</loc></url>`)

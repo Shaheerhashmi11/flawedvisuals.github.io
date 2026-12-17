@@ -4,6 +4,7 @@ import { memories, cities, voiceComments } from "../data/memories";
 import { site } from "../data/site";
 import MemoryCard from "../components/MemoryCard.astro";
 import FullMap from "../components/FullMap.astro";
+import MemoryBox from "../components/MemoryBox.astro";
 import mapData from "../data/map-reels.json";
 
 const featured = memories.filter((m) => m.featured);
@@ -121,10 +122,12 @@ const featured = memories.filter((m) => m.featured);
     </div>
   </section>
 
+  <MemoryBox />
+
   <!-- Request a memory -->
   <section id="request" class="bg-deep-green py-14 text-paper">
     <div class="mx-auto max-w-5xl px-4 text-center sm:px-6">
-      <p class="stamp text-paper/70">04 · Request a memory</p>
+      <p class="stamp text-paper/70">05 · Request a memory</p>
       <h2 class="mx-auto mt-2 max-w-2xl font-display text-3xl font-bold sm:text-4xl">
         Which corner should I hunt next?
       </h2>

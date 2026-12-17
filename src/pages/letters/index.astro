@@ -1,0 +1,99 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { seedLetters } from "../../data/letters";
+---
+<Layout title="The Memory Box — flawed.visuals" description="Letters, memories and suggestions left by visitors. Read a letter, leave one of your own — with your name or without.">
+  <section class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+    <p class="stamp text-riyal">📬 The Memory Box</p>
+    <h1 class="mt-1 font-display text-4xl font-bold sm:text-5xl">Letters from the corners</h1>
+    <p class="mt-3 max-w-2xl text-ink/80">Memories, suggestions and comments left by people who grew up in these streets. I read every letter before it appears in the box.</p>
+
+    <div class="mt-8 flex flex-wrap items-center gap-3">
+      <label class="sr-only" for="letter-search">Search letters by place</label>
+      <input id="letter-search" type="search" placeholder="Search by place — Malaz, Jeddah, school…" class="min-h-11 flex-1 rounded-full border border-deep-green/40 bg-white/70 px-4 py-2" />
+      <button id="letter-shuffle" type="button" class="min-h-11 rounded-full border-2 border-deep-green px-5 py-2 font-semibold text-deep-green hover:bg-paper-deep">Pull a random letter</button>
+    </div>
+    <p id="letter-status" class="mt-3 text-sm text-ink/65" role="status"></p>
+    <div id="letter-grid" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+    <p class="mt-8 text-center"><button id="letter-more" type="button" class="hidden rounded-full bg-deep-green px-6 py-3 font-semibold text-paper shadow hover:bg-faded-green">Load more letters</button></p>
+
+    <div id="write" class="mt-14 rounded-2xl border-2 border-dashed border-riyal/50 bg-paper-deep/50 p-5 sm:p-8">
+      <h2 class="font-display text-3xl font-bold">Leave a letter</h2>
+      <p class="mt-2 text-ink/80">A memory, a suggestion, or just a comment. Your name is optional — anonymous is fine. No email needed.</p>
+      <form id="letter-form" class="mt-6 grid gap-4">
+        <label class="grid gap-1 font-semibold">Your letter
+          <textarea name="message" required maxlength="1000" rows="5" placeholder="I still remember…" class="rounded-xl border border-deep-green/40 bg-white/80 px-4 py-3 font-normal"></textarea>
+        </label>
+        <div class="grid gap-4 sm:grid-cols-3">
+          <label class="grid gap-1 font-semibold">Name <span class="font-normal text-ink/60">(optional)</span>
+            <input name="name" maxlength="60" placeholder="Anonymous" class="min-h-11 rounded-xl border border-deep-green/40 bg-white/80 px-4 py-2 font-normal" />
+          </label>
+          <label class="grid gap-1 font-semibold">City / place <span class="font-normal text-ink/60">(optional)</span>
+            <input name="place" maxlength="80" placeholder="Malaz, Riyadh" class="min-h-11 rounded-xl border border-deep-green/40 bg-white/80 px-4 py-2 font-normal" />
+          </label>
+          <label class="grid gap-1 font-semibold">Type
+            <select name="type" class="min-h-11 rounded-xl border border-deep-green/40 bg-white/80 px-4 py-2 font-normal">
+              <option value="memory">Memory</option><option value="suggestion">Suggestion</option><option value="comment">Comment</option>
+            </select>
+          </label>
+        </div>
+        <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
+        <button type="submit" class="min-h-11 justify-self-start rounded-full bg-deep-green px-7 py-3 font-semibold text-paper shadow hover:bg-faded-green">Put it in the box</button>
+        <p id="letter-form-status" role="status" class="text-sm font-semibold text-deep-green"></p>
+      </form>
+    </div>
+  </section>
+  <script type="application/json" id="seed-letters" set:html={JSON.stringify(seedLetters)} />
+  <script>
+    const grid = document.getElementById("letter-grid");
+    const status = document.getElementById("letter-status");
+    const more = document.getElementById("letter-more");
+    const seeds = JSON.parse(document.getElementById("seed-letters").textContent);
+    let page = 1, query = "", apiLive = true;
+    function card(l) {
+      const fig = document.createElement("figure");
+      fig.className = "flex flex-col rounded-md bg-white p-5 shadow ring-1 ring-ink/10 -rotate-[0.5deg] hover:rotate-0 transition-transform";
+      const q = document.createElement("blockquote"); q.className = "font-display text-lg leading-snug"; q.textContent = "“" + l.message + "”";
+      const cap = document.createElement("figcaption"); cap.className = "mt-auto pt-4 text-sm text-ink/70";
+      cap.textContent = "— " + (l.name || "Anonymous");
+      if (l.place) { const s = document.createElement("span"); s.className = "stamp mt-1 block text-riyal"; s.textContent = l.place; cap.appendChild(s); }
+      if (l.pinned) { const p = document.createElement("span"); p.className = "stamp mb-2 text-clay"; p.textContent = "★ Pinned by me"; fig.appendChild(p); }
+      fig.append(q, cap); return fig;
+    }
+    function render(list, append) { if (!append) grid.replaceChildren(); list.forEach((l) => grid.appendChild(card(l))); }
+    async function load(append = false) {
+      try {
+        const r = await fetch(`/api/letters?page=${page}&q=${encodeURIComponent(query)}`);
+        if (!r.ok) throw new Error("api");
+        const d = await r.json(); apiLive = true;
+        render(d.letters, append);
+        status.textContent = d.total ? `${d.total} letter${d.total === 1 ? "" : "s"} in the box` : "No letters match that search yet.";
+        more.classList.toggle("hidden", !d.hasMore);
+      } catch {
+        apiLive = false;
+        const list = seeds.filter((l) => !query || (l.place + l.message).toLowerCase().includes(query.toLowerCase()));
+        render(list, false); more.classList.add("hidden");
+        status.textContent = "The first letters in the box — new letters open once I finish setting up the box.";
+      }
+    }
+    let timer;
+    document.getElementById("letter-search").addEventListener("input", (e) => { clearTimeout(timer); timer = setTimeout(() => { query = e.target.value.trim(); page = 1; load(); }, 300); });
+    more.addEventListener("click", () => { page++; load(true); });
+    document.getElementById("letter-shuffle").addEventListener("click", async () => {
+      if (apiLive) { try { const r = await fetch("/api/letters?random=1"); const d = await r.json(); if (d.letters.length) { render(d.letters, false); status.textContent = "A letter pulled from the box:"; more.classList.add("hidden"); return; } } catch {} }
+      render([seeds[Math.floor(Math.random() * seeds.length)]], false);
+    });
+    document.getElementById("letter-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const f = new FormData(e.target), out = document.getElementById("letter-form-status");
+      out.textContent = "Putting your letter in the box…";
+      try {
+        const r = await fetch("/api/letters", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.fromEntries(f)) });
+        const d = await r.json();
+        out.textContent = d.message || d.error || "Something went wrong.";
+        if (r.ok) e.target.reset();
+      } catch { out.textContent = "The box is not open for letters yet — please try again soon."; }
+    });
+    load();
+  </script>
+</Layout>

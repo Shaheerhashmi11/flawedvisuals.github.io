@@ -1,0 +1,18 @@
+# Cloudflare Pages — flawedvisuals
+# The D1 binding and secrets are configured in the Cloudflare dashboard
+# (Pages project "flawedvisuals" > Settings > Bindings / Variables and secrets)
+# for BOTH Production and Preview, so no database id or token lives in git.
+# See docs/memory-box-setup.md for the exact steps.
+name = "flawedvisuals"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+# Expected binding (set in dashboard, or uncomment after `wrangler d1 create`):
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "flawedvisuals-letters"
+# database_id = "<id from wrangler d1 create>"
+#
+# Expected secrets (dashboard > Variables and secrets, encrypted):
+# ADMIN_TOKEN   — long random string; Shaheer's moderation password
+# IP_HASH_SALT  — long random string; salts hashed IPs for rate limiting

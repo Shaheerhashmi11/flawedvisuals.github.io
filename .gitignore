@@ -24,3 +24,7 @@ pnpm-debug.log*
 
 # Astro generated types
 .astro/
+
+# Cloudflare local state / secrets
+.wrangler/
+.dev.vars*

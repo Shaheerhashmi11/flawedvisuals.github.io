@@ -12,6 +12,7 @@ export const site = {
     { label: "Memories", href: "/memories/" },
     { label: "Places", href: "/places/" },
     { label: "About", href: "/about/" },
+    { label: "Letters", href: "/letters/" },
     { label: "Request", href: "/request/" },
   ],
   avatar: "/avatar.png", // Shaheer's picture, the one he uses everywhere
