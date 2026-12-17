@@ -11,10 +11,10 @@ import { site } from "../data/site";
     <h1 class="mt-1 font-display text-4xl font-bold sm:text-5xl">{site.about.heading}</h1>
 
     <div class="mt-8 grid gap-8 sm:grid-cols-[220px_1fr]">
-      <!-- PLACEHOLDER portrait: Shaheer's preferred photo goes here -->
-      <div class="flex aspect-[4/5] items-center justify-center rounded-2xl border border-dashed border-deep-green/40 bg-paper-deep/60 p-4 text-center">
-        <p class="stamp text-ink/60">Portrait<br />placeholder</p>
-      </div>
+      <figure class="h-fit -rotate-1 rounded-md bg-white p-2 pb-3 shadow-lg ring-1 ring-ink/10">
+        <img src={site.avatar} alt="Shaheer Hashmi — flawed.visuals" width="1080" height="1080" class="aspect-square w-full rounded-sm object-cover" />
+        <figcaption class="stamp mt-2 text-center text-ink/60">Shaheer · flawed.visuals</figcaption>
+      </figure>
       <div class="space-y-4 leading-relaxed text-ink/85">
         {site.about.paragraphs.map((p) => <p>{p}</p>)}
       </div>

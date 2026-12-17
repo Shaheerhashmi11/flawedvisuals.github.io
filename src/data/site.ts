@@ -14,9 +14,10 @@ export const site = {
     { label: "About", href: "/about/" },
     { label: "Request", href: "/request/" },
   ],
+  avatar: "/avatar.png", // Shaheer's picture, the one he uses everywhere
   hero: {
-    headline: "If you remember this, you grew up in a different Saudi.",
-    sub: "Old parks, school runs, market lanes, the ice-cream freezer. Explore the archive by city, watch the reels, and tell us which corner we should hunt next.",
+    headline: "Some places changed. The memories didn't.",
+    sub: "Areas, schools, parks and markets from the Saudi we grew up in — find your place, relive your story.",
   },
   about: {
     heading: "Shaheer Hashmi — flawed.visuals",
