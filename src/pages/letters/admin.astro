@@ -1,0 +1,52 @@
+---
+import Layout from "../../layouts/Layout.astro";
+---
+<Layout title="Memory Box moderation — flawed.visuals" description="Private moderation queue." noindex>
+  <section class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <p class="stamp text-riyal">Private · Memory Box</p>
+    <h1 class="mt-1 font-display text-4xl font-bold">Letters waiting for me</h1>
+    <p class="mt-3 text-ink/80">Paste my admin token to load the queue. It stays in this tab only — never saved, never sent anywhere except my own site.</p>
+    <form id="admin-load" class="mt-6 flex flex-wrap gap-3">
+      <label class="sr-only" for="admin-token">Admin token</label>
+      <input id="admin-token" type="password" autocomplete="off" placeholder="Admin token" class="min-h-11 flex-1 rounded-full border border-deep-green/40 bg-white/80 px-4 py-2" />
+      <select id="admin-status" class="min-h-11 rounded-full border border-deep-green/40 bg-white/80 px-4 py-2">
+        <option value="pending">Pending</option><option value="approved">Approved</option><option value="rejected">Rejected</option><option value="all">All</option>
+      </select>
+      <button class="min-h-11 rounded-full bg-deep-green px-6 py-2 font-semibold text-paper">Load</button>
+    </form>
+    <p id="admin-status-text" role="status" class="mt-3 text-sm font-semibold text-deep-green"></p>
+    <div id="admin-list" class="mt-6 grid gap-4"></div>
+  </section>
+  <script>
+    const list = document.getElementById("admin-list"), out = document.getElementById("admin-status-text");
+    const token = () => document.getElementById("admin-token").value.trim();
+    async function act(id, action) {
+      const r = await fetch("/api/admin/letters", { method: "POST", headers: { "Content-Type": "application/json", Authorization: "Bearer " + token() }, body: JSON.stringify({ id, action }) });
+      out.textContent = r.ok ? `Letter ${action} done.` : "That did not work — check the token.";
+      if (r.ok) load();
+    }
+    async function load() {
+      const s = document.getElementById("admin-status").value;
+      const r = await fetch(`/api/admin/letters?status=${s}`, { headers: { Authorization: "Bearer " + token() } });
+      if (!r.ok) { out.textContent = r.status === 429 ? "Too many failed attempts — please try again later." : r.status === 401 ? "Wrong token." : "Database not configured yet."; list.replaceChildren(); return; }
+      const d = await r.json();
+      out.textContent = `${d.letters.length} letter(s).`;
+      list.replaceChildren(...d.letters.map((l) => {
+        const el = document.createElement("article"); el.className = "rounded-xl bg-white p-5 shadow ring-1 ring-ink/10";
+        const meta = document.createElement("p"); meta.className = "stamp text-riyal";
+        meta.textContent = `#${l.id} · ${l.type} · ${l.status}${l.flagged ? " · ⚠ flagged" : ""}${l.pinned ? " · ★ pinned" : ""} · ${l.created_at}`;
+        const msg = document.createElement("p"); msg.className = "mt-2 font-display text-lg"; msg.textContent = l.message;
+        const who = document.createElement("p"); who.className = "mt-2 text-sm text-ink/70"; who.textContent = `— ${l.name || "Anonymous"}${l.place ? " · " + l.place : ""}`;
+        const row = document.createElement("p"); row.className = "mt-4 flex flex-wrap gap-2";
+        for (const a of ["approve", "pin", "unpin", "reject", "delete"]) {
+          const b = document.createElement("button"); b.type = "button"; b.textContent = a;
+          b.className = "min-h-10 rounded-full border border-deep-green px-4 py-1 font-semibold capitalize text-deep-green hover:bg-paper-deep";
+          b.addEventListener("click", () => { if (a !== "delete" || confirm("Delete this letter forever?")) act(l.id, a); });
+          row.appendChild(b);
+        }
+        el.append(meta, msg, who, row); return el;
+      }));
+    }
+    document.getElementById("admin-load").addEventListener("submit", (e) => { e.preventDefault(); load(); });
+  </script>
+</Layout>
