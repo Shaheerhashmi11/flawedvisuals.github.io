@@ -4,10 +4,10 @@
  "pinned": 182,
  "unpinned": 83,
  "byCity": {
-  "Riyadh": 137,
+  "Riyadh": 136,
   "Dammam / Khobar": 10,
   "Everywhere": 41,
-  "Jeddah": 33,
+  "Jeddah": 34,
   "Madinah": 1,
   "Makkah": 1,
   "unknown": 42
@@ -37,7 +37,9 @@
    "cover": "/covers/al-nahda-park.jpg",
    "slug": "al-nahda-park",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Nahda Park, Al Nahda, Riyadh (Shaheer: Riyadh)"
   },
   {
    "id": "DfaMXujIGg1",
@@ -48,13 +50,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 26.43,
-   "lng": 50.1,
+   "lat": 26.4345,
+   "lng": 50.1035,
    "pin": "place",
    "cover": "/covers/seiko-building.jpg",
    "slug": "seiko-building",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Seiko Building, King Saud St, Dammam (approx)"
   },
   {
    "id": "DfpmB73I1RB",
@@ -66,12 +70,14 @@
    "confidence": "high",
    "needsConfirmation": false,
    "lat": 26.29,
-   "lng": 50.21,
-   "pin": "place",
+   "lng": 50.212,
+   "pin": "area",
    "cover": "/covers/khobar-al-shamaliya.jpg",
    "slug": "khobar-al-shamaliya",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "area",
+   "coordSource": "manual override: Al Shamaliya, Al Khobar"
   },
   {
    "id": "DgXwjUDo1bf",
@@ -82,13 +88,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 26.42,
-   "lng": 50.1,
+   "lat": 26.286,
+   "lng": 50.215,
    "pin": "place",
    "cover": "/covers/toy-town.jpg",
    "slug": "toy-town",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Toy Town, Khobar Corniche area (approx)"
   },
   {
    "id": "DgaPp0SodQ7",
@@ -99,13 +107,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 26.44,
-   "lng": 50.11,
+   "lat": 26.452,
+   "lng": 50.115,
    "pin": "place",
    "cover": "/covers/dammam-old-corniche.jpg",
    "slug": "dammam-old-corniche",
    "likes": "7.6K",
-   "comments": "58"
+   "comments": "58",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Dammam Corniche (old)"
   },
   {
    "id": "DQzFX4EiFhc",
@@ -286,13 +296,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.58,
-   "lng": 39.19,
-   "pin": "place",
+   "lat": 21.553329,
+   "lng": 39.194369,
+   "pin": "area",
    "cover": "/covers/aziziah-jeddah.jpg",
    "slug": "aziziah-jeddah",
    "likes": "14K",
-   "comments": "200"
+   "comments": "200",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: العزيزية, محافظة جدة, منطقة مكة المكرمة, السعودية"
   },
   {
    "id": "DbGeFg2o4wU",
@@ -303,13 +315,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.62,
-   "lng": 39.17,
-   "pin": "place",
+   "lat": 21.615,
+   "lng": 39.165,
+   "pin": "area",
    "cover": "/covers/iskan-jeddah.jpg",
    "slug": "iskan-jeddah",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DdREkPyIjf8",
@@ -320,13 +334,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 21.4858,
-   "lng": 39.1925,
-   "pin": "place",
+   "lat": 21.545705,
+   "lng": 39.170112,
+   "pin": "city",
    "cover": "/covers/jeddah-we-left-behind.jpg",
    "slug": "jeddah-we-left-behind",
    "likes": "19K",
-   "comments": "200"
+   "comments": "200",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DfrhQAZKChZ",
@@ -337,13 +353,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.5,
-   "lng": 39.185,
+   "lat": 21.504,
+   "lng": 39.18,
    "pin": "place",
    "cover": "/covers/kababish-street-jeddah.jpg",
    "slug": "kababish-street-jeddah",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Kababish Street, Jeddah (approx)"
   },
   {
    "id": "Dfw0D13KOMb",
@@ -354,13 +372,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.49,
-   "lng": 39.19,
+   "lat": 21.5694,
+   "lng": 39.1863,
    "pin": "place",
    "cover": "/covers/shobra-jeddah.jpg",
    "slug": "shobra-jeddah",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Shobra شبرا, Prince Saud Al Faisal St, Al Faisaliyah, Jeddah (OSM)"
   },
   {
    "id": "DgGCHQnoV23",
@@ -371,13 +391,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 21.55,
-   "lng": 39.17,
+   "lat": 21.5755,
+   "lng": 39.1885,
    "pin": "place",
    "cover": "/covers/flamingo-mall-jeddah.jpg",
    "slug": "flamingo-mall-jeddah",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Flamingo Mall, Prince Majed Rd, Al Aziziyah Jeddah"
   },
   {
    "id": "DgKuYMmoifV",
@@ -388,13 +410,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.483,
-   "lng": 39.186,
+   "lat": 21.4835,
+   "lng": 39.1865,
    "pin": "place",
    "cover": "/covers/balad-gold-market.jpg",
    "slug": "balad-gold-market",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Gold market, Al Balad, Jeddah"
   },
   {
    "id": "DKHawCXImxZ",
@@ -405,13 +429,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63,
-   "lng": 46.68,
-   "pin": "place",
+   "lat": 24.629,
+   "lng": 46.679,
+   "pin": "area",
    "cover": "/covers/hara-drive.jpg",
    "slug": "hara-drive",
    "likes": "12K",
-   "comments": "350"
+   "comments": "350",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DLhqzkWo4vh",
@@ -428,7 +454,9 @@
    "cover": "/covers/hazzaz-market-hara.jpg",
    "slug": "hazzaz-market-hara",
    "likes": "1.8K",
-   "comments": "98"
+   "comments": "98",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Hazzaz Market, Hara (approx)"
   },
   {
    "id": "DOGxbmCiPwf",
@@ -439,13 +467,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67,
-   "lng": 46.72,
+   "lat": 24.661052,
+   "lng": 46.72613,
    "pin": "place",
    "cover": "/covers/malaz-jamea-street.jpg",
    "slug": "malaz-jamea-street",
    "likes": "1.3K",
-   "comments": "48"
+   "comments": "48",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'شارع الجامعة, الملز, الرياض': شارع الجامعة, الملز, الرياض, محافظة الرياض, منطقة الرياض, 12629, السعودية"
   },
   {
    "id": "DSIIFlCCH1G",
@@ -456,13 +486,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.632,
-   "lng": 46.682,
-   "pin": "place",
+   "lat": 24.628815,
+   "lng": 46.679187,
+   "pin": "area",
    "cover": "/covers/hara-thousand-stories.jpg",
    "slug": "hara-thousand-stories",
    "likes": "14K",
-   "comments": "210"
+   "comments": "210",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DSNRpSYiPuO",
@@ -473,13 +505,15 @@
    "theme": "Schools",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 24.71,
-   "lng": 46.68,
-   "pin": "place",
+   "lat": 24.679284,
+   "lng": 46.699133,
+   "pin": "city",
    "cover": "/covers/al-yasmin-school.jpg",
    "slug": "al-yasmin-school",
    "likes": "2.8K",
-   "comments": "150"
+   "comments": "150",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DYcSNySoRnm",
@@ -490,13 +524,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.665,
-   "lng": 46.735,
+   "lat": 24.6685,
+   "lng": 46.7345,
    "pin": "place",
    "cover": "/covers/king-abdul-aziz-park.jpg",
    "slug": "king-abdul-aziz-park",
    "likes": "15K",
-   "comments": "460"
+   "comments": "460",
+   "coordPrecision": "place",
+   "coordSource": "manual override: King Abdulaziz Park, Al Malaz, Riyadh"
   },
   {
    "id": "DZKqMaPIy6p",
@@ -507,13 +543,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 24.743,
+   "lat": 24.7435,
    "lng": 46.657,
    "pin": "place",
    "cover": "/covers/riyadh-gallery-mall.jpg",
    "slug": "riyadh-gallery-mall",
    "likes": "18K",
-   "comments": "250"
+   "comments": "250",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Riyadh Gallery Mall, King Fahd Rd"
   },
   {
    "id": "DaQLxDWKGeq",
@@ -524,13 +562,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.635,
-   "lng": 46.675,
-   "pin": "place",
+   "lat": 24.629031,
+   "lng": 46.67861,
+   "pin": "area",
    "cover": "/covers/hara-park.jpg",
    "slug": "hara-park",
    "likes": "3.4K",
-   "comments": "77"
+   "comments": "77",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "Dcvz066InP4",
@@ -541,13 +581,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.615,
-   "lng": 46.69,
-   "pin": "place",
+   "lat": 24.613,
+   "lng": 46.693,
+   "pin": "area",
    "cover": "/covers/ghubaira.jpg",
    "slug": "ghubaira",
    "likes": "2.9K",
-   "comments": "130"
+   "comments": "130",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "Dd3609NqkkX",
@@ -560,11 +602,13 @@
    "needsConfirmation": false,
    "lat": 24.705,
    "lng": 46.685,
-   "pin": "place",
+   "pin": "area",
    "cover": "/covers/pises-sulaimaniya.jpg",
    "slug": "pises-sulaimaniya",
    "likes": "2.7K",
-   "comments": "67"
+   "comments": "67",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DeJ5Q6XIwLV",
@@ -575,13 +619,15 @@
    "theme": "Schools",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.675,
-   "lng": 46.725,
-   "pin": "place",
+   "lat": 24.669,
+   "lng": 46.723,
+   "pin": "area",
    "cover": "/covers/iisr-malaz.jpg",
    "slug": "iisr-malaz",
    "likes": "3.1K",
-   "comments": "86"
+   "comments": "86",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DeUHoJ3IX6W",
@@ -592,13 +638,15 @@
    "theme": "Schools",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 24.7,
-   "lng": 46.69,
+   "lat": 24.651914,
+   "lng": 46.686833,
    "pin": "place",
    "cover": "/covers/pisr-old-campus.jpg",
    "slug": "pisr-old-campus",
    "likes": "2.5K",
-   "comments": "150"
+   "comments": "150",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'Pakistan International School, Riyadh, Saudi Arabia': Pakistan International School 1, عبدالله بن المبارك, الناصرية, بلدية الشميسي, الرياض, محاف"
   },
   {
    "id": "DerTyvZI2Jf",
@@ -609,13 +657,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 24.958,
-   "lng": 46.699,
+   "lat": 24.9576,
+   "lng": 46.6988,
    "pin": "place",
    "cover": "/covers/riyadh-airport.jpg",
    "slug": "riyadh-airport",
    "likes": "12K",
-   "comments": "140"
+   "comments": "140",
+   "coordPrecision": "place",
+   "coordSource": "manual override: King Khalid Intl Airport"
   },
   {
    "id": "Df4lxw1KA93",
@@ -626,13 +676,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.72,
-   "lng": 46.79,
+   "lat": 24.7195,
+   "lng": 46.7895,
    "pin": "place",
    "cover": "/covers/othaim-mall-khurais.jpg",
    "slug": "othaim-mall-khurais",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Othaim Mall, Khurais Rd"
   },
   {
    "id": "DfC7ax6ojrn",
@@ -643,13 +695,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63,
-   "lng": 46.715,
-   "pin": "place",
+   "lat": 24.6285,
+   "lng": 46.7135,
+   "pin": "area",
    "cover": "/covers/batha.jpg",
    "slug": "batha",
    "likes": "7.9K",
-   "comments": "87"
+   "comments": "87",
+   "coordPrecision": "area",
+   "coordSource": "manual override: Al Batha commercial district centroid, central Riyadh (OSM البطحاء)"
   },
   {
    "id": "DfMrSgNoUE3",
@@ -660,13 +714,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.685,
-   "lng": 46.7,
+   "lat": 24.6865,
+   "lng": 46.7025,
    "pin": "place",
    "cover": "/covers/shola-market.jpg",
    "slug": "shola-market",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Shola Market, Riyadh (approx, Al Malaz/Batha side)"
   },
   {
    "id": "Dg7tH2DICS0",
@@ -677,13 +733,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 24.685,
-   "lng": 46.675,
+   "lat": 24.6003,
+   "lng": 46.6975,
    "pin": "place",
    "cover": "/covers/qasr-mall.jpg",
    "slug": "qasr-mall",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: OSM way 170170512 القصر مول, Sultanah"
   },
   {
    "id": "DgYFGZaInEi",
@@ -694,13 +752,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 24.7136,
-   "lng": 46.6753,
-   "pin": "place",
+   "lat": 24.684917,
+   "lng": 46.702006,
+   "pin": "city",
    "cover": "/covers/riyadh-parks-montage.jpg",
    "slug": "riyadh-parks-montage",
    "likes": "12K",
-   "comments": "210"
+   "comments": "210",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DgdMNfTxzFt",
@@ -711,13 +771,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.665,
-   "lng": 46.69,
+   "lat": 24.637184,
+   "lng": 46.697283,
    "pin": "place",
    "cover": "/covers/shara-khazzan.jpg",
    "slug": "shara-khazzan",
    "likes": "3.8K",
-   "comments": "88"
+   "comments": "88",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'شارع الخزان, الرياض': العثيم شارع الخزان, الإمام فيصل بن تركي بن عبدالله, عليشه, أم سليم, بلدية الشميسي, الرياض,"
   },
   {
    "id": "DhDKJbfocLY",
@@ -728,13 +790,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.625,
-   "lng": 46.695,
+   "lat": 24.6204,
+   "lng": 46.7083,
    "pin": "place",
    "cover": "/covers/salam-park.jpg",
    "slug": "salam-park",
    "likes": null,
-   "comments": null
+   "comments": null,
+   "coordPrecision": "place",
+   "coordSource": "manual override: Salam Park حديقة السلام, Al Daho, Riyadh (OSM)"
   },
   {
    "id": "DJeDMF2o19L",
@@ -745,13 +809,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 26.2902,
-   "lng": 50.21293,
+   "lat": 26.289815,
+   "lng": 50.21219,
    "pin": "area",
    "cover": "/covers/map-DJeDMF2o19L.jpg",
    "slug": null,
    "likes": "170",
-   "comments": "10"
+   "comments": "10",
+   "coordPrecision": "area",
+   "coordSource": "manual override: Al Shamaliya, Al Khobar"
   },
   {
    "id": "DMqHVHGoNPE",
@@ -762,13 +828,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 26.34409,
-   "lng": 50.11877,
-   "pin": "city",
+   "lat": 26.175,
+   "lng": 50.055,
+   "pin": "place",
    "cover": "/covers/map-DMqHVHGoNPE.jpg",
    "slug": null,
    "likes": "810",
-   "comments": "15"
+   "comments": "15",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Half Moon Bay, south of Khobar"
   },
   {
    "id": "DfXZCOPIF_7",
@@ -779,13 +847,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 26.38243,
-   "lng": 50.18798,
+   "lat": 26.405319,
+   "lng": 50.121801,
    "pin": "city",
    "cover": "/covers/map-DfXZCOPIF_7.jpg",
    "slug": null,
    "likes": "22K",
-   "comments": "150"
+   "comments": "150",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DfmMcj4IbnO",
@@ -796,13 +866,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 26.36902,
-   "lng": 50.11814,
+   "lat": 26.405751,
+   "lng": 50.113424,
    "pin": "city",
    "cover": "/covers/map-DfmMcj4IbnO.jpg",
    "slug": null,
    "likes": "2.1K",
-   "comments": "45"
+   "comments": "45",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "Dgh-r-2IIx6",
@@ -813,13 +885,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 26.35327,
-   "lng": 50.11868,
+   "lat": 26.408543,
+   "lng": 50.115207,
    "pin": "city",
    "cover": "/covers/map-Dgh-r-2IIx6.jpg",
    "slug": null,
    "likes": "5.4K",
-   "comments": "130"
+   "comments": "130",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "Dgu05ZuIVh7",
@@ -830,13 +904,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 26.34616,
-   "lng": 50.14154,
-   "pin": "city",
+   "lat": 26.445,
+   "lng": 50.118,
+   "pin": "place",
    "cover": null,
    "slug": null,
    "likes": "2.1K",
-   "comments": "35"
+   "comments": "35",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Dammam Corniche"
   },
   {
    "id": "DJrMTYBIBXd",
@@ -881,13 +957,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.60534,
-   "lng": 46.61501,
+   "lat": 24.605,
+   "lng": 46.615,
    "pin": "area",
    "cover": "/covers/map-DL4z_HNomjO.jpg",
    "slug": null,
    "likes": "320",
-   "comments": "16"
+   "comments": "16",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DLkX6gvILVy",
@@ -898,13 +976,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.60394,
-   "lng": 46.67756,
+   "lat": 24.60321,
+   "lng": 46.688442,
    "pin": "area",
    "cover": "/covers/map-DLkX6gvILVy.jpg",
    "slug": null,
    "likes": "330",
-   "comments": "20"
+   "comments": "20",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: سلطانة, بلدية العريجاء, الرياض, محافظة الرياض, منطقة الرياض, 19678, السعودية"
   },
   {
    "id": "DMGDUKdoO-g",
@@ -915,13 +995,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.72386,
-   "lng": 46.69915,
-   "pin": "city",
+   "lat": 24.659226,
+   "lng": 46.787408,
+   "pin": "place",
    "cover": "/covers/map-DMGDUKdoO-g.jpg",
    "slug": null,
    "likes": "740",
-   "comments": "32"
+   "comments": "32",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'IKEA, Riyadh, Saudi Arabia': ايكيا, عبدالله بن صالح بن مشخص, الفاروق, الرياض, محافظة الرياض, منطقة الرياض, 12883, السعو"
   },
   {
    "id": "DOqxPXMCI4u",
@@ -1000,13 +1082,15 @@
    "theme": "Schools",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.74762,
-   "lng": 46.65901,
+   "lat": 24.682756,
+   "lng": 46.708916,
    "pin": "city",
    "cover": "/covers/map-DSfRkdMCEwx.jpg",
    "slug": null,
    "likes": "450",
-   "comments": "120"
+   "comments": "120",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DTX0z4QCJ2J",
@@ -1119,13 +1203,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.61934,
-   "lng": 46.58282,
+   "lat": 24.62,
+   "lng": 46.585,
    "pin": "area",
    "cover": "/covers/map-DasgJ-bIIH3.jpg",
    "slug": null,
    "likes": "1.4K",
-   "comments": "33"
+   "comments": "33",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "Db0msNGosZd",
@@ -1306,13 +1392,15 @@
    "theme": "Schools",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.73394,
-   "lng": 46.66738,
+   "lat": 24.679967,
+   "lng": 46.708079,
    "pin": "city",
    "cover": "/covers/map-De_4AfAo8Mm.jpg",
    "slug": null,
    "likes": "810",
-   "comments": "97"
+   "comments": "97",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "Deg6m2tIAZ-",
@@ -1476,13 +1564,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.46321,
-   "lng": 39.23579,
-   "pin": "city",
+   "lat": 21.569215,
+   "lng": 39.186483,
+   "pin": "place",
    "cover": "/covers/map-DT-jv9miBbU.jpg",
    "slug": null,
    "likes": "5.6K",
-   "comments": "81"
+   "comments": "81",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Shobra شبرا, Prince Saud Al Faisal St, Al Faisaliyah, Jeddah (OSM)"
   },
   {
    "id": "DT21u9QiDAl",
@@ -1493,13 +1583,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.48122,
-   "lng": 39.18466,
+   "lat": 21.486037,
+   "lng": 39.187696,
    "pin": "area",
    "cover": "/covers/map-DT21u9QiDAl.jpg",
    "slug": null,
    "likes": "9.6K",
-   "comments": "78"
+   "comments": "78",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: البلد, محافظة جدة, منطقة مكة المكرمة, السعودية"
   },
   {
    "id": "DUDhdF7CABr",
@@ -1510,13 +1602,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 21.48751,
-   "lng": 39.16631,
+   "lat": 21.544492,
+   "lng": 39.170606,
    "pin": "city",
    "cover": "/covers/map-DUDhdF7CABr.jpg",
    "slug": null,
    "likes": "6.6K",
-   "comments": "52"
+   "comments": "52",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DUODAyliJcS",
@@ -1527,13 +1621,15 @@
    "theme": "Schools",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 21.47167,
-   "lng": 39.2366,
+   "lat": 21.539932,
+   "lng": 39.168924,
    "pin": "city",
    "cover": "/covers/map-DUODAyliJcS.jpg",
    "slug": null,
    "likes": "6.1K",
-   "comments": "120"
+   "comments": "120",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DUYWaV5CBUa",
@@ -1544,30 +1640,34 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 21.51892,
-   "lng": 39.22571,
+   "lat": 21.537081,
+   "lng": 39.175977,
    "pin": "city",
    "cover": "/covers/map-DUYWaV5CBUa.jpg",
    "slug": null,
    "likes": "6.3K",
-   "comments": "25"
+   "comments": "25",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DUu8aT7CNLZ",
    "title": "King Abdulaziz airport runway Jeddah",
    "url": "https://www.instagram.com/reel/DUu8aT7CNLZ/",
-   "city": "Riyadh",
+   "city": "Jeddah",
    "area": null,
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 24.73124,
-   "lng": 46.71211,
-   "pin": "city",
+   "lat": 21.6796,
+   "lng": 39.1565,
+   "pin": "place",
    "cover": "/covers/map-DUu8aT7CNLZ.jpg",
    "slug": null,
    "likes": "7.7K",
-   "comments": "60"
+   "comments": "60",
+   "coordPrecision": "place",
+   "coordSource": "manual override: King Abdulaziz Intl Airport, Jeddah (city corrected from Riyadh)"
   },
   {
    "id": "DaLBGjBoTky",
@@ -1578,13 +1678,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.57531,
-   "lng": 39.1852,
+   "lat": 21.553143,
+   "lng": 39.194552,
    "pin": "area",
    "cover": "/covers/map-DaLBGjBoTky.jpg",
    "slug": null,
    "likes": "610",
-   "comments": "17"
+   "comments": "17",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: العزيزية, محافظة جدة, منطقة مكة المكرمة, السعودية"
   },
   {
    "id": "DaNm98GoCHo",
@@ -1595,13 +1697,15 @@
    "theme": "Schools",
    "confidence": "high",
    "needsConfirmation": true,
-   "lat": 21.44206,
-   "lng": 39.2051,
+   "lat": 21.545656,
+   "lng": 39.165586,
    "pin": "city",
    "cover": "/covers/map-DaNm98GoCHo.jpg",
    "slug": null,
    "likes": "3.1K",
-   "comments": "140"
+   "comments": "140",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DaX52DToUew",
@@ -1612,13 +1716,15 @@
    "theme": "Objects",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.47365,
-   "lng": 39.22697,
+   "lat": 21.546046,
+   "lng": 39.169707,
    "pin": "city",
    "cover": "/covers/map-DaX52DToUew.jpg",
    "slug": null,
    "likes": "7K",
-   "comments": "130"
+   "comments": "130",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DaiQcg2KTzj",
@@ -1629,13 +1735,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.52585,
-   "lng": 39.16406,
-   "pin": "city",
+   "lat": 21.556757,
+   "lng": 39.211561,
+   "pin": "place",
    "cover": "/covers/map-DaiQcg2KTzj.jpg",
    "slug": null,
    "likes": "2.2K",
-   "comments": "66"
+   "comments": "66",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'International Indian School, Jeddah, Saudi Arabia': IISJ - International Indian School Jeddah, طريق الامير متعب بن عبدالعزيز, العزيزية, جدة, م"
   },
   {
    "id": "DakxtYWIm3l",
@@ -1646,13 +1754,15 @@
    "theme": "Parks",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.50686,
-   "lng": 39.20681,
-   "pin": "city",
+   "lat": 21.596,
+   "lng": 39.108,
+   "pin": "place",
    "cover": "/covers/map-DakxtYWIm3l.jpg",
    "slug": null,
    "likes": "1.2K",
-   "comments": "36"
+   "comments": "36",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Atallah Happy Land Park, Jeddah Corniche (closed)"
   },
   {
    "id": "DanQQ_BIOeC",
@@ -1663,13 +1773,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.51217,
-   "lng": 39.22265,
+   "lat": 21.543086,
+   "lng": 39.170245,
    "pin": "city",
    "cover": "/covers/map-DanQQ_BIOeC.jpg",
    "slug": null,
    "likes": "1.2K",
-   "comments": "32"
+   "comments": "32",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DavFEixoXHq",
@@ -1680,13 +1792,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.52045,
-   "lng": 39.20735,
+   "lat": 21.547091,
+   "lng": 39.176398,
    "pin": "city",
    "cover": "/covers/map-DavFEixoXHq.jpg",
    "slug": null,
    "likes": "4.6K",
-   "comments": "65"
+   "comments": "65",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DbLaKHfIBwF",
@@ -1697,13 +1811,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.47086,
-   "lng": 39.18728,
-   "pin": "city",
+   "lat": 21.6163,
+   "lng": 39.111,
+   "pin": "place",
    "cover": "/covers/map-DbLaKHfIBwF.jpg",
    "slug": null,
    "likes": "1.1K",
-   "comments": "8"
+   "comments": "8",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Rahma Floating Mosque, Jeddah Corniche"
   },
   {
    "id": "DbYRrpGotoY",
@@ -1714,13 +1830,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 21.52135,
-   "lng": 39.23516,
+   "lat": 21.541782,
+   "lng": 39.167112,
    "pin": "city",
    "cover": "/covers/map-DbYRrpGotoY.jpg",
    "slug": null,
    "likes": "2.7K",
-   "comments": "87"
+   "comments": "87",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DblJrcmo_GT",
@@ -1731,13 +1849,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.46159,
-   "lng": 39.21185,
-   "pin": "city",
+   "lat": 21.5225,
+   "lng": 39.1725,
+   "pin": "place",
    "cover": "/covers/map-DblJrcmo_GT.jpg",
    "slug": null,
    "likes": "2.7K",
-   "comments": "60"
+   "comments": "60",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Mahmal Centre, Tahlia, Jeddah"
   },
   {
    "id": "DbnumIMo7UA",
@@ -1748,13 +1868,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.48322,
-   "lng": 39.18011,
+   "lat": 21.485852,
+   "lng": 39.187879,
    "pin": "area",
    "cover": "/covers/map-DbnumIMo7UA.jpg",
    "slug": null,
    "likes": "5.6K",
-   "comments": "77"
+   "comments": "77",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: البلد, محافظة جدة, منطقة مكة المكرمة, السعودية"
   },
   {
    "id": "DcJM3q-oUuQ",
@@ -1765,13 +1887,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.48462,
-   "lng": 39.18575,
+   "lat": 21.486068,
+   "lng": 39.187315,
    "pin": "area",
    "cover": "/covers/map-DcJM3q-oUuQ.jpg",
    "slug": null,
    "likes": "1.9K",
-   "comments": "39"
+   "comments": "39",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: البلد, محافظة جدة, منطقة مكة المكرمة, السعودية"
   },
   {
    "id": "DcL3zfmonZU",
@@ -1782,13 +1906,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.51928,
-   "lng": 39.18521,
+   "lat": 21.548177,
+   "lng": 39.171218,
    "pin": "city",
    "cover": "/covers/map-DcL3zfmonZU.jpg",
    "slug": null,
    "likes": "910",
-   "comments": "40"
+   "comments": "40",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DcTcVUdIx_i",
@@ -1799,13 +1925,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 21.47635,
-   "lng": 39.2204,
+   "lat": 21.546671,
+   "lng": 39.168053,
    "pin": "city",
    "cover": "/covers/map-DcTcVUdIx_i.jpg",
    "slug": null,
    "likes": "7.7K",
-   "comments": "120"
+   "comments": "120",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DcbMRRKIgOZ",
@@ -1816,13 +1944,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.47203,
-   "lng": 39.21095,
-   "pin": "city",
+   "lat": 21.591,
+   "lng": 39.11,
+   "pin": "place",
    "cover": "/covers/map-DcbMRRKIgOZ.jpg",
    "slug": null,
    "likes": "34K",
-   "comments": "210"
+   "comments": "210",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Jeddah Corniche (north)"
   },
   {
    "id": "Df9wx6GKDjJ",
@@ -1833,13 +1963,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.44773,
-   "lng": 39.14993,
-   "pin": "city",
+   "lat": 21.554667,
+   "lng": 39.205621,
+   "pin": "place",
    "cover": "/covers/map-Df9wx6GKDjJ.jpg",
    "slug": null,
    "likes": "2.4K",
-   "comments": "89"
+   "comments": "89",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'Pakistan International School, Jeddah, Saudi Arabia': Pakistan International School Jeddah, Taj-ud-Deen Al-Makki Road, العزيزية, جدة, محافظة جدة"
   },
   {
    "id": "DgFcWjkIVZY",
@@ -1850,13 +1982,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.49462,
-   "lng": 39.22607,
+   "lat": 21.54159,
+   "lng": 39.171508,
    "pin": "city",
    "cover": "/covers/map-DgFcWjkIVZY.jpg",
    "slug": null,
    "likes": "560",
-   "comments": "25"
+   "comments": "25",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DgIKFNPI38m",
@@ -1867,13 +2001,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.57724,
-   "lng": 39.18628,
+   "lat": 21.55336,
+   "lng": 39.193988,
    "pin": "area",
    "cover": "/covers/map-DgIKFNPI38m.jpg",
    "slug": null,
    "likes": "2.5K",
-   "comments": "37"
+   "comments": "37",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: العزيزية, محافظة جدة, منطقة مكة المكرمة, السعودية"
   },
   {
    "id": "DgM5Ki7oSRa",
@@ -1884,13 +2020,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 21.48158,
-   "lng": 39.18956,
+   "lat": 21.486302,
+   "lng": 39.188068,
    "pin": "area",
    "cover": "/covers/map-DgM5Ki7oSRa.jpg",
    "slug": null,
    "likes": "3K",
-   "comments": "34"
+   "comments": "34",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: البلد, محافظة جدة, منطقة مكة المكرمة, السعودية"
   },
   {
    "id": "Dgcx_Sqo2hN",
@@ -1901,13 +2039,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.46222,
-   "lng": 39.23219,
+   "lat": 21.539449,
+   "lng": 39.17918,
    "pin": "city",
    "cover": null,
    "slug": null,
    "likes": "410",
-   "comments": "9"
+   "comments": "9",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DgkjJWbo3FP",
@@ -1918,13 +2058,15 @@
    "theme": "Food",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.47428,
-   "lng": 39.21473,
+   "lat": 21.540801,
+   "lng": 39.164725,
    "pin": "city",
    "cover": null,
    "slug": null,
    "likes": "330",
-   "comments": "13"
+   "comments": "13",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DRP10bziFvx",
@@ -1935,13 +2077,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.47125,
-   "lng": 39.63918,
+   "lat": 24.4672,
+   "lng": 39.6111,
    "pin": "city",
    "cover": "/covers/map-DRP10bziFvx.jpg",
    "slug": null,
    "likes": "300",
-   "comments": "6"
+   "comments": "6",
+   "coordPrecision": "city",
+   "coordSource": "manual override: Madinah centroid (unspecified mosque)"
   },
   {
    "id": "DRUVVT4CJsP",
@@ -1952,13 +2096,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 21.40891,
-   "lng": 39.78354,
-   "pin": "city",
+   "lat": 21.408,
+   "lng": 39.785,
+   "pin": "place",
    "cover": "/covers/map-DRUVVT4CJsP.jpg",
    "slug": null,
    "likes": "5.8K",
-   "comments": "42"
+   "comments": "42",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Omar bin Al Khattab Rd, Makkah (approx)"
   },
   {
    "id": "DJ4rjduozLW",
@@ -1969,13 +2115,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.68543,
-   "lng": 46.71103,
+   "lat": 24.682849,
+   "lng": 46.707202,
    "pin": "city",
    "cover": "/covers/map-DJ4rjduozLW.jpg",
    "slug": null,
    "likes": "1.7K",
-   "comments": "90"
+   "comments": "90",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DJ84b_0oh_y",
@@ -1986,13 +2134,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.62476,
-   "lng": 46.67857,
+   "lat": 24.629265,
+   "lng": 46.67938,
    "pin": "area",
    "cover": "/covers/map-DJ84b_0oh_y.jpg",
    "slug": null,
    "likes": "5K",
-   "comments": "150"
+   "comments": "150",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DJ_g4GNI2d4",
@@ -2003,13 +2153,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.6269,
-   "lng": 46.67834,
+   "lat": 24.628505,
+   "lng": 46.678904,
    "pin": "area",
    "cover": "/covers/map-DJ_g4GNI2d4.jpg",
    "slug": null,
    "likes": "10K",
-   "comments": "270"
+   "comments": "270",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DJt4wIsINPo",
@@ -2020,13 +2172,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.62485,
-   "lng": 46.71273,
+   "lat": 24.628315,
+   "lng": 46.713687,
    "pin": "area",
    "cover": "/covers/map-DJt4wIsINPo.jpg",
    "slug": null,
    "likes": "170",
-   "comments": "5"
+   "comments": "5",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DJw2VtdIOnm",
@@ -2037,13 +2191,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.68156,
-   "lng": 46.63336,
-   "pin": "city",
+   "lat": 24.622307,
+   "lng": 46.743069,
+   "pin": "place",
    "cover": "/covers/map-DJw2VtdIOnm.jpg",
    "slug": null,
    "likes": "1.2K",
-   "comments": "88"
+   "comments": "88",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'الوان مول, الرياض': الوان مول, علان القيسي, غبيرا, الرياض, محافظة الرياض, منطقة الرياض, 12878, السعودية"
   },
   {
    "id": "DK4Ki5joscy",
@@ -2054,13 +2210,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63176,
-   "lng": 46.71352,
+   "lat": 24.628531,
+   "lng": 46.71311,
    "pin": "area",
    "cover": "/covers/map-DK4Ki5joscy.jpg",
    "slug": null,
    "likes": "800",
-   "comments": "23"
+   "comments": "23",
+   "coordPrecision": "area",
+   "coordSource": "manual override: Al Batha commercial district centroid, central Riyadh (OSM البطحاء)"
   },
   {
    "id": "DKACPnjoF6D",
@@ -2071,13 +2229,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.68039,
-   "lng": 46.68421,
+   "lat": 24.680076,
+   "lng": 46.698849,
    "pin": "city",
    "cover": "/covers/map-DKACPnjoF6D.jpg",
    "slug": null,
    "likes": "530",
-   "comments": "13"
+   "comments": "13",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DKCT7bcotCb",
@@ -2088,13 +2248,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.7253,
-   "lng": 46.66342,
+   "lat": 24.680304,
+   "lng": 46.706078,
    "pin": "city",
    "cover": "/covers/map-DKCT7bcotCb.jpg",
    "slug": null,
    "likes": "1.4K",
-   "comments": "48"
+   "comments": "48",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DKKJDIRoGzw",
@@ -2105,13 +2267,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.62412,
-   "lng": 46.71972,
+   "lat": 24.628765,
+   "lng": 46.71388,
    "pin": "area",
    "cover": "/covers/map-DKKJDIRoGzw.jpg",
    "slug": null,
    "likes": "1.5K",
-   "comments": "26"
+   "comments": "26",
+   "coordPrecision": "area",
+   "coordSource": "manual override: Al Batha commercial district centroid, central Riyadh (OSM البطحاء)"
   },
   {
    "id": "DKRmjYvoo5E",
@@ -2122,13 +2286,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.62526,
-   "lng": 46.67636,
+   "lat": 24.629475,
+   "lng": 46.678668,
    "pin": "area",
    "cover": "/covers/map-DKRmjYvoo5E.jpg",
    "slug": null,
    "likes": "470",
-   "comments": "16"
+   "comments": "16",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DKUVyvyIDWx",
@@ -2139,13 +2305,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63164,
-   "lng": 46.68397,
+   "lat": 24.62884,
+   "lng": 46.679655,
    "pin": "area",
    "cover": "/covers/map-DKUVyvyIDWx.jpg",
    "slug": null,
    "likes": "560",
-   "comments": "19"
+   "comments": "19",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DKhPZRsozaB",
@@ -2156,13 +2324,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63849,
-   "lng": 46.6751,
+   "lat": 24.638,
+   "lng": 46.675,
    "pin": "area",
    "cover": "/covers/map-DKhPZRsozaB.jpg",
    "slug": null,
    "likes": "1.7K",
-   "comments": "62"
+   "comments": "62",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DKiBPxGoAb7",
@@ -2173,13 +2343,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.62431,
-   "lng": 46.68295,
+   "lat": 24.628693,
+   "lng": 46.67835,
    "pin": "area",
    "cover": null,
    "slug": null,
    "likes": "3.3K",
-   "comments": "77"
+   "comments": "77",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DKt460-oj6l",
@@ -2190,13 +2362,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.70793,
-   "lng": 46.63327,
-   "pin": "city",
+   "lat": 24.6305,
+   "lng": 46.712,
+   "pin": "place",
    "cover": "/covers/map-DKt460-oj6l.jpg",
    "slug": null,
    "likes": "1.4K",
-   "comments": "57"
+   "comments": "57",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Deera Square / Justice Square, Al Batha"
   },
   {
    "id": "DKww41oIYtg",
@@ -2207,13 +2381,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.6286,
-   "lng": 46.70917,
+   "lat": 24.628005,
+   "lng": 46.713404,
    "pin": "area",
    "cover": "/covers/map-DKww41oIYtg.jpg",
    "slug": null,
    "likes": "2.3K",
-   "comments": "110"
+   "comments": "110",
+   "coordPrecision": "area",
+   "coordSource": "manual override: Al Batha commercial district centroid, central Riyadh (OSM البطحاء)"
   },
   {
    "id": "DKzR4cbo3n3",
@@ -2224,13 +2400,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.68237,
-   "lng": 46.68619,
-   "pin": "city",
+   "lat": 24.600115,
+   "lng": 46.697687,
+   "pin": "place",
    "cover": "/covers/map-DKzR4cbo3n3.jpg",
    "slug": null,
    "likes": "1.3K",
-   "comments": "41"
+   "comments": "41",
+   "coordPrecision": "place",
+   "coordSource": "manual override: OSM way 170170512 القصر مول, Sultanah"
   },
   {
    "id": "DL9_BrrIujq",
@@ -2241,13 +2419,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.70167,
-   "lng": 46.76557,
-   "pin": "area",
+   "lat": 24.7005,
+   "lng": 46.7655,
+   "pin": "place",
    "cover": "/covers/map-DL9_BrrIujq.jpg",
    "slug": null,
    "likes": "1.5K",
-   "comments": "26"
+   "comments": "26",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Othaim Mall, Al Rabwah"
   },
   {
    "id": "DLSDxogoNVF",
@@ -2258,13 +2438,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.74123,
-   "lng": 46.65631,
+   "lat": 24.684185,
+   "lng": 46.697134,
    "pin": "city",
    "cover": "/covers/map-DLSDxogoNVF.jpg",
    "slug": null,
    "likes": "950",
-   "comments": "29"
+   "comments": "29",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DLUo_7-ov6X",
@@ -2275,13 +2457,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.72221,
-   "lng": 46.79451,
-   "pin": "area",
+   "lat": 24.719315,
+   "lng": 46.789687,
+   "pin": "place",
    "cover": "/covers/map-DLUo_7-ov6X.jpg",
    "slug": null,
    "likes": "730",
-   "comments": "27"
+   "comments": "27",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Othaim Mall, Khurais Rd"
   },
   {
    "id": "DLm3Ad5qMPV",
@@ -2292,13 +2476,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.70235,
-   "lng": 46.68619,
+   "lat": 24.684099,
+   "lng": 46.700045,
    "pin": "city",
    "cover": "/covers/map-DLm3Ad5qMPV.jpg",
    "slug": null,
    "likes": "480",
-   "comments": "22"
+   "comments": "22",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DLz1S63oq2A",
@@ -2309,13 +2495,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.71406,
-   "lng": 46.79358,
-   "pin": "area",
+   "lat": 24.714,
+   "lng": 46.793,
+   "pin": "place",
    "cover": "/covers/map-DLz1S63oq2A.jpg",
    "slug": null,
    "likes": "1.2K",
-   "comments": "32"
+   "comments": "32",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Carrefour, Khurais Rd"
   },
   {
    "id": "DM0Q-NUoNQY",
@@ -2326,13 +2514,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.68381,
-   "lng": 46.64245,
+   "lat": 24.682126,
+   "lng": 46.712938,
    "pin": "city",
    "cover": "/covers/map-DM0Q-NUoNQY.jpg",
    "slug": null,
    "likes": "4.1K",
-   "comments": "130"
+   "comments": "130",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DM8HrshIbiK",
@@ -2343,13 +2533,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.72522,
-   "lng": 46.79272,
+   "lat": 24.725602,
+   "lng": 46.779501,
    "pin": "area",
    "cover": "/covers/map-DM8HrshIbiK.jpg",
    "slug": null,
    "likes": "1.1K",
-   "comments": "19"
+   "comments": "19",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: طريق خريص, الروضة, بلدية الروضة, الرياض, محافظة الرياض, منطقة الرياض, 13211, السعودية"
   },
   {
    "id": "DMN0G_IoCab",
@@ -2360,13 +2552,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.66049,
-   "lng": 46.70507,
-   "pin": "area",
+   "lat": 24.6595,
+   "lng": 46.7055,
+   "pin": "place",
    "cover": "/covers/map-DMN0G_IoCab.jpg",
    "slug": null,
    "likes": "7K",
-   "comments": "140"
+   "comments": "140",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Lulu Hypermarket, Al Murabba"
   },
   {
    "id": "DMS7ZZyoSGY",
@@ -2377,13 +2571,15 @@
    "theme": "Parks",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.74717,
-   "lng": 46.6825,
-   "pin": "city",
+   "lat": 24.647,
+   "lng": 46.71,
+   "pin": "place",
    "cover": "/covers/map-DMS7ZZyoSGY.jpg",
    "slug": null,
    "likes": "13K",
-   "comments": "470"
+   "comments": "470",
+   "coordPrecision": "place",
+   "coordSource": "manual override: King Abdulaziz Historical Centre / National Museum, Al Murabba"
   },
   {
    "id": "DMVgdLAI6aQ",
@@ -2394,13 +2590,15 @@
    "theme": "Parks",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.67535,
-   "lng": 46.64236,
-   "pin": "city",
+   "lat": 24.668315,
+   "lng": 46.734687,
+   "pin": "place",
    "cover": "/covers/map-DMVgdLAI6aQ.jpg",
    "slug": null,
    "likes": "6.1K",
-   "comments": "190"
+   "comments": "190",
+   "coordPrecision": "place",
+   "coordSource": "manual override: King Abdulaziz Park, Al Malaz"
   },
   {
    "id": "DMYGfgKI_3x",
@@ -2411,13 +2609,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.67931,
-   "lng": 46.65586,
-   "pin": "city",
+   "lat": 24.7,
+   "lng": 46.685,
+   "pin": "place",
    "cover": "/covers/map-DMYGfgKI_3x.jpg",
    "slug": null,
    "likes": "1.4K",
-   "comments": "32"
+   "comments": "32",
+   "coordPrecision": "place",
+   "coordSource": "manual override: King Fahd Road, central Riyadh"
   },
   {
    "id": "DMas7llIq7Y",
@@ -2428,13 +2628,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.66401,
-   "lng": 46.7213,
-   "pin": "area",
+   "lat": 24.6635,
+   "lng": 46.721,
+   "pin": "place",
    "cover": null,
    "slug": null,
    "likes": "480",
-   "comments": "17"
+   "comments": "17",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Souq Al Mehrajan, Al Malaz (approx)"
   },
   {
    "id": "DMdOrYMow9I",
@@ -2445,13 +2647,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.66741,
-   "lng": 46.72298,
+   "lat": 24.668815,
+   "lng": 46.723187,
    "pin": "area",
    "cover": "/covers/map-DMdOrYMow9I.jpg",
    "slug": null,
    "likes": "3.6K",
-   "comments": "110"
+   "comments": "110",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DMx1EeGIVv6",
@@ -2462,13 +2666,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.70586,
-   "lng": 46.64299,
+   "lat": 24.682884,
+   "lng": 46.702814,
    "pin": "city",
    "cover": "/covers/map-DMx1EeGIVv6.jpg",
    "slug": null,
    "likes": "460",
-   "comments": "42"
+   "comments": "42",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DNBS9f9IBZO",
@@ -2479,13 +2685,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63092,
-   "lng": 46.68131,
+   "lat": 24.629668,
+   "lng": 46.679268,
    "pin": "area",
    "cover": "/covers/map-DNBS9f9IBZO.jpg",
    "slug": null,
    "likes": "16K",
-   "comments": "320"
+   "comments": "320",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DND3pQjIpDS",
@@ -2496,13 +2704,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67511,
-   "lng": 46.7149,
+   "lat": 24.669031,
+   "lng": 46.72261,
    "pin": "area",
    "cover": "/covers/map-DND3pQjIpDS.jpg",
    "slug": null,
    "likes": "23K",
-   "comments": "500"
+   "comments": "500",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DNTTEqLovch",
@@ -2513,13 +2723,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.71758,
-   "lng": 46.78675,
+   "lat": 24.725416,
+   "lng": 46.779688,
    "pin": "area",
    "cover": "/covers/map-DNTTEqLovch.jpg",
    "slug": null,
    "likes": "950",
-   "comments": "35"
+   "comments": "35",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: طريق خريص, الروضة, بلدية الروضة, الرياض, محافظة الرياض, منطقة الرياض, 13211, السعودية"
   },
   {
    "id": "DNV3msyIUza",
@@ -2530,13 +2742,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67133,
-   "lng": 46.71881,
-   "pin": "area",
+   "lat": 24.636999,
+   "lng": 46.69747,
+   "pin": "place",
    "cover": "/covers/map-DNV3msyIUza.jpg",
    "slug": null,
    "likes": "580",
-   "comments": "25"
+   "comments": "25",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'شارع الخزان, الرياض': العثيم شارع الخزان, الإمام فيصل بن تركي بن عبدالله, عليشه, أم سليم, بلدية الشميسي, الرياض,"
   },
   {
    "id": "DNgKuWmoX1U",
@@ -2547,13 +2761,15 @@
    "theme": "Objects",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.70802,
-   "lng": 46.63174,
+   "lat": 24.682282,
+   "lng": 46.70646,
    "pin": "city",
    "cover": "/covers/map-DNgKuWmoX1U.jpg",
    "slug": null,
    "likes": "1.1K",
-   "comments": "11"
+   "comments": "11",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DNlQq0LoUWE",
@@ -2564,13 +2780,15 @@
    "theme": "Food",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.61826,
-   "lng": 46.6947,
-   "pin": "area",
+   "lat": 24.66974,
+   "lng": 46.731583,
+   "pin": "place",
    "cover": "/covers/map-DNlQq0LoUWE.jpg",
    "slug": null,
    "likes": "7.2K",
-   "comments": "200"
+   "comments": "200",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim 'Ghawar restaurant Riyadh, Riyadh, Saudi Arabia': Ghawar, شارع عبدالله الهمذاني, الملز, الرياض, محافظة الرياض, منطقة الرياض, 12836, السعودية"
   },
   {
    "id": "DNyiGDR0DgZ",
@@ -2581,13 +2799,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.69569,
-   "lng": 46.67386,
+   "lat": 24.679776,
+   "lng": 46.702873,
    "pin": "city",
    "cover": "/covers/map-DNyiGDR0DgZ.jpg",
    "slug": null,
    "likes": "27K",
-   "comments": "210"
+   "comments": "210",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DOlr7H7CDSW",
@@ -2598,13 +2818,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.66928,
-   "lng": 46.72342,
+   "lat": 24.669265,
+   "lng": 46.72338,
    "pin": "area",
    "cover": "/covers/map-DOlr7H7CDSW.jpg",
    "slug": null,
    "likes": "1.3K",
-   "comments": "54"
+   "comments": "54",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DPROFroCO1G",
@@ -2615,13 +2837,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.74258,
-   "lng": 46.66711,
-   "pin": "city",
+   "lat": 24.957415,
+   "lng": 46.698987,
+   "pin": "place",
    "cover": "/covers/map-DPROFroCO1G.jpg",
    "slug": null,
    "likes": "20K",
-   "comments": "260"
+   "comments": "260",
+   "coordPrecision": "place",
+   "coordSource": "manual override: King Khalid Intl Airport"
   },
   {
    "id": "DPWiA6IiEcO",
@@ -2632,13 +2856,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.67661,
-   "lng": 46.67314,
-   "pin": "city",
+   "lat": 24.611,
+   "lng": 46.552,
+   "pin": "place",
    "cover": "/covers/map-DPWiA6IiEcO.jpg",
    "slug": null,
    "likes": "470",
-   "comments": "18"
+   "comments": "18",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Wadi Laban suspension bridge"
   },
   {
    "id": "DQO4mjPiGos",
@@ -2649,13 +2875,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.67004,
-   "lng": 46.67602,
+   "lat": 24.677603,
+   "lng": 46.701484,
    "pin": "city",
    "cover": "/covers/map-DQO4mjPiGos.jpg",
    "slug": null,
    "likes": "3K",
-   "comments": "63"
+   "comments": "63",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DQuHplRCF9F",
@@ -2666,13 +2894,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.66942,
-   "lng": 46.72208,
+   "lat": 24.668505,
+   "lng": 46.722904,
    "pin": "area",
    "cover": "/covers/map-DQuHplRCF9F.jpg",
    "slug": null,
    "likes": "1.4K",
-   "comments": "26"
+   "comments": "26",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DQwn4j9CCe6",
@@ -2683,13 +2913,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63148,
-   "lng": 46.6774,
+   "lat": 24.628303,
+   "lng": 46.679317,
    "pin": "area",
    "cover": "/covers/map-DQwn4j9CCe6.jpg",
    "slug": null,
    "likes": "4.3K",
-   "comments": "95"
+   "comments": "95",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DRM5gQwCHKh",
@@ -2700,13 +2932,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.75014,
-   "lng": 46.63543,
+   "lat": 24.684353,
+   "lng": 46.710816,
    "pin": "city",
    "cover": "/covers/map-DRM5gQwCHKh.jpg",
    "slug": null,
    "likes": "960",
-   "comments": "29"
+   "comments": "29",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DRe6AYeCLAh",
@@ -2717,13 +2951,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.72386,
-   "lng": 46.68763,
+   "lat": 24.681604,
+   "lng": 46.711233,
    "pin": "city",
    "cover": "/covers/map-DRe6AYeCLAh.jpg",
    "slug": null,
    "likes": "1.6K",
-   "comments": "21"
+   "comments": "21",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DRnLq-dCICR",
@@ -2734,13 +2970,15 @@
    "theme": "Parks",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.68786,
-   "lng": 46.65163,
-   "pin": "city",
+   "lat": 24.646815,
+   "lng": 46.710187,
+   "pin": "place",
    "cover": "/covers/map-DRnLq-dCICR.jpg",
    "slug": null,
    "likes": "5.3K",
-   "comments": "140"
+   "comments": "140",
+   "coordPrecision": "place",
+   "coordSource": "manual override: National Museum, Al Murabba"
   },
   {
    "id": "DRrynGZDHwQ",
@@ -2751,13 +2989,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.7379,
-   "lng": 46.64686,
+   "lat": 24.682,
+   "lng": 46.706611,
    "pin": "city",
    "cover": "/covers/map-DRrynGZDHwQ.jpg",
    "slug": null,
    "likes": "16K",
-   "comments": "270"
+   "comments": "270",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DRuWWfViEmp",
@@ -2768,13 +3008,15 @@
    "theme": "Parks",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.73898,
-   "lng": 46.6411,
-   "pin": "city",
+   "lat": 24.754815,
+   "lng": 46.815187,
+   "pin": "place",
    "cover": "/covers/map-DRuWWfViEmp.jpg",
    "slug": null,
    "likes": "4.6K",
-   "comments": "86"
+   "comments": "86",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Nahda Park, Al Nahda, Riyadh (Shaheer: Riyadh)"
   },
   {
    "id": "DS4-LlqiHkD",
@@ -2785,13 +3027,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.67499,
-   "lng": 46.63831,
-   "pin": "city",
+   "lat": 24.651729,
+   "lng": 46.68702,
+   "pin": "place",
    "cover": "/covers/map-DS4-LlqiHkD.jpg",
    "slug": null,
    "likes": "3K",
-   "comments": "200"
+   "comments": "200",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'Pakistan International School, Riyadh, Saudi Arabia': Pakistan International School 1, عبدالله بن المبارك, الناصرية, بلدية الشميسي, الرياض, محاف"
   },
   {
    "id": "DSAYDpQCG0m",
@@ -2802,13 +3046,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.69515,
-   "lng": 46.66045,
+   "lat": 24.68127,
+   "lng": 46.702001,
    "pin": "city",
    "cover": "/covers/map-DSAYDpQCG0m.jpg",
    "slug": null,
    "likes": "6.2K",
-   "comments": "57"
+   "comments": "57",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DSC-g1mCDcE",
@@ -2819,13 +3065,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.59842,
-   "lng": 46.7153,
+   "lat": 24.6,
+   "lng": 46.711,
    "pin": "area",
    "cover": "/covers/map-DSC-g1mCDcE.jpg",
    "slug": null,
    "likes": "5.6K",
-   "comments": "120"
+   "comments": "120",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DScob90iGHR",
@@ -2836,13 +3084,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.631,
-   "lng": 46.68142,
+   "lat": 24.629337,
+   "lng": 46.678207,
    "pin": "area",
    "cover": "/covers/map-DScob90iGHR.jpg",
    "slug": null,
    "likes": "2.8K",
-   "comments": "68"
+   "comments": "68",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DSh1vqyiDN2",
@@ -2853,13 +3103,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.69227,
-   "lng": 46.66414,
+   "lat": 24.680977,
+   "lng": 46.709874,
    "pin": "city",
    "cover": "/covers/map-DSh1vqyiDN2.jpg",
    "slug": null,
    "likes": "1.1K",
-   "comments": "84"
+   "comments": "84",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DSkYobhiBnv",
@@ -2870,13 +3122,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.67697,
-   "lng": 46.66504,
+   "lat": 24.684644,
+   "lng": 46.708861,
    "pin": "city",
    "cover": "/covers/map-DSkYobhiBnv.jpg",
    "slug": null,
    "likes": "1.4K",
-   "comments": "15"
+   "comments": "15",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DSm9X6zCKUW",
@@ -2887,13 +3141,15 @@
    "theme": "Food",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63168,
-   "lng": 46.72074,
+   "lat": 24.628975,
+   "lng": 46.713168,
    "pin": "area",
    "cover": "/covers/map-DSm9X6zCKUW.jpg",
    "slug": null,
    "likes": "4.2K",
-   "comments": "130"
+   "comments": "130",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DTF5YnkCIvs",
@@ -2904,13 +3160,15 @@
    "theme": "Schools",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67506,
-   "lng": 46.72186,
+   "lat": 24.669475,
+   "lng": 46.722668,
    "pin": "area",
    "cover": "/covers/map-DTF5YnkCIvs.jpg",
    "slug": null,
    "likes": "1.1K",
-   "comments": "56"
+   "comments": "56",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DTSx-EHCKI2",
@@ -2921,13 +3179,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.68561,
-   "lng": 46.67314,
+   "lat": 24.683021,
+   "lng": 46.707926,
    "pin": "city",
    "cover": "/covers/map-DTSx-EHCKI2.jpg",
    "slug": null,
    "likes": "2K",
-   "comments": "29"
+   "comments": "29",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DTVLPtfiAxg",
@@ -2938,13 +3198,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.6848,
-   "lng": 46.64794,
+   "lat": 24.681108,
+   "lng": 46.699431,
    "pin": "city",
    "cover": "/covers/map-DTVLPtfiAxg.jpg",
    "slug": null,
    "likes": "1.4K",
-   "comments": "110"
+   "comments": "110",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DUTOG9qiGwd",
@@ -2955,13 +3217,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.72737,
-   "lng": 46.71409,
+   "lat": 24.683144,
+   "lng": 46.702033,
    "pin": "city",
    "cover": "/covers/map-DUTOG9qiGwd.jpg",
    "slug": null,
    "likes": "29K",
-   "comments": "73"
+   "comments": "73",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DVWelhNiD5q",
@@ -2972,13 +3236,15 @@
    "theme": "Parks",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.74042,
-   "lng": 46.64884,
+   "lat": 24.682696,
+   "lng": 46.699547,
    "pin": "city",
    "cover": "/covers/map-DVWelhNiD5q.jpg",
    "slug": null,
    "likes": "3.4K",
-   "comments": "91"
+   "comments": "91",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DVylFwwiDqO",
@@ -2989,13 +3255,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.67004,
-   "lng": 46.71481,
+   "lat": 24.683977,
+   "lng": 46.700539,
    "pin": "city",
    "cover": "/covers/map-DVylFwwiDqO.jpg",
    "slug": null,
    "likes": "23K",
-   "comments": "55"
+   "comments": "55",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DW6ZBD7CO-f",
@@ -3006,13 +3274,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.71549,
-   "lng": 46.70095,
+   "lat": 24.679396,
+   "lng": 46.699829,
    "pin": "city",
    "cover": "/covers/map-DW6ZBD7CO-f.jpg",
    "slug": null,
    "likes": "5.7K",
-   "comments": "110"
+   "comments": "110",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DWFP67CiJuQ",
@@ -3023,13 +3293,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63479,
-   "lng": 46.6772,
+   "lat": 24.62925,
+   "lng": 46.679876,
    "pin": "area",
    "cover": "/covers/map-DWFP67CiJuQ.jpg",
    "slug": null,
    "likes": "2K",
-   "comments": "36"
+   "comments": "36",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DWOegdzCN9Y",
@@ -3040,13 +3312,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67248,
-   "lng": 46.72043,
+   "lat": 24.66884,
+   "lng": 46.723655,
    "pin": "area",
    "cover": "/covers/map-DWOegdzCN9Y.jpg",
    "slug": null,
    "likes": "2.4K",
-   "comments": "46"
+   "comments": "46",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DY1Gcl9oICI",
@@ -3057,13 +3331,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.72638,
-   "lng": 46.67782,
+   "lat": 24.678427,
+   "lng": 46.703411,
    "pin": "city",
    "cover": "/covers/map-DY1Gcl9oICI.jpg",
    "slug": null,
    "likes": "2.7K",
-   "comments": "35"
+   "comments": "35",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DY2k0yVoNC1",
@@ -3074,13 +3350,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.6708,
-   "lng": 46.72341,
-   "pin": "area",
+   "lat": 24.666,
+   "lng": 46.74,
+   "pin": "place",
    "cover": "/covers/map-DY2k0yVoNC1.jpg",
    "slug": null,
    "likes": "1.8K",
-   "comments": "79"
+   "comments": "79",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Prince Faisal bin Fahd Stadium, Al Malaz"
   },
   {
    "id": "DYM_8dgo2PX",
@@ -3091,13 +3369,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.70892,
-   "lng": 46.70041,
+   "lat": 24.689152,
+   "lng": 46.706106,
    "pin": "city",
    "cover": "/covers/map-DYM_8dgo2PX.jpg",
    "slug": null,
    "likes": "1.2K",
-   "comments": "47"
+   "comments": "47",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DYPbeyCKucS",
@@ -3108,13 +3388,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.62698,
-   "lng": 46.6742,
+   "lat": 24.628246,
+   "lng": 46.678519,
    "pin": "area",
    "cover": "/covers/map-DYPbeyCKucS.jpg",
    "slug": null,
    "likes": "7.5K",
-   "comments": "400"
+   "comments": "400",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DYkDi-Bof4r",
@@ -3125,13 +3407,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.72611,
-   "lng": 46.65388,
+   "lat": 24.675383,
+   "lng": 46.702493,
    "pin": "city",
    "cover": "/covers/map-DYkDi-Bof4r.jpg",
    "slug": null,
    "likes": "12K",
-   "comments": "380"
+   "comments": "380",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DYo6FuXoGR2",
@@ -3142,13 +3426,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.72719,
-   "lng": 46.66459,
+   "lat": 24.689046,
+   "lng": 46.706507,
    "pin": "city",
    "cover": "/covers/map-DYo6FuXoGR2.jpg",
    "slug": null,
    "likes": "2.5K",
-   "comments": "21"
+   "comments": "21",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DYw27KHIb8s",
@@ -3159,13 +3445,15 @@
    "theme": "Food",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.6246,
-   "lng": 46.68086,
+   "lat": 24.629886,
+   "lng": 46.678786,
    "pin": "area",
    "cover": "/covers/map-DYw27KHIb8s.jpg",
    "slug": null,
    "likes": "1.1K",
-   "comments": "110"
+   "comments": "110",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DZSYlyVoODx",
@@ -3176,13 +3464,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.69533,
-   "lng": 46.68529,
+   "lat": 24.680557,
+   "lng": 46.698122,
    "pin": "city",
    "cover": "/covers/map-DZSYlyVoODx.jpg",
    "slug": null,
    "likes": "730",
-   "comments": "18"
+   "comments": "18",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DZkZpuBIYUe",
@@ -3193,13 +3483,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.71324,
-   "lng": 46.70509,
+   "lat": 24.678017,
+   "lng": 46.701816,
    "pin": "city",
    "cover": "/covers/map-DZkZpuBIYUe.jpg",
    "slug": null,
    "likes": "7.4K",
-   "comments": "210"
+   "comments": "210",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DZutQJLRTn_",
@@ -3210,13 +3502,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63448,
-   "lng": 46.68523,
+   "lat": 24.628459,
+   "lng": 46.679847,
    "pin": "area",
    "cover": "/covers/map-DZutQJLRTn_.jpg",
    "slug": null,
    "likes": "1.5K",
-   "comments": "52"
+   "comments": "52",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DZz5FczI-tZ",
@@ -3227,13 +3521,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.73106,
-   "lng": 46.63516,
+   "lat": 24.678515,
+   "lng": 46.702413,
    "pin": "city",
    "cover": "/covers/map-DZz5FczI-tZ.jpg",
    "slug": null,
    "likes": "1.8K",
-   "comments": "21"
+   "comments": "21",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "Da2zhxjIYoQ",
@@ -3244,13 +3540,15 @@
    "theme": "Parks",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.67571,
-   "lng": 46.6978,
-   "pin": "city",
+   "lat": 24.7375,
+   "lng": 46.7045,
+   "pin": "place",
    "cover": "/covers/map-Da2zhxjIYoQ.jpg",
    "slug": null,
    "likes": "640",
-   "comments": "52"
+   "comments": "52",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Hokair Land, Northern Ring Rd area (approx, closed)"
   },
   {
    "id": "DaSwTY1o2ye",
@@ -3261,13 +3559,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.73682,
-   "lng": 46.69339,
+   "lat": 24.678039,
+   "lng": 46.698024,
    "pin": "city",
    "cover": "/covers/map-DaSwTY1o2ye.jpg",
    "slug": null,
    "likes": "8.6K",
-   "comments": "87"
+   "comments": "87",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DadDXWYKrId",
@@ -3278,13 +3578,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67301,
-   "lng": 46.72436,
+   "lat": 24.668693,
+   "lng": 46.72235,
    "pin": "area",
    "cover": "/covers/map-DadDXWYKrId.jpg",
    "slug": null,
    "likes": "600",
-   "comments": "42"
+   "comments": "42",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DafoMhDoM3E",
@@ -3295,13 +3597,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.73376,
-   "lng": 46.69501,
+   "lat": 24.689411,
+   "lng": 46.70557,
    "pin": "city",
    "cover": "/covers/map-DafoMhDoM3E.jpg",
    "slug": null,
    "likes": "1.2K",
-   "comments": "28"
+   "comments": "28",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "Dap76g9I9IN",
@@ -3312,13 +3616,15 @@
    "theme": "Objects",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.75122,
-   "lng": 46.64776,
+   "lat": 24.682655,
+   "lng": 46.69987,
    "pin": "city",
    "cover": "/covers/map-Dap76g9I9IN.jpg",
    "slug": null,
    "likes": "1.2K",
-   "comments": "13"
+   "comments": "13",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "Db3RncqI3s7",
@@ -3329,13 +3635,15 @@
    "theme": "Food",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63359,
-   "lng": 46.68119,
+   "lat": 24.628875,
+   "lng": 46.677937,
    "pin": "area",
    "cover": "/covers/map-Db3RncqI3s7.jpg",
    "slug": null,
    "likes": "2.5K",
-   "comments": "61"
+   "comments": "61",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DbBGdRJopsj",
@@ -3346,13 +3654,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.70082,
-   "lng": 46.6555,
+   "lat": 24.67871,
+   "lng": 46.706463,
    "pin": "city",
    "cover": "/covers/map-DbBGdRJopsj.jpg",
    "slug": null,
    "likes": "1.6K",
-   "comments": "29"
+   "comments": "29",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DcdzE_7Ica8",
@@ -3363,13 +3673,15 @@
    "theme": "Schools",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.7505,
-   "lng": 46.6978,
+   "lat": 24.679911,
+   "lng": 46.711317,
    "pin": "city",
    "cover": "/covers/map-DcdzE_7Ica8.jpg",
    "slug": null,
    "likes": "1.1K",
-   "comments": "31"
+   "comments": "31",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DcgcR_YowoS",
@@ -3380,13 +3692,15 @@
    "theme": "Parks",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.67148,
-   "lng": 46.71679,
-   "pin": "city",
+   "lat": 24.666,
+   "lng": 46.737,
+   "pin": "place",
    "cover": "/covers/map-DcgcR_YowoS.jpg",
    "slug": null,
    "likes": "14K",
-   "comments": "130"
+   "comments": "130",
+   "coordPrecision": "place",
+   "coordSource": "manual override: King Abdullah Park, Al Malaz"
   },
   {
    "id": "DcqpxS8qBR8",
@@ -3397,13 +3711,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.66977,
-   "lng": 46.68538,
+   "lat": 24.677595,
+   "lng": 46.705595,
    "pin": "city",
    "cover": "/covers/map-DcqpxS8qBR8.jpg",
    "slug": null,
    "likes": "4.7K",
-   "comments": "140"
+   "comments": "140",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "Dd9eWFTo9Q0",
@@ -3414,13 +3730,15 @@
    "theme": "Parks",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.60186,
-   "lng": 46.70639,
+   "lat": 24.599815,
+   "lng": 46.711187,
    "pin": "area",
    "cover": "/covers/map-Dd9eWFTo9Q0.jpg",
    "slug": null,
    "likes": "1.7K",
-   "comments": "31"
+   "comments": "31",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DdJchbZI9d_",
@@ -3431,13 +3749,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63302,
-   "lng": 46.67646,
+   "lat": 24.629769,
+   "lng": 46.679713,
    "pin": "area",
    "cover": "/covers/map-DdJchbZI9d_.jpg",
    "slug": null,
    "likes": "3.4K",
-   "comments": "75"
+   "comments": "75",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DdWPEXhIcLx",
@@ -3448,13 +3768,15 @@
    "theme": "Parks",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.71558,
-   "lng": 46.63057,
-   "pin": "city",
+   "lat": 24.755031,
+   "lng": 46.81461,
+   "pin": "place",
    "cover": "/covers/map-DdWPEXhIcLx.jpg",
    "slug": null,
    "likes": "2.5K",
-   "comments": "66"
+   "comments": "66",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Nahda Park, Al Nahda, Riyadh (Shaheer: Riyadh)"
   },
   {
    "id": "DdZCz8qIObW",
@@ -3465,13 +3787,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.73709,
-   "lng": 46.7158,
+   "lat": 24.679139,
+   "lng": 46.699319,
    "pin": "city",
    "cover": "/covers/map-DdZCz8qIObW.jpg",
    "slug": null,
    "likes": "1.2K",
-   "comments": "46"
+   "comments": "46",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "Dd_MYMkoxsX",
@@ -3482,13 +3806,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63419,
-   "lng": 46.6816,
+   "lat": 24.627964,
+   "lng": 46.679047,
    "pin": "area",
    "cover": "/covers/map-Dd_MYMkoxsX.jpg",
    "slug": null,
    "likes": "3.4K",
-   "comments": "76"
+   "comments": "76",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "Dd_rmKoIVed",
@@ -3499,13 +3825,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67337,
-   "lng": 46.71657,
+   "lat": 24.669668,
+   "lng": 46.723269,
    "pin": "area",
    "cover": "/covers/map-Dd_rmKoIVed.jpg",
    "slug": null,
    "likes": "13K",
-   "comments": "250"
+   "comments": "250",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DdeGGZ4IGly",
@@ -3516,13 +3844,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.719,
-   "lng": 46.66378,
-   "pin": "city",
+   "lat": 24.6945,
+   "lng": 46.6715,
+   "pin": "place",
    "cover": "/covers/map-DdeGGZ4IGly.jpg",
    "slug": null,
    "likes": "6.8K",
-   "comments": "60"
+   "comments": "60",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Panorama Mall, Tahlia St"
   },
   {
    "id": "DdtjflUIncJ",
@@ -3533,13 +3863,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67608,
-   "lng": 46.64583,
+   "lat": 24.689244,
+   "lng": 46.641976,
    "pin": "area",
    "cover": "/covers/map-DdtjflUIncJ.jpg",
    "slug": null,
    "likes": "2.8K",
-   "comments": "71"
+   "comments": "71",
+   "coordPrecision": "area",
+   "coordSource": "Nominatim: أم الحمام الغربي, أم الحمام, بلدية المعذر, الرياض, محافظة الرياض, منطقة الرياض, السعودية"
   },
   {
    "id": "De1x7_aoj7f",
@@ -3550,13 +3882,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63422,
-   "lng": 46.71507,
+   "lat": 24.62834,
+   "lng": 46.714155,
    "pin": "area",
    "cover": "/covers/map-De1x7_aoj7f.jpg",
    "slug": null,
    "likes": "8.3K",
-   "comments": "81"
+   "comments": "81",
+   "coordPrecision": "area",
+   "coordSource": "manual override: Al Batha commercial district centroid, central Riyadh (OSM البطحاء)"
   },
   {
    "id": "De4j2qpIga2",
@@ -3567,13 +3901,15 @@
    "theme": "Food",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.73358,
-   "lng": 46.69447,
+   "lat": 24.68726,
+   "lng": 46.710213,
    "pin": "city",
    "cover": "/covers/map-De4j2qpIga2.jpg",
    "slug": null,
    "likes": "1.1K",
-   "comments": "38"
+   "comments": "38",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "De9SWI8IrOQ",
@@ -3584,13 +3920,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.69668,
-   "lng": 46.6753,
+   "lat": 24.677974,
+   "lng": 46.699328,
    "pin": "city",
    "cover": "/covers/map-De9SWI8IrOQ.jpg",
    "slug": null,
    "likes": "4.3K",
-   "comments": "110"
+   "comments": "110",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DeEtoxiI2cJ",
@@ -3601,13 +3939,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.62551,
-   "lng": 46.67958,
+   "lat": 24.629756,
+   "lng": 46.678172,
    "pin": "area",
    "cover": "/covers/map-DeEtoxiI2cJ.jpg",
    "slug": null,
    "likes": "1K",
-   "comments": "25"
+   "comments": "25",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DejXdQOIZUh",
@@ -3618,13 +3958,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67168,
-   "lng": 46.72264,
+   "lat": 24.668303,
+   "lng": 46.723317,
    "pin": "area",
    "cover": "/covers/map-DejXdQOIZUh.jpg",
    "slug": null,
    "likes": "36K",
-   "comments": "500"
+   "comments": "500",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "Demf61moIKB",
@@ -3635,13 +3977,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63493,
-   "lng": 46.68032,
+   "lat": 24.628949,
+   "lng": 46.680205,
    "pin": "area",
    "cover": "/covers/map-Demf61moIKB.jpg",
    "slug": null,
    "likes": "20K",
-   "comments": "190"
+   "comments": "190",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DfATdruoHyT",
@@ -3652,13 +3996,15 @@
    "theme": "Areas",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.75824,
-   "lng": 46.69501,
+   "lat": 24.68023,
+   "lng": 46.704441,
    "pin": "city",
    "cover": "/covers/map-DfATdruoHyT.jpg",
    "slug": null,
    "likes": "890",
-   "comments": "18"
+   "comments": "18",
+   "coordPrecision": "city",
+   "coordSource": "city centroid + <=850m jitter (exact place unknown)"
   },
   {
    "id": "DfHhB-WIl7w",
@@ -3669,13 +4015,15 @@
    "theme": "Areas",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63118,
-   "lng": 46.68421,
-   "pin": "area",
+   "lat": 24.637215,
+   "lng": 46.696893,
+   "pin": "place",
    "cover": "/covers/map-DfHhB-WIl7w.jpg",
    "slug": null,
    "likes": "4.9K",
-   "comments": "130"
+   "comments": "130",
+   "coordPrecision": "place",
+   "coordSource": "Nominatim variant 'شارع الخزان, الرياض': العثيم شارع الخزان, الإمام فيصل بن تركي بن عبدالله, عليشه, أم سليم, بلدية الشميسي, الرياض,"
   },
   {
    "id": "DfP0BCjoB5L",
@@ -3686,13 +4034,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.67542,
-   "lng": 46.72066,
-   "pin": "area",
+   "lat": 24.6745,
+   "lng": 46.7205,
+   "pin": "place",
    "cover": "/covers/map-DfP0BCjoB5L.jpg",
    "slug": null,
    "likes": "2.1K",
-   "comments": "64"
+   "comments": "64",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Hazzaz, Al Malaz (approx)"
   },
   {
    "id": "DfSEvECowDb",
@@ -3703,13 +4053,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.63568,
-   "lng": 46.68024,
+   "lat": 24.628279,
+   "lng": 46.67805,
    "pin": "area",
    "cover": "/covers/map-DfSEvECowDb.jpg",
    "slug": null,
    "likes": "1.7K",
-   "comments": "39"
+   "comments": "39",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DfUn6uVIYgs",
@@ -3720,13 +4072,15 @@
    "theme": "Food",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.66778,
-   "lng": 46.71681,
+   "lat": 24.669337,
+   "lng": 46.722207,
    "pin": "area",
    "cover": "/covers/map-DfUn6uVIYgs.jpg",
    "slug": null,
    "likes": "8.5K",
-   "comments": "160"
+   "comments": "160",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DfcU1FGobCJ",
@@ -3737,13 +4091,15 @@
    "theme": "Markets",
    "confidence": "medium",
    "needsConfirmation": true,
-   "lat": 24.72809,
-   "lng": 46.69735,
-   "pin": "city",
+   "lat": 24.7785,
+   "lng": 46.7275,
+   "pin": "place",
    "cover": "/covers/map-DfcU1FGobCJ.jpg",
    "slug": null,
    "likes": "2.8K",
-   "comments": "48"
+   "comments": "48",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Granada Mall, Eastern Ring Rd"
   },
   {
    "id": "Dfe4xiKoL4w",
@@ -3754,13 +4110,15 @@
    "theme": "Markets",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.66705,
-   "lng": 46.72431,
-   "pin": "area",
+   "lat": 24.6665,
+   "lng": 46.7245,
+   "pin": "place",
    "cover": "/covers/map-Dfe4xiKoL4w.jpg",
    "slug": null,
    "likes": "1.3K",
-   "comments": "20"
+   "comments": "20",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Nesto Hypermarket, Al Malaz (approx)"
   },
   {
    "id": "DgnGkYMxprr",
@@ -3771,13 +4129,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.62522,
-   "lng": 46.6855,
+   "lat": 24.630142,
+   "lng": 46.679169,
    "pin": "area",
    "cover": "/covers/map-DgnGkYMxprr.jpg",
    "slug": null,
    "likes": "6.7K",
-   "comments": "170"
+   "comments": "170",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DgsRyxcIf4T",
@@ -3788,13 +4148,15 @@
    "theme": "General",
    "confidence": "low",
    "needsConfirmation": true,
-   "lat": 24.75752,
-   "lng": 46.71076,
-   "pin": "city",
+   "lat": 24.803,
+   "lng": 46.729,
+   "pin": "place",
    "cover": "/covers/map-DgsRyxcIf4T.jpg",
    "slug": null,
    "likes": "1.7K",
-   "comments": "44"
+   "comments": "44",
+   "coordPrecision": "place",
+   "coordSource": "manual override: Al Rimal Center, Al Rimal, Riyadh (approx)"
   },
   {
    "id": "DhDexRqoRaf",
@@ -3805,13 +4167,15 @@
    "theme": "General",
    "confidence": "high",
    "needsConfirmation": false,
-   "lat": 24.62615,
-   "lng": 46.67554,
+   "lat": 24.628032,
+   "lng": 46.679741,
    "pin": "area",
    "cover": "/covers/map-DhDexRqoRaf.jpg",
    "slug": null,
    "likes": "690",
-   "comments": "9"
+   "comments": "9",
+   "coordPrecision": "area",
+   "coordSource": "manual area centroid (Nominatim rejected/absent)"
   },
   {
    "id": "DJ6l7Onoj1O",
