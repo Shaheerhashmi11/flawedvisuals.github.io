@@ -40,3 +40,67 @@ export async function tokenOk(request, env) {
   return diff === 0;
 }
 export const publicCols = "id, message, name, place, type, pinned, created_at";
+
+// --- Admin brute-force protection ---
+// Failed ADMIN_TOKEN attempts are rate-limited per hashed IP: after
+// ADMIN_MAX_FAILURES failures within ADMIN_WINDOW_SECONDS, further admin
+// requests from that IP get 429 until old failures age out. A successful
+// login clears that IP's failures. The attempts table is self-creating so
+// the already-provisioned D1 database needs no manual migration.
+export const ADMIN_MAX_FAILURES = 10;
+export const ADMIN_WINDOW_SECONDS = 3600;
+const attemptsTableReady = new WeakMap();
+async function ensureAttemptsTable(db) {
+  if (!attemptsTableReady.has(db)) {
+    attemptsTableReady.set(db, (async () => {
+      await db.prepare(
+        "CREATE TABLE IF NOT EXISTS admin_auth_attempts (id INTEGER PRIMARY KEY AUTOINCREMENT, ip_hash TEXT NOT NULL, attempted_at INTEGER NOT NULL)"
+      ).run();
+      await db.prepare(
+        "CREATE INDEX IF NOT EXISTS idx_admin_attempts_ip_time ON admin_auth_attempts(ip_hash, attempted_at)"
+      ).run();
+    })());
+  }
+  return attemptsTableReady.get(db);
+}
+export async function adminAuth(request, env, nowSeconds = Math.floor(Date.now() / 1000)) {
+  const given = (request.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
+  if (!given) return { ok: false, status: 401, error: "Unauthorized." };
+  if (!env.DB) {
+    // No database to rate-limit against; keep plain constant-time auth.
+    return (await tokenOk(request, env))
+      ? { ok: true }
+      : { ok: false, status: 401, error: "Unauthorized." };
+  }
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const ipHash = await sha256(`${env.IP_HASH_SALT || "flawedvisuals"}:admin:${ip}`);
+  try {
+    await ensureAttemptsTable(env.DB);
+    const since = nowSeconds - ADMIN_WINDOW_SECONDS;
+    await env.DB.prepare("DELETE FROM admin_auth_attempts WHERE attempted_at <= ?").bind(since).run();
+    const row = await env.DB.prepare(
+      "SELECT COUNT(*) AS n FROM admin_auth_attempts WHERE ip_hash=? AND attempted_at > ?"
+    ).bind(ipHash, since).first();
+    if ((row?.n ?? 0) >= ADMIN_MAX_FAILURES) {
+      return { ok: false, status: 429, error: "Too many failed attempts — please try again later." };
+    }
+    if (await tokenOk(request, env)) {
+      await env.DB.prepare("DELETE FROM admin_auth_attempts WHERE ip_hash=?").bind(ipHash).run();
+      return { ok: true };
+    }
+    await env.DB.prepare(
+      "INSERT INTO admin_auth_attempts (ip_hash, attempted_at) VALUES (?,?)"
+    ).bind(ipHash, nowSeconds).run();
+    const failures = (row?.n ?? 0) + 1;
+    return failures >= ADMIN_MAX_FAILURES
+      ? { ok: false, status: 429, error: "Too many failed attempts — please try again later." }
+      : { ok: false, status: 401, error: "Unauthorized." };
+  } catch {
+    // Fail closed on auth errors, but do not lock Shaheer out if the
+    // attempts table itself is unavailable: fall back to token check only
+    // when it succeeds, otherwise 401.
+    return (await tokenOk(request, env))
+      ? { ok: true }
+      : { ok: false, status: 401, error: "Unauthorized." };
+  }
+}

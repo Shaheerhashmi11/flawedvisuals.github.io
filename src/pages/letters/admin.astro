@@ -28,7 +28,7 @@ import Layout from "../../layouts/Layout.astro";
     async function load() {
       const s = document.getElementById("admin-status").value;
       const r = await fetch(`/api/admin/letters?status=${s}`, { headers: { Authorization: "Bearer " + token() } });
-      if (!r.ok) { out.textContent = r.status === 401 ? "Wrong token." : "Database not configured yet."; list.replaceChildren(); return; }
+      if (!r.ok) { out.textContent = r.status === 429 ? "Too many failed attempts — please try again later." : r.status === 401 ? "Wrong token." : "Database not configured yet."; list.replaceChildren(); return; }
       const d = await r.json();
       out.textContent = `${d.letters.length} letter(s).`;
       list.replaceChildren(...d.letters.map((l) => {

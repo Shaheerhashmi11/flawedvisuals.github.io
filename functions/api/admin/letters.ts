@@ -1,7 +1,8 @@
-import { json, originOk, tokenOk } from "../../_lib.js";
+import { adminAuth, json, originOk } from "../../_lib.js";
 
 export async function onRequestGet({ request, env }: any) {
-  if (!(await tokenOk(request, env))) return json({ error: "Unauthorized." }, 401);
+  const auth = await adminAuth(request, env);
+  if (!auth.ok) return json({ error: auth.error }, auth.status);
   if (!env.DB) return json({ error: "Database not configured." }, 503);
   const status = new URL(request.url).searchParams.get("status") || "pending";
   const allowed = ["pending", "approved", "rejected", "all"];
@@ -16,7 +17,8 @@ export async function onRequestGet({ request, env }: any) {
 
 export async function onRequestPost({ request, env }: any) {
   if (!originOk(request)) return json({ error: "Bad origin." }, 403);
-  if (!(await tokenOk(request, env))) return json({ error: "Unauthorized." }, 401);
+  const auth = await adminAuth(request, env);
+  if (!auth.ok) return json({ error: auth.error }, auth.status);
   if (!env.DB) return json({ error: "Database not configured." }, 503);
   let input: any;
   try { input = await request.json(); } catch { return json({ error: "Invalid request." }, 400); }
