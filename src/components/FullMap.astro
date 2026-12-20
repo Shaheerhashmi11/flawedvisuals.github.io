@@ -36,7 +36,7 @@ const themes = ["All", ...Object.keys(mapData.byTheme).sort()];
   <div id={id} class:list={["fm-map mt-5 w-full overflow-hidden rounded-2xl border border-deep-green/25 shadow", tall ? "h-[560px] sm:h-[640px]" : "h-[440px] sm:h-[540px]"]}
     aria-label={`Zoomable map of Saudi Arabia with ${mapData.pinned} pinned flawed.visuals memories`}></div>
   <p class="fm-status stamp mt-4 text-ink/60" aria-live="polite"></p>
-  <ul class="fm-list mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></ul>
+  <ul class="fm-list mt-3 grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-[repeat(2,minmax(0,1fr))] lg:grid-cols-[repeat(3,minmax(0,1fr))]"></ul>
   <p class="fm-more mt-4 text-center"></p>
 </div>
 
@@ -100,10 +100,10 @@ const themes = ["All", ...Object.keys(mapData.byTheme).sort()];
       const pinned = items.filter((r) => r.lat).length;
       if (status) status.textContent = `${items.length} memories · ${pinned} pinned on the map${items.length - pinned ? ` · ${items.length - pinned} everywhere / not pinned yet` : ""}`;
       list.innerHTML = items.slice(0, shown).map((r) =>
-        `<li><button type="button" data-reel="${esc(r.id)}" class="fm-item flex w-full items-center gap-3 rounded-xl border border-deep-green/20 bg-paper p-3 text-left shadow-sm hover:bg-paper-deep">` +
+        `<li class="min-w-0"><button type="button" data-reel="${esc(r.id)}" class="fm-item flex w-full min-w-0 max-w-full items-center gap-3 rounded-xl border border-deep-green/20 bg-paper p-3 text-left shadow-sm hover:bg-paper-deep">` +
         (r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy" class="h-14 w-14 shrink-0 rounded-lg object-cover sepia-[0.2]" />`
                  : `<span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg bg-deep-green font-display text-lg text-paper">${esc((r.title || "?").slice(0, 1))}</span>`) +
-        `<span class="min-w-0"><span class="stamp block text-riyal">${esc(r.city === "unknown" ? "Not pinned yet" : r.city)}${r.area ? " · " + esc(r.area) : ""} · ${esc(r.theme)}</span>` +
+        `<span class="min-w-0 flex-1"><span class="stamp block text-riyal">${esc(r.city === "unknown" ? "Not pinned yet" : r.city)}${r.area ? " · " + esc(r.area) : ""} · ${esc(r.theme)}</span>` +
         `<span class="block truncate font-display font-bold">${esc(r.title)}</span></span></button></li>`).join("");
       if (more) more.innerHTML = items.length > shown
         ? `<button type="button" class="fm-show-more rounded-full border-2 border-deep-green px-5 py-2 font-semibold text-deep-green hover:bg-paper-deep">Show more (${items.length - shown} remaining)</button>` : "";
