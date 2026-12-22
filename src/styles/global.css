@@ -54,6 +54,8 @@ body {
     border-radius: 0.375rem;
   }
   header :where(a, button):focus-visible { outline-color: var(--color-amber-light); }
+  /* Tailwind's reset zeroes margins, which un-centres native <dialog>; restore it */
+  dialog:modal { margin: auto; }
 }
 
 /* Skip link: hidden until keyboard focus */

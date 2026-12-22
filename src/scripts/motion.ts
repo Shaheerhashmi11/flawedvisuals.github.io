@@ -19,6 +19,11 @@ if (!reduce) {
   const lenis = new Lenis({ duration: 1.1, smoothWheel: true, anchors: false });
   window.__lenis = lenis;
   lenis.on("scroll", ScrollTrigger.update);
+
+  // Freeze page scroll while any modal <dialog> is open, so the wheel doesn't
+  // scroll the page behind the backdrop.
+  const syncModal = () => (document.querySelector("dialog:modal") ? lenis.stop() : lenis.start());
+  new MutationObserver(syncModal).observe(document.body, { subtree: true, attributes: true, attributeFilter: ["open"] });
   gsap.ticker.add((time) => lenis.raf(time * 1000));
   gsap.ticker.lagSmoothing(0);
 

@@ -18,7 +18,7 @@ import { seedLetters } from "../../data/letters";
     <p class="mt-3 text-sm text-ink/60">Tap an envelope to open the letter.</p>
     <p class="mt-8 text-center"><button id="letter-more" type="button" class="hidden rounded-full bg-deep-green px-6 py-3 font-semibold text-paper shadow hover:bg-faded-green">Load more letters</button></p>
 
-    <dialog id="letter-dialog" class="letter-dialog" aria-labelledby="letter-dialog-place">
+    <dialog id="letter-dialog" class="letter-dialog" aria-labelledby="letter-dialog-place" data-lenis-prevent>
       <div class="letter-sheet">
         <button id="letter-dialog-close" type="button" class="letter-close" aria-label="Close letter">✕</button>
         <p id="letter-dialog-place" class="stamp text-riyal"></p>
@@ -134,10 +134,14 @@ import { seedLetters } from "../../data/letters";
       border:1.5px solid rgb(122 59 46/.35);border-radius:999px;padding:.18rem .45rem;transform:rotate(-6deg)}
     .envelope-message{position:relative;z-index:1;font-size:.92rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
     .envelope-meta{position:relative;z-index:1;margin-top:auto;padding-top:.6rem;font-size:.72rem;color:rgb(50 45 35/.68);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .letter-dialog{border:0;padding:0;background:transparent;max-width:min(92vw,34rem);width:100%}
+    .letter-dialog{border:0;padding:0;margin:auto;background:transparent;max-width:min(92vw,34rem);width:100%;overflow:visible}
     .letter-dialog::backdrop{background:rgb(35 32 22/.55);backdrop-filter:blur(2px)}
-    .letter-sheet{position:relative;background:linear-gradient(165deg,#fffdf4,#f6ecd4);border-radius:.5rem;padding:2rem 1.6rem 1.6rem;box-shadow:0 18px 50px rgb(0 0 0/.35);transform:rotate(-.5deg)}
+    .letter-sheet{position:relative;max-height:calc(100dvh - 3rem);overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(165deg,#fffdf4,#f6ecd4);border-radius:.5rem;padding:2rem 1.6rem 1.6rem;box-shadow:0 18px 50px rgb(0 0 0/.35);transform:rotate(-.5deg)}
     .letter-close{position:absolute;top:.6rem;right:.7rem;width:2.2rem;height:2.2rem;border-radius:999px;border:1px solid rgb(120 95 50/.4);background:#fffdf4;cursor:pointer}
-    @media (prefers-reduced-motion:reduce){.envelope{transition:none}#letter-grid>*{transform:none}}
+    @keyframes letter-open{from{opacity:0;transform:translateY(14px) rotate(-2deg) scale(.97)}to{opacity:1;transform:rotate(-.5deg)}}
+    @keyframes backdrop-in{from{opacity:0}to{opacity:1}}
+    .letter-dialog[open] .letter-sheet{animation:letter-open .35s cubic-bezier(.22,1,.36,1)}
+    .letter-dialog[open]::backdrop{animation:backdrop-in .25s ease}
+    @media (prefers-reduced-motion:reduce){.envelope{transition:none}#letter-grid>*{transform:none}.letter-dialog[open] .letter-sheet,.letter-dialog[open]::backdrop{animation:none}}
   </style>
 </Layout>
