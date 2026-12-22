@@ -36,8 +36,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 		<title>{title}</title>
 	</head>
 	<body class="grain">
+		<a href="#content" class="skip-link">Skip to content</a>
 		{chrome && <SiteHeader />}
-		<slot />
+		<main id="content" tabindex="-1" class="outline-none">
+			<slot />
+		</main>
 		{chrome && <SiteFooter />}
+		<script>
+			import "../scripts/motion.ts";
+		</script>
 	</body>
 </html>

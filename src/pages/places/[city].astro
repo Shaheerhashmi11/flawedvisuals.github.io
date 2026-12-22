@@ -15,7 +15,7 @@ const ungrouped = items.filter((m) => !m.area);
   title={`${city.name} memories — Hunt ${city.name} | flawed.visuals`}
   description={`${city.tagline} Browse flawed.visuals reels and memories from ${city.name}, Saudi Arabia, by neighbourhood, era and theme.`}
 >
-  <main class="mx-auto max-w-5xl px-4 pb-16 pt-4 sm:px-6">
+  <div class="mx-auto max-w-5xl px-4 pb-16 pt-10 sm:px-6 sm:pt-12">
     <p class="stamp text-riyal"><a href="/places/" class="hover:text-clay">Places</a> · Hunt {city.name}</p>
     <h1 class="mt-1 font-display text-4xl font-bold sm:text-5xl">
       {city.name} <span lang="ar" class="text-3xl text-faded-green">{city.arabic}</span>
@@ -64,5 +64,5 @@ const ungrouped = items.filter((m) => !m.area);
         </p>
       </>
     )}
-  </main>
+  </div>
 </Layout>
