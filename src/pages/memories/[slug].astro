@@ -18,7 +18,7 @@ const related = memories
 >
   <div class="mx-auto max-w-3xl px-4 pb-16 pt-10 sm:px-6 sm:pt-12">
     <p class="stamp text-riyal">
-      <a href="/memories/" class="hover:text-clay">Memories</a> ·
+      <a href="/memories/" class="-my-2 inline-block py-2 hover:text-clay">Memories</a> ·
       {city ? <a href={`/places/${city.slug}/`} class="hover:text-clay">{m.city} <span lang="ar">{city.arabic}</span></a> : m.city}
       {m.area ? ` · ${m.area}` : ""}
     </p>

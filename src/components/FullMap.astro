@@ -12,24 +12,24 @@ const cities = [
 const themes = ["All", ...Object.keys(mapData.byTheme).sort()];
 ---
 <div class="full-map" data-full-map data-map-data={JSON.stringify({ reels: mapData.reels, cities })}>
-  <div class="flex flex-wrap gap-2" role="group" aria-label="Jump to city">
-    <button type="button" data-city="All" aria-pressed="true" class="fm-city rounded-full border border-deep-green/40 bg-deep-green px-4 py-2 text-sm font-semibold text-paper">All Saudi · {mapData.total}</button>
+  <div class="chip-row flex gap-2 sm:flex-wrap" role="group" aria-label="Jump to city">
+    <button type="button" data-city="All" aria-pressed="true" class="fm-city shrink-0 whitespace-nowrap rounded-full border border-deep-green/40 bg-deep-green px-4 py-2 text-sm font-semibold text-paper">All Saudi · {mapData.total}</button>
     {cities.map((c) => (
-      <button type="button" data-city={c.name} aria-pressed="false" class="fm-city rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
+      <button type="button" data-city={c.name} aria-pressed="false" class="fm-city shrink-0 whitespace-nowrap rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
         {c.name} <span lang="ar">{c.arabic}</span> · {c.count}
       </button>
     ))}
-    <button type="button" data-city="Everywhere" aria-pressed="false" class="fm-city rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
+    <button type="button" data-city="Everywhere" aria-pressed="false" class="fm-city shrink-0 whitespace-nowrap rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
       Everywhere / not pinned yet · {mapData.unpinned}
     </button>
   </div>
   <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center">
     <label class="sr-only" for={`${id}-search`}>Search memories by title or area</label>
-    <input id={`${id}-search`} type="search" placeholder="Search a place, school, market… (e.g. Malaz)"
+    <input id={`${id}-search`} type="search" placeholder="Search a place, school, market…"
       class="fm-search w-full rounded-full border border-deep-green/40 bg-paper px-5 py-3 text-ink placeholder:text-ink/50 sm:max-w-sm" />
-    <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter by theme">
+    <div class="chip-row flex gap-1.5 sm:flex-wrap" role="group" aria-label="Filter by theme">
       {themes.map((t) => (
-        <button type="button" data-theme={t} aria-pressed={t === "All" ? "true" : "false"} class:list={["fm-theme stamp rounded-full border border-riyal/50 px-3 py-1.5", t === "All" ? "bg-riyal text-paper" : "bg-paper text-riyal hover:bg-paper-deep"]}>{t}</button>
+        <button type="button" data-theme={t} aria-pressed={t === "All" ? "true" : "false"} class:list={["fm-theme stamp shrink-0 whitespace-nowrap rounded-full border border-riyal/50 px-3 py-1.5", t === "All" ? "bg-riyal text-paper" : "bg-paper text-riyal hover:bg-paper-deep"]}>{t}</button>
       ))}
     </div>
   </div>
