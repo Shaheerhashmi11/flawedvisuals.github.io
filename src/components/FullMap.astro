@@ -13,13 +13,13 @@ const themes = ["All", ...Object.keys(mapData.byTheme).sort()];
 ---
 <div class="full-map" data-full-map data-map-data={JSON.stringify({ reels: mapData.reels, cities })}>
   <div class="flex flex-wrap gap-2" role="group" aria-label="Jump to city">
-    <button type="button" data-city="All" class="fm-city rounded-full border border-deep-green/40 bg-deep-green px-4 py-2 text-sm font-semibold text-paper">All Saudi · {mapData.total}</button>
+    <button type="button" data-city="All" aria-pressed="true" class="fm-city rounded-full border border-deep-green/40 bg-deep-green px-4 py-2 text-sm font-semibold text-paper">All Saudi · {mapData.total}</button>
     {cities.map((c) => (
-      <button type="button" data-city={c.name} class="fm-city rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
+      <button type="button" data-city={c.name} aria-pressed="false" class="fm-city rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
         {c.name} <span lang="ar">{c.arabic}</span> · {c.count}
       </button>
     ))}
-    <button type="button" data-city="Everywhere" class="fm-city rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
+    <button type="button" data-city="Everywhere" aria-pressed="false" class="fm-city rounded-full border border-deep-green/40 bg-paper px-4 py-2 text-sm font-semibold text-deep-green hover:bg-paper-deep">
       Everywhere / not pinned yet · {mapData.unpinned}
     </button>
   </div>
@@ -29,7 +29,7 @@ const themes = ["All", ...Object.keys(mapData.byTheme).sort()];
       class="fm-search w-full rounded-full border border-deep-green/40 bg-paper px-5 py-3 text-ink placeholder:text-ink/50 sm:max-w-sm" />
     <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter by theme">
       {themes.map((t) => (
-        <button type="button" data-theme={t} class:list={["fm-theme stamp rounded-full border border-riyal/50 px-3 py-1.5", t === "All" ? "bg-riyal text-paper" : "bg-paper text-riyal hover:bg-paper-deep"]}>{t}</button>
+        <button type="button" data-theme={t} aria-pressed={t === "All" ? "true" : "false"} class:list={["fm-theme stamp rounded-full border border-riyal/50 px-3 py-1.5", t === "All" ? "bg-riyal text-paper" : "bg-paper text-riyal hover:bg-paper-deep"]}>{t}</button>
       ))}
     </div>
   </div>
@@ -123,11 +123,15 @@ const themes = ["All", ...Object.keys(mapData.byTheme).sort()];
     const setActive = (sel: string, attr: string, val: string, on: string, off: string) =>
       root.querySelectorAll<HTMLElement>(sel).forEach((b) => {
         const active = b.dataset[attr] === val;
-        b.className = b.className.replace(on, "").replace(off, "").trim() + " " + (active ? on : off);
+        // Swap class tokens individually: the markup doesn't keep them adjacent,
+        // so string-replacing "a b" left both states on the button.
+        b.classList.remove(...on.split(" "), ...off.split(" "));
+        b.classList.add(...(active ? on : off).split(" "));
+        b.setAttribute("aria-pressed", String(active));
       });
     root.querySelectorAll<HTMLButtonElement>(".fm-city").forEach((btn) => btn.addEventListener("click", () => {
       city = btn.dataset.city || "All"; shown = 60;
-      setActive(".fm-city", "city", city, "bg-deep-green text-paper", "bg-paper text-deep-green");
+      setActive(".fm-city", "city", city, "bg-deep-green text-paper", "bg-paper text-deep-green hover:bg-paper-deep");
       const c = (data.cities || []).find((x: any) => x.name === city);
       if (c) map.flyTo([c.lat, c.lng], c.zoom);
       else if (city === "All") map.flyTo([24.2, 44.5], 5);
@@ -135,7 +139,7 @@ const themes = ["All", ...Object.keys(mapData.byTheme).sort()];
     }));
     root.querySelectorAll<HTMLButtonElement>(".fm-theme").forEach((btn) => btn.addEventListener("click", () => {
       theme = btn.dataset.theme || "All"; shown = 60;
-      setActive(".fm-theme", "theme", theme, "bg-riyal text-paper", "bg-paper text-riyal");
+      setActive(".fm-theme", "theme", theme, "bg-riyal text-paper", "bg-paper text-riyal hover:bg-paper-deep");
       render();
     }));
     search?.addEventListener("input", () => { query = search.value.trim().toLowerCase(); shown = 60; render(); });
