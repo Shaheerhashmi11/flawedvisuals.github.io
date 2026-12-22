@@ -111,7 +111,9 @@ const themes = ["All", ...Object.keys(mapData.byTheme).sort()];
         const r = reels.find((x) => x.id === btn.dataset.reel);
         if (!r) return;
         if (r.lat) {
-          el.scrollIntoView({ behavior: "smooth", block: "center" });
+          { const lenis = (window as any).__lenis;
+            if (lenis) lenis.scrollTo(el, { offset: -(window.innerHeight - el.offsetHeight) / 2 });
+            else el.scrollIntoView({ behavior: "smooth", block: "center" }); }
           map.flyTo([r.lat, r.lng], 13);
           setTimeout(() => markers.get(r.id)?.openPopup(), 900);
         } else window.open(r.url, "_blank", "noopener");

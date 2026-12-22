@@ -3,7 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 import { seedLetters } from "../../data/letters";
 ---
 <Layout title="The Memory Box — flawed.visuals" description="Letters, memories and suggestions left by visitors. Read a letter, leave one of your own — with your name or without.">
-  <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+  <section class="mx-auto max-w-5xl px-4 pb-16 pt-10 sm:px-6 sm:pt-12">
     <p class="stamp text-riyal">📬 The Memory Box</p>
     <h1 class="mt-1 font-display text-4xl font-bold sm:text-5xl">Letters from the corners</h1>
     <p class="mt-3 max-w-2xl text-ink/80">Memories, suggestions and comments left by people who grew up in these streets. I read every letter before it appears in the box.</p>
@@ -31,17 +31,17 @@ import { seedLetters } from "../../data/letters";
       <h2 class="font-display text-3xl font-bold">Leave a letter</h2>
       <p class="mt-2 text-ink/80">A memory, a suggestion, or just a comment. Your name is optional — anonymous is fine. No email needed.</p>
       <form id="letter-form" class="mt-6 grid gap-4">
-        <label class="grid gap-1 font-semibold">Your letter
+        <label class="grid gap-1"><span class="stamp text-riyal">Your letter</span>
           <textarea name="message" required maxlength="1000" rows="5" placeholder="I still remember…" class="rounded-xl border border-deep-green/40 bg-white/80 px-4 py-3 font-normal"></textarea>
         </label>
         <div class="grid gap-4 sm:grid-cols-3">
-          <label class="grid gap-1 font-semibold">Name <span class="font-normal text-ink/60">(optional)</span>
+          <label class="grid gap-1"><span class="stamp text-riyal">Name (optional)</span>
             <input name="name" maxlength="60" placeholder="Anonymous" class="min-h-11 rounded-xl border border-deep-green/40 bg-white/80 px-4 py-2 font-normal" />
           </label>
-          <label class="grid gap-1 font-semibold">City / place <span class="font-normal text-ink/60">(optional)</span>
+          <label class="grid gap-1"><span class="stamp text-riyal">City / place (optional)</span>
             <input name="place" maxlength="80" placeholder="Malaz, Riyadh" class="min-h-11 rounded-xl border border-deep-green/40 bg-white/80 px-4 py-2 font-normal" />
           </label>
-          <label class="grid gap-1 font-semibold">Type
+          <label class="grid gap-1"><span class="stamp text-riyal">Type</span>
             <select name="type" class="min-h-11 rounded-xl border border-deep-green/40 bg-white/80 px-4 py-2 font-normal">
               <option value="memory">Memory</option><option value="suggestion">Suggestion</option><option value="comment">Comment</option>
             </select>
@@ -53,7 +53,7 @@ import { seedLetters } from "../../data/letters";
       </form>
     </div>
   </section>
-  <script type="application/json" id="seed-letters" set:html={JSON.stringify(seedLetters)} />
+  <script type="application/json" id="seed-letters" set:html={JSON.stringify(seedLetters).replace(/</g, "\\u003c")} />
   <script>
     const grid = document.getElementById("letter-grid");
     const status = document.getElementById("letter-status");

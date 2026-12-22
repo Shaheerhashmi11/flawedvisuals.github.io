@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /letters/admin
+Disallow: /api/
 
 Sitemap: https://flawedvisuals.com/sitemap.xml

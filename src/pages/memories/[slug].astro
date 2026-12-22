@@ -16,7 +16,7 @@ const related = memories
   title={`${m.title} — ${m.city} memories | flawed.visuals`}
   description={`${m.blurb} A ${m.era} ${m.theme.toLowerCase()} memory from ${m.city}${m.area ? `, ${m.area}` : ""}, from the flawed.visuals Saudi nostalgia archive.`}
 >
-  <main class="mx-auto max-w-3xl px-4 pb-16 pt-4 sm:px-6">
+  <div class="mx-auto max-w-3xl px-4 pb-16 pt-10 sm:px-6 sm:pt-12">
     <p class="stamp text-riyal">
       <a href="/memories/" class="hover:text-clay">Memories</a> ·
       {city ? <a href={`/places/${city.slug}/`} class="hover:text-clay">{m.city} <span lang="ar">{city.arabic}</span></a> : m.city}
@@ -58,5 +58,5 @@ const related = memories
         </div>
       </section>
     )}
-  </main>
+  </div>
 </Layout>
