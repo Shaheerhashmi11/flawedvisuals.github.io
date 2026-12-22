@@ -16,7 +16,7 @@ const ungrouped = items.filter((m) => !m.area);
   description={`${city.tagline} Browse flawed.visuals reels and memories from ${city.name}, Saudi Arabia, by neighbourhood, era and theme.`}
 >
   <div class="mx-auto max-w-5xl px-4 pb-16 pt-10 sm:px-6 sm:pt-12">
-    <p class="stamp text-riyal"><a href="/places/" class="hover:text-clay">Places</a> · Hunt {city.name}</p>
+    <p class="stamp text-riyal"><a href="/places/" class="-my-2 inline-block py-2 hover:text-clay">Places</a> · Hunt {city.name}</p>
     <h1 class="mt-1 font-display text-4xl font-bold sm:text-5xl">
       {city.name} <span lang="ar" class="text-3xl text-faded-green">{city.arabic}</span>
     </h1>
@@ -60,7 +60,7 @@ const ungrouped = items.filter((m) => !m.area);
         )}
         <p class="mt-12 text-center text-ink/80">
           Missing your corner of {city.name}?
-          <a class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay" href="/request/">Request it →</a>
+          <a class="inline-block py-2 font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay" href="/request/">Request it →</a>
         </p>
       </>
     )}

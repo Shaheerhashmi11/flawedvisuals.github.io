@@ -16,7 +16,7 @@ const featured = memories.filter((m) => m.featured);
 >
 
   <!-- Hero: text left, Shaheer's picture as a taped film print on the right (modest above on mobile) -->
-  <section class="mx-auto grid max-w-5xl items-center gap-10 px-4 pb-14 pt-8 text-center sm:px-6 sm:pt-14 lg:grid-cols-[1.25fr_0.75fr] lg:text-left">
+  <section class="mx-auto grid max-w-5xl items-center gap-6 px-4 pb-14 pt-6 text-center sm:gap-10 sm:px-6 sm:pt-14 lg:grid-cols-[1.25fr_0.75fr] lg:text-left">
     <div class="order-2 lg:order-1">
       <p class="hero-rise stamp text-riyal">Memories · Culture · Stories</p>
       <h1 style="--d:80ms" class="hero-rise mx-auto mt-4 max-w-2xl font-display text-4xl font-bold leading-tight sm:text-6xl lg:mx-0">
@@ -40,7 +40,7 @@ const featured = memories.filter((m) => m.featured);
       <p style="--d:420ms" class="hero-rise stamp mt-8 text-ink/65">Riyadh الرياض · Jeddah جدة · Dammam / Khobar الدمام / الخبر</p>
     </div>
     <div data-hero-print class="order-1 lg:order-2">
-    <figure class="hero-print relative mx-auto w-48 -rotate-2 rounded-md bg-white p-2.5 pb-3 shadow-xl ring-1 ring-ink/10 transition-transform duration-300 hover:rotate-0 sm:w-60 lg:w-full lg:max-w-[17.5rem]">
+    <figure class="hero-print relative mx-auto w-36 -rotate-2 rounded-md bg-white p-2.5 pb-3 shadow-xl ring-1 ring-ink/10 transition-transform duration-300 hover:rotate-0 sm:w-60 lg:w-full lg:max-w-[17.5rem]">
       <!-- Washi tape holding the print into the diary -->
       <span aria-hidden="true" class="absolute -top-3 left-1/2 z-10 h-6 w-24 -translate-x-1/2 -rotate-3 rounded-[2px] bg-paper-deep/80 shadow-sm ring-1 ring-riyal/20 backdrop-blur-[1px]"></span>
       <img src={site.avatar} alt="Shaheer Hashmi — flawed.visuals" width="1080" height="1080" class="aspect-square w-full rounded-sm object-cover sepia-[0.18]" />
@@ -64,7 +64,7 @@ const featured = memories.filter((m) => m.featured);
       <p class="mt-6 text-center">
         <a
           href="/memories/"
-          class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay"
+          class="inline-block py-2 font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay"
         >
           Browse the full archive →
         </a>
@@ -73,7 +73,7 @@ const featured = memories.filter((m) => m.featured);
           href={site.instagram}
           target="_blank"
           rel="noopener"
-          class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay"
+          class="inline-block py-2 font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay"
         >
           All reels on Instagram →
         </a>
@@ -92,7 +92,7 @@ const featured = memories.filter((m) => m.featured);
     </p>
     <div class="mt-6"><FullMap /></div>
     <p class="mt-6 text-center">
-      <a href="/map/" class="font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay">Open the full-screen map →</a>
+      <a href="/map/" class="inline-block py-2 font-semibold text-deep-green underline decoration-clay decoration-2 underline-offset-4 hover:text-clay">Open the full-screen map →</a>
     </p>
   </section>
 
